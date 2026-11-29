@@ -1,235 +1,200 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-28",
  "items": [
   {
-   "titulo": "Microsoft Copilot suma agentes autónomos y Microsoft IQ",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/microsoft-copilot-suma-agentes-autonomos-y-microsoft-iq/",
+   "titulo": "Las aplicaciones de inteligencia artificial se están utilizando para pronosticar fuertes lluvias y alertar…",
+   "medio": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/es/ung-dung-tri-tue-nhan-tao-trong-du-bao-mua-lon-canh-bao-nguy-co-ngap-ung-tai-dong-bang-song-cuu-long",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Brasil excluye a Javier Milei de la lista de invitados a la posesión de Lula da Silva",
-   "medio": "Listín Diario",
-   "url": "https://listindiario.com/las-mundiales/20261127/brasil-excluye-milei-lista-invitados-posesion-lula_931726.html",
+   "titulo": "Milei dijo que \"no tiene ningún interés\" en ser invitado a la asunción de Lula en Brasil",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/11/28/milei-dijo-que-no-tiene-ningun-interes-en-ser-invitado-a-la-asuncion-de-lula-en-brasil/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Orsi llamó a acelerar el crecimiento y apostar por la inversión nacional",
-   "medio": "La Mañana",
-   "url": "https://www.xn--lamaana-7za.uy/actualidad/orsi-llamo-a-acelerar-el-crecimiento-y-apostar-por-la-inversion-nacional/",
+   "titulo": "Yamandú Orsi",
+   "medio": "lamañana.uy",
+   "url": "https://www.xn--lamaana-7za.uy/actualidad/orsi-llamo-a-acelerar-el-crecimiento-y-apostar-por-la-inversion-nacional/attachment/1007577/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Laura Fernández anuncia referéndum para autorizar minería en Crucitas",
-   "medio": "El Mundo CR",
-   "url": "https://elmundo.cr/costa-rica/laura-fernandez-anuncia-referendum-para-autorizar-mineria-en-crucitas/",
+   "titulo": "Laura Fernández anuncia convocatoria a referéndum por Crucitas",
+   "medio": "CR Hoy",
+   "url": "https://crhoy.com/nacionales/laura-fernandez-anuncia-convocatoria-de-crucitas-a-referendum/",
    "region": "COSTA RICA",
    "tema": "Asamblea Legislativa"
   },
   {
-   "titulo": "Apuestas y cuotas para las Elecciones Generales en España 2026",
-   "medio": "Diario AS",
-   "url": "https://as.com/apuestas/elecciones-espana/",
+   "titulo": "Del PSOE a Vox: estos son los partidos políticos en España que participarán en las elecciones",
+   "medio": "MILENIO",
+   "url": "https://www.milenio.com/internacional/que-partidos-politicos-hay-en-espana",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "El cielo podría llenarse de satélites: el proyecto de Elon Musk",
-   "medio": "Milenio",
-   "url": "https://www.milenio.com/videos/internacional/inteligencia-artificial-tierra-funcionaria-red-satelites-spacex",
+   "titulo": "La inteligencia artificial amenaza con desbordar a Donald Trump y pone a prueba la seguridad de Estados Unidos",
+   "medio": "Mundiario on MSN",
+   "url": "https://www.msn.com/es-es/noticias/other/la-inteligencia-artificial-amenaza-con-desbordar-a-donald-trump-y-pone-a-prueba-la-seguridad-de-estados-unidos/ar-AA2iqALj",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Brasil excluye a Javier Milei de la lista de invitados a la investidura de Lula",
-   "medio": "سانا",
-   "url": "https://sana.sy/es/world/2345459/",
+   "titulo": "Milei dijo que no tiene ningún interés en asistir a la asunción de Lula: \"Es un presidiario\"",
+   "medio": "Info del Estero",
+   "url": "https://infodelestero.com/2026/11/28/milei-dijo-que-no-tiene-ningun-interes-en-asistir-a-la-asuncion-de-lula-es-un-presidiario",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Piden respuestas por oficina de espionaje ilegal que funcionó bajo la sombra de Heber y nadie investigó",
-   "medio": "Caras y Caretas",
-   "url": "https://www.carasycaretas.com.uy/politica/piden-respuestas-oficina-espionaje-ilegal-que-funciono-la-sombra-heber-y-nadie-investigo-n101455",
+   "titulo": "América cuenta con 17 dirigentes longevos, con más de 80 años",
+   "medio": "Acento",
+   "url": "https://acento.com.do/actualidad/america-cuenta-con-17-dirigentes-longevos-con-mas-de-80-anos-9798580.html",
    "region": "URUGUAY",
    "tema": "Luis Alberto Lacalle"
   },
   {
-   "titulo": "Relatora de la ONU debe pasar noche en hotel, ordena Sala IV a Migración",
-   "medio": "Teletica",
-   "url": "https://www.teletica.com/politica/relatora-de-la-onu-debe-pasar-noche-en-hotel-ordena-sala-iv-a-migracion_422020",
+   "titulo": "Congreso de Costa Rica aprueba presupuesto extraordinario con recortes al Poder Judicial",
+   "medio": "CRprensa.com",
+   "url": "https://crprensa.com/2026/11/27/congreso-de-costa-rica-aprueba-presupuesto-extraordinario-con-recortes-al-poder-judicial/",
    "region": "COSTA RICA",
    "tema": "Poder Judicial"
   },
   {
-   "titulo": "España cerró la campaña y el domingo define quién gobierna",
-   "medio": "El Argentino Diario",
-   "url": "https://elargentinodiario.com.ar/politica/27/11/2026/espana-cerro-la-campana-y-el-domingo-define-quien-gobierna/",
+   "titulo": "Rafael Rey, exministro de Transportes, es nombrado embajador de Perú en España",
+   "medio": "Willax",
+   "url": "https://willax.pe/politica/rafael-rey-exministro-de-transportes-es-nombrado-embajador-de-peru-en-espana",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Wall Street abre en verde y se encamina a cerrar la semana con ganancias",
-   "medio": "Periódico elDinero",
-   "url": "https://eldinero.com.do/390267/wall-street-abre-en-verde-y-se-encamina-a-cerrar-la-semana-con-ganancias/",
+   "titulo": "Wall Street cierra la semana en alza: los factores detrás del rebote",
+   "medio": "iProUP",
+   "url": "https://www.iproup.com/finanzas/73531-wall-street-cierra-la-semana-en-alza-los-factores-detras-del-rebote",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Ratings del jueves: Elnueve superó a América en el prime time por la mínima diferencia",
+   "titulo": "Ratings del viernes: América superó a Elnueve en las tres franjas",
    "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-jueves-elnueve-supero-a-america-en-el-prime-time-por-la-minima-diferencia-2026-11-26/",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-america-supero-a-elnueve-en-las-tres-franjas-2026-11-27/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Mónica Farro sobre el Bailando con Claudia Fernández: “Puede que una puerta se cierre”",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Pantallazo/Monica-Farro-sobre-el-Bailando-con-Claudia-Fernandez--Puede-que-una-puerta-se-cierre--uc983682",
+   "titulo": "Subasta (Estados Unidos): pagaron USD 16.000 por una receta de Marilyn Monroe.",
+   "medio": "Cadena del Mar",
+   "url": "https://cadenadelmar.uy/espectaculo/subasta-estados-unidos-pagaron-usd-16000-por-una-receta-de-marilyn-monroe-26844",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Banco Central baja la Tasa de Política Monetaria de 3% a 2,75%",
-   "medio": "Semanario Universidad",
-   "url": "https://semanariouniversidad.com/pais/banco-central-baja-la-tasa-de-politica-monetaria-de-3-a-275/",
+   "titulo": "Banco Central de Nicaragua mantendrá tipo de cambio fijo del córdoba frente al dólar en 2027",
+   "medio": "CRprensa.com",
+   "url": "https://crprensa.com/2026/11/27/banco-central-de-nicaragua-mantendra-tipo-de-cambio-fijo-del-cordoba-frente-al-dolar-en-2027/",
    "region": "COSTA RICA",
    "tema": "Banco Central"
   },
   {
-   "titulo": "Wall Street abre en verde y apunta a cerrar con ganancias",
-   "medio": "El Horizonte",
-   "url": "https://www.elhorizonte.mx/finanzas/wall-street-abre-en-verde-y-apunta-a-cerrar-con-ganancias/7109611516",
+   "titulo": "¿Wall Street enfrenta la parábola del pavo con las empresas de inteligencia artificial?",
+   "medio": "Portafolio on MSN",
+   "url": "https://www.msn.com/es-co/dinero/principales-cotizaciones/wall-street-enfrenta-la-par%C3%A1bola-del-pavo-con-las-empresas-de-inteligencia-artificial/ar-AA2iqXcQ",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Rating del miércoles 25 de noviembre en Chile: cómo le fue a CHV, Mega, Canal 13 y TVN",
-   "medio": "La Tercera",
-   "url": "https://www.latercera.com/servicios/noticia/rating-del-miercoles-25-de-noviembre-en-chile-como-le-fue-a-chv-mega-canal-13-y-tvn/",
+   "titulo": "Rating: Telefe ganó las tres franjas, pero ningún programa llegó a dos dígitos",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/11/28/rating-telefe-gano-tres-franjas-pero-ningun-programa-llego-dos-digitos/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Uruguay está a un paso de clasificar para el Mundial de básquetbol de 2027",
-   "medio": "VTV Noticias",
-   "url": "https://noticias.vtv.com.uy/uruguay-esta-a-un-paso-de-clasificar-para-el-mundial-de-basquetbol-de-2027/",
+   "titulo": "Histórico de la selección uruguaya deja la actividad profesional luego de perder la final de la Copa…",
+   "medio": "ADN Radio",
+   "url": "https://www.adnradio.cl/2026/11/28/historico-de-la-seleccion-uruguaya-deja-la-actividad-profesional-luego-de-perder-la-final-de-la-copa-libertadores-2026/",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
   {
-   "titulo": "Bingo solidario recaudará fondos para mejorar las instalaciones de Casa Main en Heredia",
-   "medio": "Delfino.cr",
-   "url": "https://delfino.cr/2026/11/bingo-solidario-recaudara-fondos-para-mejorar-las-instalaciones-de-casa-main-en-belen",
-   "region": "COSTA RICA",
-   "tema": "Sinpe Movil"
-  },
-  {
-   "titulo": "Sabre prepara reservas de vuelos y hoteles con tecnología para Grok Bot",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/tecnologia/sabre-prepara-reservas-de-vuelos-y-hoteles-con-tecnologia-para-grok-bot/",
+   "titulo": "Obsidian conecta agentes de IA a tus notas: qué implica",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/obsidian-conecta-agentes-de-ia-a-tus-notas-que-implica/",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Lionel Messi volverá a jugar en Argentina en el partido de despedida de Carlos Tevez",
-   "medio": "Visión 360",
-   "url": "https://www.vision360.bo/amp/noticias/2026/11/26/79083-lionel-messi-volvera-a-jugar-en-argentina-en-el-partido-de-despedida-de-carlos-tevez",
+   "titulo": "Lionel Messi le puso punto final a un año histórico: la despedida de la Selección argentina y un cierre…",
+   "medio": "Todo Noticias",
+   "url": "https://tn.com.ar/deportes/futbol/2026/11/28/lionel-messi-le-puso-punto-final-a-un-ano-historico-la-despedida-de-la-seleccion-argentina-y-un-cierre-amargo-con-inter-miami/",
    "region": "ARGENTINA",
    "tema": "Lionel Messi"
   },
   {
-   "titulo": "SSL Gold Cup 2026: Uruguay comenzó con una victoria en el Mundial de Vela",
+   "titulo": "Fernando Muslera anunció su retiro del fútbol profesional tras la final de la Libertadores",
    "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/deporte/ssl-gold-cup-2026-uruguay-comenzo-con-una-victoria-en-el-mundial-de-vela-26841",
+   "url": "https://cadenadelmar.uy/deporte/fernando-muslera-anuncio-su-retiro-del-futbol-profesional-tras-la-final-de-la-libertadores-26881",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
   {
-   "titulo": "¿Grok es gratis? Límites, prueba gratis y Grok Bot (2026)",
-   "medio": "Fello AI",
-   "url": "https://felloai.com/es/grok-ai-es-gratis/",
+   "titulo": "Obsidian ya funciona con agentes de IA: Qué pueden hacer en tus notas",
+   "medio": "Notebookcheck.org",
+   "url": "https://www.notebookcheck.org/Obsidian-ya-funciona-con-agentes-de-IA-Que-pueden-hacer-en-tus-notas.1462174.0.html",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Jorge Macri calificó de “error grave” el operativo en Caballito",
-   "medio": "Noticias Urbanas",
-   "url": "https://noticiasurbanas.com.ar/jorge-macri-califico-de-error-grave-el-operativo-en-caballito",
+   "titulo": "Jorge Macri avanza con el ajuste y la privatización de los medios públicos",
+   "medio": "Tiempo Argentino",
+   "url": "https://www.tiempoar.com.ar/ta_article/jorge-macri-avanza-con-el-ajuste-y-la-privatizacion-de-los-medios-publicos/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   },
   {
-   "titulo": "Forlán convocó a 31 jugadores para la selección sub-20 que se prepara para el Sudamericano",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Deportes/Forlan-convoco-a-31-jugadores-para-seleccion-sub-20-que-se-prepara-para-el-Sudamericano-uc983735",
+   "titulo": "El emotivo mensaje de Diego Forlán a Luis Suárez por su despedida de la selección uruguaya",
+   "medio": "minutouno.com",
+   "url": "https://www.minutouno.com/contenidos/deportes.html/1339",
    "region": "URUGUAY",
    "tema": "Diego Forlán"
   },
   {
-   "titulo": "Agentes de IA locales: 128GB y adiós a la nube",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/agentes-de-ia-locales-128gb-y-adios-a-la-nube/",
-   "region": "MUNDO",
-   "tema": "Hermes Agent"
-  },
-  {
-   "titulo": "Entradas para Boca vs. Platense: cuándo salen a la venta y cómo comprar para la final de la Copa Argentina",
-   "medio": "Radio Mitre",
-   "url": "https://radiomitre.cienradios.com/deportes/entradas-para-boca-vs-platense-cuando-salen-a-la-venta-y-como-comprar-para-la-final-de-la-copa-argentina/",
-   "region": "ARGENTINA",
-   "tema": "Boca Juniors"
-  },
-  {
-   "titulo": "Bitcoin y oro alcanzan una correlación récord en medio de la inquietud fiscal de EE. UU.",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/mercados/bitcoin-y-oro-alcanzan-una-correlacion-record-en-medio-de-la-inquietud-fiscal-de-ee-uu/",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Bitcoin y el oro alcanzan una correlación récord: ¿es Bitcoin oro digital?",
-   "medio": "CoinMarketCap",
-   "url": "https://coinmarketcap.com/academy/es/article/bitcoin-digital-gold-correlation",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Obispos de Bolivia se reúnen con León XIV",
-   "medio": "Los Tiempos",
-   "url": "https://www.lostiempos.com/actualidad/pais/20261127/obispos-bolivia-se-reunen-leon-xiv",
+   "titulo": "Capitán que trasladó al papa León XIV murió en accidente de helicóptero en Perú",
+   "medio": "Teletrece",
+   "url": "https://www.t13.cl/noticia/mundo/capitan-traslado-al-papa-leon-xiv-murio-accidente-helicoptero-peru-28-11-2026",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Barclays ve al S&P 500 en 8.700 puntos para 2027",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/barclays-ve-al-sp-500-en-8-700-puntos-para-2027/",
-   "region": "MUNDO",
-   "tema": "S&P 500"
+   "titulo": "Copa Argentina: cuándo y dónde comprar las entradas para Boca Juniors-Platense",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/11/28/copa-argentina-cuando-donde-comprar-entradas-boca-juniors-platense/",
+   "region": "ARGENTINA",
+   "tema": "Boca Juniors"
   },
   {
-   "titulo": "Suiza confirma 5 ciberataques con agentes de IA a empresas",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/suiza-confirma-5-ciberataques-con-agentes-de-ia-a-empresas/",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
-  },
-  {
-   "titulo": "Agentes de IA hacen su debut en el Black Friday y cambian las compras",
-   "medio": "OneDigital",
-   "url": "https://onedigital.mx/2026/11/27/agentes-de-ia-hacen-su-debut-en-el-black-friday-y-cambian-las-compras/",
+   "titulo": "Google creó una Internet paralela para evitar que sus agentes de IA se salgan de control: cómo funciona",
+   "medio": "C5N",
+   "url": "https://www.c5n.com/tecnologia/google-creo-una-internet-paralela-evitar-que-sus-agentes-ia-se-salgan-control-como-funciona-n255571",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Nvidia: chips Blackwell en centro de datos de Alice Huang",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/nvidia-chips-blackwell-en-centro-de-datos-de-alice-huang/",
+   "titulo": "Google obliga a los agentes de IA a usar su MCP en 2027",
+   "medio": "ecosistemastartup",
+   "url": "https://ecosistemastartup.com/google-obliga-a-los-agentes-de-ia-a-usar-su-mcp-en-2027/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "Trump inaugurará una planta que proveé chips a Nvidia, en medio del escándalo de Jensen Huang",
+   "medio": "Metro Puerto Rico",
+   "url": "https://www.metro.pr/noticias/2026/11/29/trump-inaugurara-una-planta-que-provee-chips-a-nvidia-en-medio-del-escandalo-de-jensen-huang/",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
