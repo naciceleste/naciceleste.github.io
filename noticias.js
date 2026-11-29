@@ -197,6 +197,27 @@ window.NOTICIAS = {
    "url": "https://www.metro.pr/noticias/2026/11/29/trump-inaugurara-una-planta-que-provee-chips-a-nvidia-en-medio-del-escandalo-de-jensen-huang/",
    "region": "MUNDO",
    "tema": "Nvidia"
+  },
+  {
+   "titulo": "El Bitcoin cae un 26% en un mes mientras las salidas de los ETF alcanzan los 5.780 millones de dólares",
+   "medio": "Bitbase News",
+   "url": "https://www.bitbase.com/es-ES/news/bitcoin-monthly-price-etf-outflows-november-2026",
+   "region": "MUNDO",
+   "tema": "Bitcoin"
+  },
+  {
+   "titulo": "Bitcoin afronta diciembre decisivo; analistas alertan de más pérdidas",
+   "medio": "Bitcoin News",
+   "url": "https://news.bitcoin.com/es/market-updates/bitcoin-afronta-diciembre-decisivo-analistas-alertan-de-mas-perdidas/",
+   "region": "MUNDO",
+   "tema": "Bitcoin"
+  },
+  {
+   "titulo": "Wall Street cierra con subidas: el S&P 500 gana un 1,60 %",
+   "medio": "Celsmar",
+   "url": "https://celsmar.com/noticias/2026/11/wall-street-cierra-con-subidas-el-s-p-500-gana-un-1-60",
+   "region": "MUNDO",
+   "tema": "S&P 500"
   }
  ]
 };
