@@ -1,228 +1,137 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "items": [
   {
-   "titulo": "Baricco descarta que la inteligencia artificial sea una amenaza para la creación artística",
-   "medio": "Yahoo",
-   "url": "https://es-us.noticias.yahoo.com/baricco-descarta-inteligencia-artificial-amenaza-223413208.html",
+   "titulo": "Wall Street abre en verde impulsado por Tesla, Anthropic y atento a Nvidia",
+   "medio": "BioBioChile on MSN",
+   "url": "https://www.msn.com/es-cl/dinero/principales-cotizaciones/wall-street-abre-en-verde-impulsado-por-tesla-anthropic-y-atento-a-nvidia/ar-AA2iyxRG",
    "region": "MUNDO",
-   "tema": "Inteligencia Artificial"
+   "tema": "Wall Street"
   },
   {
-   "titulo": "Milei celebró la derrota de Pedro Sánchez en España: Ganó la libertad, perdió el socialismo",
-   "medio": "www.examedia.com.ar",
-   "url": "https://www.examedia.com.ar/portada/post/88328876",
+   "titulo": "Milei: “Estoy escribiendo la mejor página de la historia argentina”",
+   "medio": "La Prensa Digital",
+   "url": "https://www.laprensa.com.ar/Milei-Estoy-escribiendo-la-mejor-pagina-de-la-historia-argentina-578371.note.aspx",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Lula recibirá el “Premio José Mujica” el 4 de diciembre en la explanada de la Intendencia de Montevideo",
-   "medio": "LaRed21",
-   "url": "https://www.lr21.com.uy/politica/1501102-lula-da-silva-primer-premio-jose-mujica",
+   "titulo": "\"Uruguay felicita a Alberto Núñez Feijóo por la victoria alcanzada\": el presidente Orsi se expresó",
+   "medio": "Teledoce.com",
+   "url": "https://www.teledoce.com/telemundo/nacionales/uruguay-felicita-a-alberto-nunez-feijoo-por-la-victoria-alcanzada-el-presidente-orsi-se-expreso-tras-las-elecciones-en-espana/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Chavismo da marcha atrás y acata fallos de Sala IV sobre el Presupuesto 2027",
-   "medio": "Delfino.cr",
-   "url": "https://delfino.cr/2026/11/chavismo-da-marcha-atras-y-acata-fallos-de-sala-iv-sobre-el-presupuesto-2027",
+   "titulo": "¿Qué pasará con el Presupuesto 2027 tras el rechazo de la Asamblea Legislativa?",
+   "medio": "Teletica",
+   "url": "https://www.teletica.com/politica/que-pasara-con-el-presupuesto-2027-tras-el-rechazo-de-la-asamblea-legislativa_422104",
    "region": "COSTA RICA",
    "tema": "Asamblea Legislativa"
   },
   {
-   "titulo": "El PP de Feijóo gana las elecciones en España y podrá formar gobierno con Vox con una amplia mayoría",
-   "medio": "Visión 360",
-   "url": "https://www.vision360.bo/noticias/2026/11/29/79539-el-pp-de-feijoo-gana-las-elecciones-en-espana-y-podra-formar-gobierno-con-vox-con-una-amplia-mayoria",
+   "titulo": "Sheinbaum, Senado y elecciones 2027: últimas noticias de política en México hoy 30 de noviembre de 2026",
+   "medio": "Milenio on MSN",
+   "url": "https://www.msn.com/es-mx/noticias/mexico/sheinbaum-senado-y-elecciones-2027-%C3%BAltimas-noticias-de-pol%C3%ADtica-en-m%C3%A9xico-hoy-30-de-noviembre-de-2026/ar-AA2ixVHM",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Alessandro Baricco urge a ser \"visionarios\" y no temer a la IA en la FIL de Guadalajara",
-   "medio": "Yahoo",
-   "url": "https://es-us.noticias.yahoo.com/alessandro-baricco-urge-ser-visionarios-214936472.html",
+   "titulo": "Wall Street arranca en positivo impulsado por Anthropic y Tesla",
+   "medio": "El Nuevo Día",
+   "url": "https://www.elnuevodia.com/negocios/economia/notas/wall-street-arranca-en-positivo-impulsado-por-anthropic-y-tesla/",
    "region": "MUNDO",
-   "tema": "Inteligencia Artificial"
+   "tema": "Wall Street"
   },
   {
-   "titulo": "Milei celebró el triunfo del PP en España: \"Ganó la libertad, perdió el socialismo\"",
-   "medio": "Diario El Sol Mendoza",
-   "url": "https://www.elsol.com.ar/el-pais/milei-celebro-el-triunfo-del-pp-en-espana-gano-la-libertad-perdio-el-socialismo/",
+   "titulo": "\"Estoy escribiendo la mejor página de la historia argentina\", aseguró Javier Milei",
+   "medio": "Diario UNO",
+   "url": "https://www.diariouno.com.ar/politica/estoy-escribiendo-la-mejor-pagina-la-historia-argentina-aseguro-javier-milei-n1621422",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Efemérides de hoy: qué pasó un 29 de noviembre",
-   "medio": "Radio Natagalá",
-   "url": "https://radionatagala.com/efemerides-de-hoy-que-paso-un-29-de-noviembre-2/",
-   "region": "URUGUAY",
-   "tema": "Luis Alberto Lacalle"
-  },
-  {
-   "titulo": "Aeropuertos y fronteras terrestres registraron afectaciones por falla en sistemas del Poder Judicial",
-   "medio": "Periódico La República (Costa Rica)",
-   "url": "https://www.larepublica.net/aeropuertos-y-fronteras-terrestres-registraron-afectaciones-por-falla-en-sistemas-del-poder-judicial/",
-   "region": "COSTA RICA",
-   "tema": "Poder Judicial"
-  },
-  {
-   "titulo": "El PP gana las elecciones en España y podrá gobernar con ultraderecha con amplia mayoría",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/america/agencias/2026/11/30/el-pp-gana-las-elecciones-en-espana-y-podra-gobernar-con-ultraderecha-con-amplia-mayoria/",
-   "region": "ESPAÑA",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Rebelión de dos de las acciones menos queridas por Wall Street",
-   "medio": "Bolsamania",
-   "url": "https://www.bolsamania.com/noticias/pulsos/rebelion-dos-acciones-menos-queridas-wall-street--24273130.html",
-   "region": "MUNDO",
-   "tema": "Wall Street"
-  },
-  {
-   "titulo": "#PRODUprimetime con Ríchard Izarra desde México: Andrea Bilbatúa de Newart",
-   "medio": "produ",
-   "url": "https://www.produ.com/television/noticias/produprimetime-con-richard-izarra-desde-mexico-andrea-bilbatua-de-newart/",
-   "region": "ARGENTINA",
-   "tema": "Ratings TV"
-  },
-  {
-   "titulo": "Rafa Villanueva volvió a Canal 12: La emotiva bienvenida de sus compañeros.",
-   "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/espectaculo/rafa-villanueva-volvio-a-canal-12-la-emotiva-bienvenida-de-sus-companeros-26906",
+   "titulo": "Gran Hermano Uruguay elimina esta noche: quién se fue el domingo y cómo quedan las encuestas de los tres que…",
+   "medio": "Telebajocero",
+   "url": "https://www.telebajocero.com/gran-hermano/gran-hermano-uruguay-elimina-esta-noche-quien-se-fue-el-domingo-y-como-quedan-las-encuestas-los-tres-que-siguen-n1362031",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "País recibiría menos donaciones y tendría condiciones crediticias menos favorables en 2028 según Mideplan",
-   "medio": "Prensa Mercosur",
-   "url": "https://prensamercosur.org/2026/11/29/pais-recibiria-menos-donaciones-y-tendria-condiciones-crediticias-menos-favorables-en-2028-segun-mideplan/",
+   "titulo": "Presupuesto 2027 con recorte al FEES y al Poder Judicial “sería fraude constitucional”, según experto",
+   "medio": "Periódico La República",
+   "url": "https://www.larepublica.net/presupuesto-2027-con-recorte-al-fees-y-al-poder-judicial-seria-fraude-constitucional-segun-experto/",
    "region": "COSTA RICA",
-   "tema": "Banco Central"
+   "tema": "Poder Judicial"
   },
   {
-   "titulo": "Dos bancos de Wall Street apuestan a los bonos argentinos para 2027",
-   "medio": "www.examedia.com.ar",
-   "url": "https://www.examedia.com.ar/portada/post/88323146",
+   "titulo": "Grok Bot Is Retiring Group Chats. Here’s What Happens to Your Files",
+   "medio": "Tesla North",
+   "url": "https://teslanorth.com/2026/11/30/grok-bot-group-chats-read-only-files/",
    "region": "MUNDO",
-   "tema": "Wall Street"
+   "tema": "Grok Bot"
   },
   {
-   "titulo": "Ratings del sábado: Telefe ganó el día",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-sabado-telefe-gano-el-dia-2026-11-28/",
+   "titulo": "Rating: El Trece ubicó a Bandido entre los cinco programas más vistos del día",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/11/30/rating-trece-ubico-bandido-cinco-programas-mas-vistos-dia/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Fernando Muslera anunció su retiro tras la final de la Libertadores",
-   "medio": "El Litoral",
-   "url": "https://www.ellitoral.com/deportes/fernando-muslera-estudiantes-palmeiras-copa-libertadores-retiro-futbol-seleccion-uruguaya-galatasaray_0_JWya7J50t9.html",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
+   "titulo": "Banco Central advierte sobre riesgos del fenómeno de El Niño para la inflación",
+   "medio": "Monumental",
+   "url": "https://www.monumental.co.cr/2026/11/30/banco-central-advierte-sobre-riesgos-del-fenomeno-de-el-nino-para-la-inflacion/",
+   "region": "COSTA RICA",
+   "tema": "Banco Central"
   },
   {
-   "titulo": "Reino Unido — Muse: el agente de IA de Meta y cuándo conviene usarlo",
-   "medio": "Prensa Mercosur",
-   "url": "https://prensamercosur.org/2026/11/29/reino-unido-muse-el-agente-de-ia-de-meta-y-cuando-conviene-usarlo/",
-   "region": "MUNDO",
-   "tema": "Grok Bot"
-  },
-  {
-   "titulo": "Lautaro Martínez sueña con heredar la 10 de Messi en la Selección Argentina: Me encantaría",
-   "medio": "Diario Panorama",
-   "url": "https://www.diariopanorama.com/noticia/574570/lautaro-martinez-suena-heredar-10-messi-seleccion-argentina-me-encantaria",
-   "region": "ARGENTINA",
-   "tema": "Lionel Messi"
-  },
-  {
-   "titulo": "Fernando Muslera anunció su retiro del fútbol tras la derrota de Estudiantes en la final de la Copa…",
-   "medio": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/deportes/fernando-muslera-anuncio-su-retiro-del-futbol-tras-la-derrota-de-estudiantes-en-la-final-de-la-copa-libertadores-4818067/",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
-  },
-  {
-   "titulo": "Francia vence a los Springboks en la final del Campeonato de Naciones",
-   "medio": "bitacora.com.uy",
-   "url": "https://bitacora.com.uy/francia-vence-a-los-springboks-en-la-final-del-campeonato-de-naciones/",
-   "region": "MUNDO",
-   "tema": "Grok Bot"
-  },
-  {
-   "titulo": "Jorge Macri celebró el triunfo del PP en España: \"Eligió dejar atrás el socialismo\"",
-   "medio": "Crónica",
-   "url": "https://www.cronica.com.ar/politica/jorge-macri-celebro-el-triunfo-del-pp-en-espana-eligio-dejar-atras-el-socialismo/",
-   "region": "ARGENTINA",
-   "tema": "Jorge Macri"
-  },
-  {
-   "titulo": "Forlán sobre el retiro de Muslera: \"Hubiera sido redondo retirarse ganando la Copa Libertadores\"",
-   "medio": "Telenoche",
-   "url": "https://www.telenoche.com.uy/deportes/forlan-el-retiro-muslera-hubiera-sido-redondo-retirarse-ganando-la-copa-libertadores-n5407894/amp",
-   "region": "URUGUAY",
-   "tema": "Diego Forlán"
-  },
-  {
-   "titulo": "Agent Computer de ASUS ordena sus PC para correr agentes de IA en local",
-   "medio": "Tecnología Geek",
-   "url": "https://tecnologiageek.com/agent-computer-de-asus-ia-local/",
-   "region": "MUNDO",
-   "tema": "Hermes Agent"
-  },
-  {
-   "titulo": "Alineaciones Boca Juniors vs Gimnasia La Plata, Liga Profesional Argentina 2026",
-   "medio": "Caracol Radio",
-   "url": "https://caracol.com.co/resultados/futbol/argentina/2026/directo/cuartos_a_1_6b08134c88e0996/alineaciones/",
-   "region": "ARGENTINA",
-   "tema": "Boca Juniors"
-  },
-  {
-   "titulo": "M registra un movimiento de +8.72% con una rotación de 1.01x la mediana en los datos de CMC",
-   "medio": "CoinMarketCap",
-   "url": "https://coinmarketcap.com/es/top-stories/6b0cc61c3c07e08d7a91c05f/",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "MARA vende más de 13.500 Bitcoin por más de 1.000 millones de dólares para liquidar sus préstamos en BTC",
-   "medio": "Bitfinanzas",
-   "url": "https://bitfinanzas.com/mara-vende-bitcoin-liquidar-prestamos-energia-ia/",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Papa León XIV pide pasos concretos hacia la paz durante el Adviento",
-   "medio": "El Heraldo de San Luis Potosí.",
-   "url": "https://elheraldoslp.com.mx/new/2026/11/29/papa-leon-xiv-pide-pasos-concretos-hacia-la-paz-durante-el-adviento-2/",
+   "titulo": "Papa León XIV convoca a cardenales al Vaticano para consistorio extraordinario en febrero de 2027",
+   "medio": "EL UNIVERSAL",
+   "url": "https://www.eluniversal.com/internacional/246464/papa-leon-xiv-convoca-a-cardenales-al-vaticano-para-consistorio-extraordinario-en-febrero-de-2027",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Dow Jones gana casi 600 puntos y alcanza su mejor semana desde 2022",
-   "medio": "Comercio TV",
-   "url": "https://www.comercio.tv/p/dow-jones-gana-casi-600-puntos-y-alcanza-su-mejor-semana-desde-2022",
-   "region": "MUNDO",
-   "tema": "S&P 500"
+   "titulo": "Rating: Telefe lideró el domingo y MasterChef Celebrity encabezó las mediciones",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/11/30/rating-telefe-lidero-domingo-masterchef-celebrity-encabezo-mediciones/",
+   "region": "ARGENTINA",
+   "tema": "Ratings TV"
   },
   {
-   "titulo": "Agentes de IA disparan las compras del Black Friday, según Stripe",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/tecnologia/agentes-de-ia-disparan-las-compras-del-black-friday-segun-stripe/",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
-  },
-  {
-   "titulo": "Stripe: agentes de IA baten récord en Black Friday",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/stripe-agentes-de-ia-baten-record-en-black-friday/",
+   "titulo": "El sistema de agentes de IA de RepIndex.ai irrumpe como monitor de las elecciones del 29-N y encuentra un…",
+   "medio": "El Independiente",
+   "url": "https://www.elindependiente.com/economia/empresas/2026/11/30/el-sistema-de-agentes-de-ia-de-repindex-ai-irrumpe-como-monitor-de-las-elecciones-del-29-n-y-encuentra-un-hueco-entre-las-empresas-de-sondeo-que-mas-aciertan/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "El CEO de Nvidia declarará ante el Congreso de EE. UU. por presunto envío de chips a China",
-   "medio": "Canal 9 Bío Bío Televisión",
-   "url": "https://www.canal9.cl/episodios/2026/11/29/ceo-de-nvidia-comparecera-ante-el-congreso-de-eeuu-por-el-presunto-desvio-de-chips-a-china",
+   "titulo": "Kicillof y Espinoza supervisaron las obras del Polideportivo Lionel Messi en La Matanza",
+   "medio": "Agencia Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/politica/kicillof-y-espinoza-supervisaron-las-obras-del-polideportivo-lionel-messi-en-la-matanza_a6b0d8df286325760619a49dc",
+   "region": "ARGENTINA",
+   "tema": "Lionel Messi"
+  },
+  {
+   "titulo": "Los agentes de IA tendrán autonomía gradual, pero bajo control humano: Oracle",
+   "medio": "DPL News",
+   "url": "https://dplnews.com/agentes-de-ia-tendran-autonomia-gradual-oracle/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "Argentina. Jorge Macri cierra divisiones de un secundario nocturno, a pocos días del final del ciclo lectivo",
+   "medio": "Resumen Latinoamericano",
+   "url": "https://www.resumenlatinoamericano.org/2026/11/30/argentina-jorge-macri-cierra-divisiones-de-un-secundario-nocturno-a-pocos-dias-del-final-del-ciclo-lectivo/",
+   "region": "ARGENTINA",
+   "tema": "Jorge Macri"
+  },
+  {
+   "titulo": "Escándalo de Nvidia pone bajo la lupa el acceso de China a tecnología de chips de EEUU",
+   "medio": "Associated Press News on MSN",
+   "url": "https://www.msn.com/es-us/tecnolog%C3%ADa/empresas-de-tecnolog%C3%ADa/esc%C3%A1ndalo-de-nvidia-pone-bajo-la-lupa-el-acceso-de-china-a-tecnolog%C3%ADa-de-chips-de-eeuu/ar-AA2izsID",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
