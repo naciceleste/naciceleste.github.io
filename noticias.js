@@ -1,221 +1,235 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "items": [
   {
-   "titulo": "Anthropic retrasa el preentrenamiento de su próximo modelo de IA y pide más controles",
-   "medio": "EFE",
-   "url": "https://efe.com/ciencia-y-tecnologia/2026-11-30/anthropic-retrasa-preentrenamiento-proximo-modelo-ia/",
+   "titulo": "RDEco: cómo la inteligencia artificial facilita las estafas digitales y qué pueden hacer los usuarios para…",
+   "medio": "Radio Hache 97.7",
+   "url": "https://radiohache.com/articulo/rdeco-como-la-inteligencia-artificial-facilita-las-estafas-digitales-y-que-pueden-hacer-los-usuarios-para-protegerse.php",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Milei: “Estoy escribiendo la mejor página de la historia argentina”",
-   "medio": "La Prensa Digital",
-   "url": "https://www.laprensa.com.ar/Milei-Estoy-escribiendo-la-mejor-pagina-de-la-historia-argentina-578371.note.aspx",
+   "titulo": "Milei: \"Estoy escribiendo la mejor página de la historia argentina\"",
+   "medio": "El Cronista | Chascomús",
+   "url": "https://www.elcronista.ar/milei-estoy-escribiendo-la-mejor-pagina-de-la-historia-argentina",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "\"Uruguay felicita a Alberto Núñez Feijóo por la victoria alcanzada\": el presidente Orsi se expresó",
-   "medio": "Teledoce.com",
-   "url": "https://www.teledoce.com/telemundo/nacionales/uruguay-felicita-a-alberto-nunez-feijoo-por-la-victoria-alcanzada-el-presidente-orsi-se-expreso-tras-las-elecciones-en-espana/",
+   "titulo": "Orsi en inauguración de Aventura Shopping: “Uruguay está generando expectativas”",
+   "medio": "Medios Públicos",
+   "url": "https://mediospublicos.uy/orsi-en-inauguracion-de-aventura-shopping-uruguay-esta-generando-expectativas/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "¿Qué pasará con el Presupuesto 2027 tras el rechazo de la Asamblea Legislativa?",
-   "medio": "Teletica",
-   "url": "https://www.teletica.com/politica/que-pasara-con-el-presupuesto-2027-tras-el-rechazo-de-la-asamblea-legislativa_422104",
+   "titulo": "El presupuesto nacional: ¿el dilema del prisionero, cooperar o traicionar, entre los poderes de la República?",
+   "medio": "Delfino.cr",
+   "url": "https://delfino.cr/2026/12/el-presupuesto-nacional-el-dilema-del-prisionero-cooperar-o-traicionar-entre-los-poderes-de-la-republica",
    "region": "COSTA RICA",
    "tema": "Asamblea Legislativa"
   },
   {
-   "titulo": "Sheinbaum, Senado y elecciones 2027: últimas noticias de política en México hoy 30 de noviembre de 2026",
-   "medio": "Milenio on MSN",
-   "url": "https://www.msn.com/es-mx/noticias/mexico/sheinbaum-senado-y-elecciones-2027-%C3%BAltimas-noticias-de-pol%C3%ADtica-en-m%C3%A9xico-hoy-30-de-noviembre-de-2026/ar-AA2ixVHM",
+   "titulo": "España gira a la derecha: el fin de una Era política",
+   "medio": "AlMomento.net",
+   "url": "https://almomento.net/espana-gira-a-la-derecha-el-fin-de-una-era-politica/",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control",
-   "medio": "Gestión",
-   "url": "https://gestion.pe/mundo/internacional/openai-y-anthropic-piden-limites-a-la-ia-por-riesgo-a-perder-el-control-noticia/",
+   "titulo": "¿Cuánta electricidad consume la inteligencia artificial? El reto de los centros de datos",
+   "medio": "ENTER.CO",
+   "url": "https://www.enter.co/chips-bits/cuanta-electricidad-consume-la-inteligencia-artificial-el-reto-de-los-centros-de-datos/",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "\"Estoy escribiendo la mejor página de la historia argentina\", aseguró Javier Milei",
-   "medio": "Diario UNO",
-   "url": "https://www.diariouno.com.ar/politica/estoy-escribiendo-la-mejor-pagina-la-historia-argentina-aseguro-javier-milei-n1621422",
+   "titulo": "Javier Milei dijo que está escribiendo \"la mejor página de la historia argentina\"",
+   "medio": "Diario El Sol Mendoza",
+   "url": "https://www.elsol.com.ar/el-pais/javier-milei-dijo-que-esta-escribiendo-la-mejor-pagina-de-la-historia-argentina/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Caza deportiva: la polémica decisión de Lacalle Pou quedó firme tras el fallo judicial",
-   "medio": "Caras y Caretas",
-   "url": "https://www.carasycaretas.com.uy/politica/caza-deportiva-la-polemica-decision-lacalle-pou-quedo-firme-el-fallo-judicial-n101498",
+   "titulo": "León XIV inició su gira por Sudamérica: el domingo llega a la Argentina",
+   "medio": "Perspectiva Sur",
+   "url": "https://www.perspectivasur.com/1048365207-leon-xiv-inicio-su-gira-por-sudamerica-el-domingo-llega-a-la-argentina",
    "region": "URUGUAY",
    "tema": "Luis Alberto Lacalle"
   },
   {
-   "titulo": "Presupuesto 2027 con recorte al FEES y al Poder Judicial “sería fraude constitucional”, según experto",
-   "medio": "Periódico La República",
-   "url": "https://www.larepublica.net/presupuesto-2027-con-recorte-al-fees-y-al-poder-judicial-seria-fraude-constitucional-segun-experto/",
+   "titulo": "Chinchilla califica de “barbaridad” el veto a relatora de la ONU en Costa Rica",
+   "medio": "CRprensa.com",
+   "url": "https://crprensa.com/2026/12/01/chinchilla-califica-de-barbaridad-el-veto-a-relatora-de-la-onu-en-costa-rica/",
    "region": "COSTA RICA",
    "tema": "Poder Judicial"
   },
   {
-   "titulo": "PP y Vox negocian a contrarreloj para intentar formar gobierno en un mes",
-   "medio": "Expansión",
-   "url": "https://www.expansion.com/elecciones/elecciones-generales/2026/11/30/pp-vox-negocian-contrarreloj-intentar-formar-gobierno-mes.html",
+   "titulo": "Estados Unidos advierte al próximo Gobierno de España: esperan que siga subiendo el gasto militar hasta el…",
+   "medio": "MARCA",
+   "url": "https://amp.marca.com/tiramillas/politica/2026/12/01/estados-unidos-advierte-proximo-gobierno-espana-esperan-siga-subiendo-gasto-militar-5-pib.html",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Wall Street abre en verde impulsado por Tesla, Anthropic y atento a Nvidia",
-   "medio": "BioBioChile on MSN",
-   "url": "https://www.msn.com/es-cl/dinero/principales-cotizaciones/wall-street-abre-en-verde-impulsado-por-tesla-anthropic-y-atento-a-nvidia/ar-AA2iyxRG",
+   "titulo": "Muere Warren Buffett, el legendario ‘Oráculo de Omaha’ y magnate de Wall Street, a los 96 años",
+   "medio": "laparadoja.com.mx",
+   "url": "https://laparadoja.com.mx/2026/12/muere-warren-buffett-el-legendario-oraculo-de-omaha-y-magnate-de-wall-street-a-los-96-anos",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Rating: El Trece ubicó a Bandido entre los cinco programas más vistos del día",
-   "medio": "El Intransigente",
-   "url": "https://elintransigente.com/2026/11/30/rating-trece-ubico-bandido-cinco-programas-mas-vistos-dia/",
+   "titulo": "Rating del lunes 30 de noviembre en Chile: cómo le fue a CHV, Mega, Canal 13 y TVN",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/servicios/noticia/rating-del-lunes-30-de-noviembre-en-chile-como-le-fue-a-chv-mega-canal-13-y-tvn/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Gran Hermano Uruguay elimina esta noche: quién se fue el domingo y cómo quedan las encuestas de los tres que…",
-   "medio": "Telebajocero",
-   "url": "https://www.telebajocero.com/gran-hermano/gran-hermano-uruguay-elimina-esta-noche-quien-se-fue-el-domingo-y-como-quedan-las-encuestas-los-tres-que-siguen-n1362031",
+   "titulo": "La foto hot de La Tora Villar que anticipó el verano y revolucionó las redes",
+   "medio": "NewsDigitales",
+   "url": "https://www.newsdigitales.com/farandula/351427-la-foto-hot-de-la-tora-villar-que-anticipo-el-verano-y-revoluciono-las-redes/",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Banco Central advierte sobre riesgos del fenómeno de El Niño para la inflación",
-   "medio": "Monumental",
-   "url": "https://www.monumental.co.cr/2026/11/30/banco-central-advierte-sobre-riesgos-del-fenomeno-de-el-nino-para-la-inflacion/",
+   "titulo": "Los países de la OCDE con la inflación energética más baja: Costa Rica 0.9 % y México 1.6 %",
+   "medio": "Revista Mercado",
+   "url": "https://revistamercado.do/market-brief/finanzas/inflacion-energetica-ocde-costa-rica-mexico/",
    "region": "COSTA RICA",
    "tema": "Banco Central"
   },
   {
-   "titulo": "Wall Street arranca en positivo impulsado por Anthropic y Tesla",
-   "medio": "El Nuevo Día",
-   "url": "https://www.elnuevodia.com/negocios/economia/notas/wall-street-arranca-en-positivo-impulsado-por-anthropic-y-tesla/",
+   "titulo": "Quién era Warren Buffett, el legendario inversor de Wall Street que murió a los 96 años",
+   "medio": "TN",
+   "url": "https://tn.com.ar/internacional/2026/12/01/quien-era-warren-buffett-el-legendario-inversor-de-wall-street-que-murio-a-los-96-anos/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Rating: Telefe lideró el domingo y MasterChef Celebrity encabezó las mediciones",
-   "medio": "El Intransigente",
-   "url": "https://elintransigente.com/2026/11/30/rating-telefe-lidero-domingo-masterchef-celebrity-encabezo-mediciones/",
+   "titulo": "Julio Marchant hosts old Boca teammates as Copa Argentina final comes to Madre de Ciudades",
+   "medio": "懂球帝",
+   "url": "https://m.dongqiudi.com/en/news/305565",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Mundial sub-17: Uruguay quedó eliminado por penales ante Croacia en 16vos de final",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Deportes/Mundial-sub-17-Uruguay-quedo-eliminado-por-penales-ante-Croacia-en-16vos-de-final-uc983930",
+   "titulo": "Uruguay quedó eliminado del Mundial Sub-17 tras caer por penales ante Croacia",
+   "medio": "FM Gente",
+   "url": "https://www.fmgente.com.uy/noticias/uruguay-quedo-eliminado-mundial-sub17-84934.html",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
   {
-   "titulo": "Grok Bot Is Retiring Group Chats. Here’s What Happens to Your Files",
-   "medio": "Tesla North",
-   "url": "https://teslanorth.com/2026/11/30/grok-bot-group-chats-read-only-files/",
+   "titulo": "Más de 30 artistas donan obras para financiar la reconstrucción de La Posada del Alivio",
+   "medio": "Delfino.cr",
+   "url": "https://delfino.cr/2026/12/mas-de-30-artistas-donan-obras-para-financiar-la-reconstruccion-de-la-posada-del-alivio",
+   "region": "COSTA RICA",
+   "tema": "Sinpe Movil"
+  },
+  {
+   "titulo": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/tecno/2026/12/01/demandan-a-elon-musk-y-xai-por-crear-imagenes-explicitas-de-ninos-reales-con-grok/",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Kicillof y Espinoza supervisaron las obras del Polideportivo Lionel Messi en La Matanza",
-   "medio": "Agencia Noticias Argentinas",
-   "url": "https://noticiasargentinas.com/politica/kicillof-y-espinoza-supervisaron-las-obras-del-polideportivo-lionel-messi-en-la-matanza_a6b0d8df286325760619a49dc",
+   "titulo": "Kicillof y Espinoza recorrieron el Polideportivo Lionel Messi",
+   "medio": "Impacto Castex",
+   "url": "https://impactocastex.com.ar/politica/20623/kicillof-y-espinoza-recorrieron-el-polideportivo-lionel-messi",
    "region": "ARGENTINA",
    "tema": "Lionel Messi"
   },
   {
-   "titulo": "Mundial sub-17: la cargada del arquero croata que no le costó la expulsión ante Uruguay",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Deportes/Mundial-sub-17-la-cargada-del-arquero-croata-que-no-le-costo-la-expulsion-ante-Uruguay-uc983979",
+   "titulo": "Fin del sueño para Uruguay en el Mundial sub 17 tras caer ante Croacia",
+   "medio": "Caras y Caretas",
+   "url": "https://www.carasycaretas.com.uy/deportes/fin-del-sueno-uruguay-el-mundial-sub-17-caer-croacia-n101528",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
   {
-   "titulo": "xAI Weekly: Grok Bot se expande, bajan los precios de herramientas y Build se retira",
-   "medio": "Big Hat Group",
-   "url": "https://www.bighatgroup.com/es/blog/xai-weekly-2026-11-23/",
+   "titulo": "¿Cuánto cuesta la IA en 2026? La comparación de precios completa",
+   "medio": "Fello AI",
+   "url": "https://felloai.com/es/comparacion-precios-ia/",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Argentina. Jorge Macri cierra divisiones de un secundario nocturno, a pocos días del final del ciclo lectivo",
-   "medio": "Resumen Latinoamericano",
-   "url": "https://www.resumenlatinoamericano.org/2026/11/30/argentina-jorge-macri-cierra-divisiones-de-un-secundario-nocturno-a-pocos-dias-del-final-del-ciclo-lectivo/",
+   "titulo": "Macri presentó su documental junto a Karina Milei y Patricia Bullrich",
+   "medio": "LV12",
+   "url": "https://www.lv12.com.ar/mauricio-macri/macri-presento-su-documental-junto-karina-milei-y-patricia-bullrich-n207454",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   },
   {
-   "titulo": "Forlán sobre el retiro de Muslera: Hubiera sido redondo retirarse ganando la Copa Libertadores",
-   "medio": "Telenoche",
-   "url": "https://www.telenoche.com.uy/deportes/forlan-el-retiro-muslera-hubiera-sido-redondo-retirarse-ganando-la-copa-libertadores-n5407894",
+   "titulo": "Futbolistas que cambiaron de deporte y sorprendieron al mundo",
+   "medio": "Deportes TVC",
+   "url": "https://www.deportestvc.com/futbol-internacional/futbolistas-que-cambiaron-de-deporte-y-sorprendieron-al-mundo-2026-12-01",
    "region": "URUGUAY",
    "tema": "Diego Forlán"
   },
   {
-   "titulo": "El precio del Bitcoin hoy, 30 de noviembre: el Bitcoin desciende hasta los 59.621,06 dólares",
-   "medio": "Expansión",
-   "url": "https://www.expansion.com/mercados/bitcoin/2026/11/30/precio-bitcoin-hoy-30-noviembre-bitcoin-desciende-59-621-06-dolares.html",
+   "titulo": "Cómo ver usuarios en Linux: comandos y consejos prácticos",
+   "medio": "Hostinger",
+   "url": "https://www.hostinger.com/co/tutoriales/como-ver-usuarios-en-linux/",
    "region": "MUNDO",
-   "tema": "Bitcoin"
+   "tema": "Hermes Agent"
   },
   {
-   "titulo": "Semifinales definidas: River-Independiente y Rosario Central-Boca, por un lugar en la final",
-   "medio": "AFA",
-   "url": "https://www.afa.com.ar/es/posts/semifinales-definidas-river-independiente-y-rosario-central-boca-por-un-lugar-en-la-final",
+   "titulo": "Boca Juniors se prepara para una nueva final de Copa Argentina ante Platense",
+   "medio": "Cadena 3 Argentina",
+   "url": "https://www.cadena3.com/noticia/deportes/boca-juniors-se-prepara-para-una-nueva-final-de-copa-argentina-ante-platense_618267",
    "region": "ARGENTINA",
    "tema": "Boca Juniors"
   },
   {
-   "titulo": "Noticias cripto de hoy: Galaxy invierte en Sky y Binance intercambia BTC del SAFU",
-   "medio": "CoinMarketCap",
-   "url": "https://coinmarketcap.com/academy/es/article/crypto-news-today-nov-30-2026",
+   "titulo": "American Bitcoin acuerda hasta USD $460 millones con Hut 8 por sus sitios mineros",
+   "medio": "DiarioBitcoin",
+   "url": "https://www.diariobitcoin.com/mineria/american-bitcoin-acuerda-hasta-usd-460-millones-con-hut-8-por-sus-sitios-mineros/",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Papa León XIV convoca a cardenales al Vaticano para consistorio extraordinario en febrero de 2027",
-   "medio": "EL UNIVERSAL",
-   "url": "https://www.eluniversal.com/internacional/246464/papa-leon-xiv-convoca-a-cardenales-al-vaticano-para-consistorio-extraordinario-en-febrero-de-2027",
+   "titulo": "American Bitcoin recibirá hasta $460 millones de Hut 8 para desalojar sitios de minería",
+   "medio": "CoinMarketCap",
+   "url": "https://coinmarketcap.com/academy/es/article/american-bitcoin-hut-8-460-million-sites",
+   "region": "MUNDO",
+   "tema": "Bitcoin"
+  },
+  {
+   "titulo": "Papa León XIV celebrará a la Virgen de Guadalupe en Roma",
+   "medio": "gamavision.com",
+   "url": "https://gamavision.com/noticias/papa-leon-xiv-celebrara-a-la-virgen-de-guadalupe-en-roma",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "S&P 500 cerró la última jornada del mes al alza, pero registró su peor noviembre desde 2008",
+   "titulo": "S&P 500 sube por repunte de la IA y con la atención en testimonio del CEO de Nvidia en el Congreso",
    "medio": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/mercados/sp-500-avanza-con-el-repunte-de-la-ia-y-la-atencion-del-mercado-puesta-en-la-fed/",
+   "url": "https://www.bloomberglinea.com/mercados/sp-500-sube-por-repunte-de-la-ia-y-con-la-atencion-en-testimonio-del-ceo-de-nvidia-en-el-congreso/",
    "region": "MUNDO",
    "tema": "S&P 500"
   },
   {
-   "titulo": "El sistema de agentes de IA de RepIndex.ai irrumpe como monitor de las elecciones del 29-N y encuentra un…",
-   "medio": "El Independiente",
-   "url": "https://www.elindependiente.com/economia/empresas/2026/11/30/el-sistema-de-agentes-de-ia-de-repindex-ai-irrumpe-como-monitor-de-las-elecciones-del-29-n-y-encuentra-un-hueco-entre-las-empresas-de-sondeo-que-mas-aciertan/",
+   "titulo": "SailPoint y AWS: identidad para agentes de IA",
+   "medio": "NeoTeo",
+   "url": "https://www.neoteo.com/es/sailpoint-anuncia-integraciones-de-identidad-de-agentes-de-ia-con-aws",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Los agentes de IA tendrán autonomía gradual, pero bajo control humano: Oracle",
-   "medio": "DPL News",
-   "url": "https://dplnews.com/agentes-de-ia-tendran-autonomia-gradual-oracle/",
+   "titulo": "SailPoint añade control de identidad de agentes IA en AWS",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/sailpoint-anade-control-de-identidad-de-agentes-ia-en-aws/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Escándalo de Nvidia pone bajo la lupa el acceso de China a tecnología de chips de EEUU",
-   "medio": "Associated Press News on MSN",
-   "url": "https://www.msn.com/es-us/tecnolog%C3%ADa/empresas-de-tecnolog%C3%ADa/esc%C3%A1ndalo-de-nvidia-pone-bajo-la-lupa-el-acceso-de-china-a-tecnolog%C3%ADa-de-chips-de-eeuu/ar-AA2izsID",
+   "titulo": "“No creí que fuera una espía china”, dice CEO de Nvidia ante el Congreso",
+   "medio": "Telemundo",
+   "url": "https://www.telemundo.com/noticias/noticias-telemundo/shorts/no-crei-que-fuera-una-espia-china-dice-ceo-de-nvidia-ante-el-congreso-tmvo13250068",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
