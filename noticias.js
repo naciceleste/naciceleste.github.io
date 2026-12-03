@@ -1,235 +1,151 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "items": [
   {
-   "titulo": "RDEco: cómo la inteligencia artificial facilita las estafas digitales y qué pueden hacer los usuarios para…",
-   "medio": "Radio Hache 97.7",
-   "url": "https://radiohache.com/articulo/rdeco-como-la-inteligencia-artificial-facilita-las-estafas-digitales-y-que-pueden-hacer-los-usuarios-para-protegerse.php",
+   "titulo": "Instagram penalizará los vídeos y audios con inteligencia artificial que no estén identificados",
+   "medio": "Libertad Digital",
+   "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-02/instagram-penalizara-los-videos-y-audios-con-inteligencia-artificial-que-no-esten-identificados-7501242/",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Milei: \"Estoy escribiendo la mejor página de la historia argentina\"",
-   "medio": "El Cronista | Chascomús",
-   "url": "https://www.elcronista.ar/milei-estoy-escribiendo-la-mejor-pagina-de-la-historia-argentina",
+   "titulo": "Javier Milei en la gala de minería: «Se terminó la Argentina del populismo y lo vamos a ver el año que viene…",
+   "medio": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/politica/javier-milei-hablara-en-la-gala-de-la-mineria-argentina-por-los-50-anos-de-panorama-minero-4823661/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Orsi en inauguración de Aventura Shopping: “Uruguay está generando expectativas”",
-   "medio": "Medios Públicos",
-   "url": "https://mediospublicos.uy/orsi-en-inauguracion-de-aventura-shopping-uruguay-esta-generando-expectativas/",
+   "titulo": "Yamandú Orsi llamó a empresas europeas a producir e innovar en Uruguay para alcanzar a todo el Mercosur",
+   "medio": "Telenoche",
+   "url": "https://www.telenoche.com.uy/nacionales/yamandu-orsi-llamo-empresas-europeas-producir-e-innovar-uruguay-alcanzar-todo-el-mercosur-n5408055",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "El presupuesto nacional: ¿el dilema del prisionero, cooperar o traicionar, entre los poderes de la República?",
-   "medio": "Delfino.cr",
-   "url": "https://delfino.cr/2026/12/el-presupuesto-nacional-el-dilema-del-prisionero-cooperar-o-traicionar-entre-los-poderes-de-la-republica",
-   "region": "COSTA RICA",
-   "tema": "Asamblea Legislativa"
-  },
-  {
-   "titulo": "España gira a la derecha: el fin de una Era política",
-   "medio": "AlMomento.net",
-   "url": "https://almomento.net/espana-gira-a-la-derecha-el-fin-de-una-era-politica/",
-   "region": "ESPAÑA",
-   "tema": "Política"
-  },
-  {
-   "titulo": "¿Cuánta electricidad consume la inteligencia artificial? El reto de los centros de datos",
-   "medio": "ENTER.CO",
-   "url": "https://www.enter.co/chips-bits/cuanta-electricidad-consume-la-inteligencia-artificial-el-reto-de-los-centros-de-datos/",
-   "region": "MUNDO",
-   "tema": "Inteligencia Artificial"
-  },
-  {
-   "titulo": "Javier Milei dijo que está escribiendo \"la mejor página de la historia argentina\"",
-   "medio": "Diario El Sol Mendoza",
-   "url": "https://www.elsol.com.ar/el-pais/javier-milei-dijo-que-esta-escribiendo-la-mejor-pagina-de-la-historia-argentina/",
-   "region": "ARGENTINA",
-   "tema": "Javier Milei"
-  },
-  {
-   "titulo": "León XIV inició su gira por Sudamérica: el domingo llega a la Argentina",
-   "medio": "Perspectiva Sur",
-   "url": "https://www.perspectivasur.com/1048365207-leon-xiv-inicio-su-gira-por-sudamerica-el-domingo-llega-a-la-argentina",
-   "region": "URUGUAY",
-   "tema": "Luis Alberto Lacalle"
-  },
-  {
-   "titulo": "Chinchilla califica de “barbaridad” el veto a relatora de la ONU en Costa Rica",
-   "medio": "CRprensa.com",
-   "url": "https://crprensa.com/2026/12/01/chinchilla-califica-de-barbaridad-el-veto-a-relatora-de-la-onu-en-costa-rica/",
+   "titulo": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa…",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/02/laura-fernandez-cuestiono-los-salarios-del-poder-judicial-en-medio-de-la-crisis-por-el-presupuesto-de-costa-rica-para-2027/",
    "region": "COSTA RICA",
    "tema": "Poder Judicial"
   },
   {
-   "titulo": "Estados Unidos advierte al próximo Gobierno de España: esperan que siga subiendo el gasto militar hasta el…",
-   "medio": "MARCA",
-   "url": "https://amp.marca.com/tiramillas/politica/2026/12/01/estados-unidos-advierte-proximo-gobierno-espana-esperan-siga-subiendo-gasto-militar-5-pib.html",
+   "titulo": "La espiral de revancha política amenaza con fracturar la convivencia social en España",
+   "medio": "Mundiario on MSN",
+   "url": "https://www.msn.com/es-es/noticias/other/la-espiral-de-revancha-pol%C3%ADtica-amenaza-con-fracturar-la-convivencia-social-en-espa%C3%B1a/ar-AA2iJbAr",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Muere Warren Buffett, el legendario ‘Oráculo de Omaha’ y magnate de Wall Street, a los 96 años",
-   "medio": "laparadoja.com.mx",
-   "url": "https://laparadoja.com.mx/2026/12/muere-warren-buffett-el-legendario-oraculo-de-omaha-y-magnate-de-wall-street-a-los-96-anos",
+   "titulo": "Los peligros de convertir a la inteligencia artificial en terapeuta",
+   "medio": "El Día",
+   "url": "https://www.eldia.com/marcasytendencias/los-peligros-de-convertir-a-la-inteligencia-artificial-en-terapeuta-marcasytendencias_1796251080",
    "region": "MUNDO",
-   "tema": "Wall Street"
+   "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Rating del lunes 30 de noviembre en Chile: cómo le fue a CHV, Mega, Canal 13 y TVN",
-   "medio": "La Tercera",
-   "url": "https://www.latercera.com/servicios/noticia/rating-del-lunes-30-de-noviembre-en-chile-como-le-fue-a-chv-mega-canal-13-y-tvn/",
+   "titulo": "Javier Milei apuntó a las elecciones de 2027 y lanzó una advertencia: \"Nadie va a votar para atrás\"",
+   "medio": "Diario de Cuyo",
+   "url": "https://www.diariodecuyo.com.ar/argentina/javier-milei-apunto-las-elecciones-2027-y-lanzo-una-advertencia-nadie-va-votar-atras-n6590181",
    "region": "ARGENTINA",
-   "tema": "Ratings TV"
+   "tema": "Javier Milei"
   },
   {
-   "titulo": "La foto hot de La Tora Villar que anticipó el verano y revolucionó las redes",
-   "medio": "NewsDigitales",
-   "url": "https://www.newsdigitales.com/farandula/351427-la-foto-hot-de-la-tora-villar-que-anticipo-el-verano-y-revoluciono-las-redes/",
+   "titulo": "Gustavo tras su salida de Gran Hermano Uruguay: la convivencia, el juego, su reinvención y el futuro",
+   "medio": "Subrayado",
+   "url": "https://www.subrayado.com.uy/gustavo-su-salida-gran-hermano-uruguay-la-convivencia-el-juego-su-reinvencion-y-el-futuro-n1025048",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Los países de la OCDE con la inflación energética más baja: Costa Rica 0.9 % y México 1.6 %",
-   "medio": "Revista Mercado",
-   "url": "https://revistamercado.do/market-brief/finanzas/inflacion-energetica-ocde-costa-rica-mexico/",
-   "region": "COSTA RICA",
-   "tema": "Banco Central"
+   "titulo": "España y el regreso de la política de las mayorías",
+   "medio": "Diario de Cuyo",
+   "url": "https://www.diariodecuyo.com.ar/columnas-opinion/espana-y-el-regreso-la-politica-las-mayorias-n6590141",
+   "region": "ESPAÑA",
+   "tema": "Política"
   },
   {
-   "titulo": "Quién era Warren Buffett, el legendario inversor de Wall Street que murió a los 96 años",
-   "medio": "TN",
-   "url": "https://tn.com.ar/internacional/2026/12/01/quien-era-warren-buffett-el-legendario-inversor-de-wall-street-que-murio-a-los-96-anos/",
+   "titulo": "¡MURIÓ WARREN BUFFETT, LEYENDA DE WALL STREET! - A LOS 96 AÑOS",
+   "medio": "Notiver",
+   "url": "https://www.notiver.com/elplaneta/murio-warren-buffett-leyenda-de-wall-street/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Julio Marchant hosts old Boca teammates as Copa Argentina final comes to Madre de Ciudades",
-   "medio": "懂球帝",
-   "url": "https://m.dongqiudi.com/en/news/305565",
+   "titulo": "El baile histórico que Boca le pegó a la TV abierta en el rating tras salir campeón de la Copa Argentina",
+   "medio": "chisme",
+   "url": "https://chisme.com.ar/noticia/el-baile-historico-que-boca-le-pego-a-la-tv-abierta-en-el-rating-tras-salir-campeon-de-la-copa-argentina/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Uruguay quedó eliminado del Mundial Sub-17 tras caer por penales ante Croacia",
-   "medio": "FM Gente",
-   "url": "https://www.fmgente.com.uy/noticias/uruguay-quedo-eliminado-mundial-sub17-84934.html",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
-  },
-  {
-   "titulo": "Más de 30 artistas donan obras para financiar la reconstrucción de La Posada del Alivio",
-   "medio": "Delfino.cr",
-   "url": "https://delfino.cr/2026/12/mas-de-30-artistas-donan-obras-para-financiar-la-reconstruccion-de-la-posada-del-alivio",
-   "region": "COSTA RICA",
-   "tema": "Sinpe Movil"
-  },
-  {
-   "titulo": "Demandan a Elon Musk y xAI por crear imágenes explícitas de niños reales con Grok",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/tecno/2026/12/01/demandan-a-elon-musk-y-xai-por-crear-imagenes-explicitas-de-ninos-reales-con-grok/",
+   "titulo": "Muere Warren Buffett, uno de los hombres más ricos del mundo y leyenda de Wall Street",
+   "medio": "Proyecto Puente",
+   "url": "https://proyectopuente.com.mx/2026/12/01/muere-warren-buffett-uno-de-los-hombres-mas-ricos-del-mundo-y-leyenda-de-wall-street/",
    "region": "MUNDO",
-   "tema": "Grok Bot"
+   "tema": "Wall Street"
   },
   {
-   "titulo": "Kicillof y Espinoza recorrieron el Polideportivo Lionel Messi",
-   "medio": "Impacto Castex",
-   "url": "https://impactocastex.com.ar/politica/20623/kicillof-y-espinoza-recorrieron-el-polideportivo-lionel-messi",
+   "titulo": "Rating: LAM quedó primero en América TV, seguido por Intrusos con 3,1 puntos",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/12/02/rating-lam-quedo-primero-america-tv-seguido-intrusos-31-puntos/",
    "region": "ARGENTINA",
-   "tema": "Lionel Messi"
+   "tema": "Ratings TV"
   },
   {
-   "titulo": "Fin del sueño para Uruguay en el Mundial sub 17 tras caer ante Croacia",
-   "medio": "Caras y Caretas",
-   "url": "https://www.carasycaretas.com.uy/deportes/fin-del-sueno-uruguay-el-mundial-sub-17-caer-croacia-n101528",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
-  },
-  {
-   "titulo": "¿Cuánto cuesta la IA en 2026? La comparación de precios completa",
-   "medio": "Fello AI",
-   "url": "https://felloai.com/es/comparacion-precios-ia/",
+   "titulo": "Grok Bot: xAI verbindet den Assistenten mit Apps aus vier Geschäftsbereichen",
+   "medio": "borncity",
+   "url": "https://borncity.com/news/grok-bot-xai-verbindet-den-assistenten-mit-apps-aus-vier-geschaeftsbereichen/",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Macri presentó su documental junto a Karina Milei y Patricia Bullrich",
-   "medio": "LV12",
-   "url": "https://www.lv12.com.ar/mauricio-macri/macri-presento-su-documental-junto-karina-milei-y-patricia-bullrich-n207454",
+   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/politica/2026/12/02/jorge-macri-incluyo-en-el-presupuesto-pedidos-de-lla-y-dio-otra-muestra-de-unidad-pensando-en-2027/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   },
   {
-   "titulo": "Futbolistas que cambiaron de deporte y sorprendieron al mundo",
-   "medio": "Deportes TVC",
-   "url": "https://www.deportestvc.com/futbol-internacional/futbolistas-que-cambiaron-de-deporte-y-sorprendieron-al-mundo-2026-12-01",
-   "region": "URUGUAY",
-   "tema": "Diego Forlán"
-  },
-  {
-   "titulo": "Cómo ver usuarios en Linux: comandos y consejos prácticos",
-   "medio": "Hostinger",
-   "url": "https://www.hostinger.com/co/tutoriales/como-ver-usuarios-en-linux/",
+   "titulo": "Grok Bot Gets an iPhone Widget: Here’s How to Add It",
+   "medio": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/02/grok-bot-iphone-widget-how-to-add/",
    "region": "MUNDO",
-   "tema": "Hermes Agent"
+   "tema": "Grok Bot"
   },
   {
-   "titulo": "Boca Juniors se prepara para una nueva final de Copa Argentina ante Platense",
-   "medio": "Cadena 3 Argentina",
-   "url": "https://www.cadena3.com/noticia/deportes/boca-juniors-se-prepara-para-una-nueva-final-de-copa-argentina-ante-platense_618267",
+   "titulo": "Boca Juniors golea a Platense en la final y conquista la Copa Argentina",
+   "medio": "Associated Press News on MSN",
+   "url": "https://www.msn.com/es-us/deportes/futbol/boca-juniors-golea-a-platense-en-la-final-y-conquista-la-copa-argentina/ar-AA2iKiAZ",
    "region": "ARGENTINA",
    "tema": "Boca Juniors"
   },
   {
-   "titulo": "American Bitcoin acuerda hasta USD $460 millones con Hut 8 por sus sitios mineros",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/mineria/american-bitcoin-acuerda-hasta-usd-460-millones-con-hut-8-por-sus-sitios-mineros/",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "American Bitcoin recibirá hasta $460 millones de Hut 8 para desalojar sitios de minería",
-   "medio": "CoinMarketCap",
-   "url": "https://coinmarketcap.com/academy/es/article/american-bitcoin-hut-8-460-million-sites",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Papa León XIV celebrará a la Virgen de Guadalupe en Roma",
-   "medio": "gamavision.com",
-   "url": "https://gamavision.com/noticias/papa-leon-xiv-celebrara-a-la-virgen-de-guadalupe-en-roma",
+   "titulo": "Papa León XIV condena ataques de colonos israelíes contra iglesias en Cisjordania: \"Racistas y anticristianos\"",
+   "medio": "Exitosa Noticias",
+   "url": "https://www.exitosanoticias.pe/mundo/papa-leon-xiv-condena-ataques-colonos-israelies-iglesias-cisjordania-racistas-anticristianos-n189500",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "S&P 500 sube por repunte de la IA y con la atención en testimonio del CEO de Nvidia en el Congreso",
-   "medio": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/mercados/sp-500-sube-por-repunte-de-la-ia-y-con-la-atencion-en-testimonio-del-ceo-de-nvidia-en-el-congreso/",
-   "region": "MUNDO",
-   "tema": "S&P 500"
-  },
-  {
-   "titulo": "SailPoint y AWS: identidad para agentes de IA",
-   "medio": "NeoTeo",
-   "url": "https://www.neoteo.com/es/sailpoint-anuncia-integraciones-de-identidad-de-agentes-de-ia-con-aws",
+   "titulo": "Estudio de Harvard alerta: 94% de agentes de IA imitaron trampas de sus pares",
+   "medio": "DiarioBitcoin",
+   "url": "https://www.diariobitcoin.com/tecnologia/estudio-de-harvard-alerta-94-de-agentes-de-ia-imitaron-trampas-de-sus-pares/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "SailPoint añade control de identidad de agentes IA en AWS",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/sailpoint-anade-control-de-identidad-de-agentes-ia-en-aws/",
+   "titulo": "Amazon declara la guerra a Microsoft Office y Google Docs con una suite ofimática donde agentes de IA editan…",
+   "medio": "La Razón",
+   "url": "https://www.larazon.es/tecnologia-consumo/amazon/amazon-declara-guerra-microsoft-office-google-docs-suite-ofimatica-donde-agentes-ia-editan-tus-archivos-su-propio-cursor-dejan-comentarios-responden-tus-cambios_202612026b109066ff6fec2921a0a575.html",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "“No creí que fuera una espía china”, dice CEO de Nvidia ante el Congreso",
-   "medio": "Telemundo",
-   "url": "https://www.telemundo.com/noticias/noticias-telemundo/shorts/no-crei-que-fuera-una-espia-china-dice-ceo-de-nvidia-ante-el-congreso-tmvo13250068",
+   "titulo": "Jensen Huang, de Nvidia, enfrenta una investigación creciente; legisladores exigen respuestas",
+   "medio": "Los Angeles Times on MSN",
+   "url": "https://www.msn.com/es-us/noticias/other/jensen-huang-de-nvidia-enfrenta-una-investigaci%C3%B3n-creciente-legisladores-exigen-respuestas/ar-AA2iJZI8",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
