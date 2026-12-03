@@ -24,11 +24,11 @@ window.NOTICIAS = {
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa…",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/costa-rica/2026/12/02/laura-fernandez-cuestiono-los-salarios-del-poder-judicial-en-medio-de-la-crisis-por-el-presupuesto-de-costa-rica-para-2027/",
+   "titulo": "Chavismo declara aprobado el presupuesto 2027 vía moción y sin acatar fallos de Sala IV",
+   "medio": "Delfino.cr",
+   "url": "https://delfino.cr/2026/12/chavismo-declara-aprobado-el-presupuesto-2027-via-mocion-y-sin-acatar-fallos-de-sala-iv",
    "region": "COSTA RICA",
-   "tema": "Poder Judicial"
+   "tema": "Asamblea Legislativa"
   },
   {
    "titulo": "La espiral de revancha política amenaza con fracturar la convivencia social en España",
@@ -52,11 +52,18 @@ window.NOTICIAS = {
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Gustavo tras su salida de Gran Hermano Uruguay: la convivencia, el juego, su reinvención y el futuro",
-   "medio": "Subrayado",
-   "url": "https://www.subrayado.com.uy/gustavo-su-salida-gran-hermano-uruguay-la-convivencia-el-juego-su-reinvencion-y-el-futuro-n1025048",
+   "titulo": "Diego Rodríguez Salomón se incorporó a la lista 71 y mantuvo una reunión con Luis Lacalle Pou",
+   "medio": "El Notero",
+   "url": "https://elnotero.com/diego-rodriguez-salomon-se-incorporo-a-la-lista-71-y-mantuvo-una-reunion-con-luis-lacalle-pou/",
    "region": "URUGUAY",
-   "tema": "Gran Hermano"
+   "tema": "Luis Alberto Lacalle"
+  },
+  {
+   "titulo": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa…",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/02/laura-fernandez-cuestiono-los-salarios-del-poder-judicial-en-medio-de-la-crisis-por-el-presupuesto-de-costa-rica-para-2027/",
+   "region": "COSTA RICA",
+   "tema": "Poder Judicial"
   },
   {
    "titulo": "España y el regreso de la política de las mayorías",
@@ -80,6 +87,20 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
+   "titulo": "Gustavo tras su salida de Gran Hermano Uruguay: la convivencia, el juego, su reinvención y el futuro",
+   "medio": "Subrayado",
+   "url": "https://www.subrayado.com.uy/gustavo-su-salida-gran-hermano-uruguay-la-convivencia-el-juego-su-reinvencion-y-el-futuro-n1025048",
+   "region": "URUGUAY",
+   "tema": "Gran Hermano"
+  },
+  {
+   "titulo": "Sitio web de Indicadores Económicos publica por separado tasas y montos del MIL y del MEDI",
+   "medio": "Banco Central de Costa Rica",
+   "url": "https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/sitio-web-indicadores-economicos-publica-separado-tasas-y-montos-mil-y-medi.html",
+   "region": "COSTA RICA",
+   "tema": "Banco Central"
+  },
+  {
    "titulo": "Muere Warren Buffett, uno de los hombres más ricos del mundo y leyenda de Wall Street",
    "medio": "Proyecto Puente",
    "url": "https://proyectopuente.com.mx/2026/12/01/muere-warren-buffett-uno-de-los-hombres-mas-ricos-del-mundo-y-leyenda-de-wall-street/",
@@ -94,9 +115,30 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
+   "titulo": "Uruguay Sub-17 quedó eliminado por penales ante Croacia en Catar",
+   "medio": "Nación UY",
+   "url": "https://nacion.com.uy/redaccion/uruguay-sub17-eliminado-penales-croacia-mundial-qatar-30-noviembre-2026",
+   "region": "URUGUAY",
+   "tema": "Selección Uruguaya"
+  },
+  {
    "titulo": "Grok Bot: xAI verbindet den Assistenten mit Apps aus vier Geschäftsbereichen",
    "medio": "borncity",
    "url": "https://borncity.com/news/grok-bot-xai-verbindet-den-assistenten-mit-apps-aus-vier-geschaeftsbereichen/",
+   "region": "MUNDO",
+   "tema": "Grok Bot"
+  },
+  {
+   "titulo": "Lionel Messi, otra vez en el Equipo Ideal de la MLS: es el tercer año consecutivo",
+   "medio": "El Futbolero Argentina",
+   "url": "https://www.elfutbolero.com.ar/internacional/lionel-messi-otra-vez-en-el-equipo-ideal-de-la-mls-es-el-tercer-ano-consecutivo-20261202.html",
+   "region": "ARGENTINA",
+   "tema": "Lionel Messi"
+  },
+  {
+   "titulo": "Grok Bot Gets an iPhone Widget: Here’s How to Add It",
+   "medio": "iPhone in Canada",
+   "url": "https://www.iphoneincanada.ca/2026/12/02/grok-bot-iphone-widget-how-to-add/",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
@@ -108,11 +150,11 @@ window.NOTICIAS = {
    "tema": "Jorge Macri"
   },
   {
-   "titulo": "Grok Bot Gets an iPhone Widget: Here’s How to Add It",
-   "medio": "iPhone in Canada",
-   "url": "https://www.iphoneincanada.ca/2026/12/02/grok-bot-iphone-widget-how-to-add/",
+   "titulo": "Bitcoin cae bajo 60 000 dólares; CEO de Nvidia interrogado agita mercados",
+   "medio": "Bitcoin News",
+   "url": "https://news.bitcoin.com/es/market-updates/bitcoin-cae-bajo-60-000-dolares-ceo-de-nvidia-interrogado-agita-mercados/",
    "region": "MUNDO",
-   "tema": "Grok Bot"
+   "tema": "Bitcoin"
   },
   {
    "titulo": "Boca Juniors golea a Platense en la final y conquista la Copa Argentina",
@@ -122,11 +164,25 @@ window.NOTICIAS = {
    "tema": "Boca Juniors"
   },
   {
+   "titulo": "ETF de Bitcoin arrancan diciembre con USD $314,4 millones en salidas",
+   "medio": "DiarioBitcoin",
+   "url": "https://www.diariobitcoin.com/estados-unidos/etf-de-bitcoin-arrancan-diciembre-con-usd-3144-millones-en-salidas/",
+   "region": "MUNDO",
+   "tema": "Bitcoin"
+  },
+  {
    "titulo": "Papa León XIV condena ataques de colonos israelíes contra iglesias en Cisjordania: \"Racistas y anticristianos\"",
    "medio": "Exitosa Noticias",
    "url": "https://www.exitosanoticias.pe/mundo/papa-leon-xiv-condena-ataques-colonos-israelies-iglesias-cisjordania-racistas-anticristianos-n189500",
    "region": "MUNDO",
    "tema": "Papa León XIV"
+  },
+  {
+   "titulo": "Wall Street cierra plano: el S&P 500 termina en 7.401,26 puntos",
+   "medio": "Celsmar",
+   "url": "https://celsmar.com/noticias/2026/12/wall-street-cierra-plano-el-s-p-500-termina-en-7-401-26-puntos",
+   "region": "MUNDO",
+   "tema": "S&P 500"
   },
   {
    "titulo": "Estudio de Harvard alerta: 94% de agentes de IA imitaron trampas de sus pares",
