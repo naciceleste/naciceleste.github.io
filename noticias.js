@@ -24,11 +24,11 @@ window.NOTICIAS = {
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa…",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/costa-rica/2026/12/02/laura-fernandez-cuestiono-los-salarios-del-poder-judicial-en-medio-de-la-crisis-por-el-presupuesto-de-costa-rica-para-2027/",
+   "titulo": "PLN pide a Sala IV medida cautelar por \"espuria\" aprobación del presupuesto 2027",
+   "medio": "Teletica",
+   "url": "https://www.teletica.com/politica/pln-pide-a-sala-iv-medida-cautelar-por-espuria-aprobacion-del-presupuesto-2027_422375",
    "region": "COSTA RICA",
-   "tema": "Poder Judicial"
+   "tema": "Asamblea Legislativa"
   },
   {
    "titulo": "Última hora en directo de la actualidad política en España: el informe de la UCO cerca a Sánchez, la…",
@@ -59,11 +59,11 @@ window.NOTICIAS = {
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "SINPE Móvil: ¿cómo evitar estafas y proteger su dinero?",
-   "medio": "Teletica",
-   "url": "https://www.teletica.com/buen-dia/sinpe-movil-como-evitar-estafas-y-proteger-su-dinero_422324",
+   "titulo": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa…",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/02/laura-fernandez-cuestiono-los-salarios-del-poder-judicial-en-medio-de-la-crisis-por-el-presupuesto-de-costa-rica-para-2027/",
    "region": "COSTA RICA",
-   "tema": "Sinpe Movil"
+   "tema": "Poder Judicial"
   },
   {
    "titulo": "Última hora política tras las elecciones, en directo: La juez Tardón imputa a la número dos de Interior en…",
@@ -94,6 +94,13 @@ window.NOTICIAS = {
    "tema": "Selección Uruguaya"
   },
   {
+   "titulo": "Tasa Básica Pasiva y Tasa Efectiva en Dólares",
+   "medio": "Banco Central de Costa Rica",
+   "url": "https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/tasa-basica-pasiva-y-tasa-efectiva-en-dolares-3-12-2026.html",
+   "region": "COSTA RICA",
+   "tema": "Banco Central"
+  },
+  {
    "titulo": "Mantuvo Warren Buffett su residencia lejos de Wall Street",
    "medio": "El Diario",
    "url": "https://diario.mx/estados-unidos/2026/dec/03/mantuvo-warren-buffett-su-residencia-lejos-de-wall-street-1151556.html",
@@ -113,6 +120,13 @@ window.NOTICIAS = {
    "url": "https://mediospublicos.uy/orsi-felicito-a-la-seleccion-uruguaya-de-basquetbol-por-su-clasificacion-al-mundial-despues-de-41-anos/",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
+  },
+  {
+   "titulo": "SINPE Móvil: ¿cómo evitar estafas y proteger su dinero?",
+   "medio": "Teletica",
+   "url": "https://www.teletica.com/buen-dia/sinpe-movil-como-evitar-estafas-y-proteger-su-dinero_422324",
+   "region": "COSTA RICA",
+   "tema": "Sinpe Movil"
   },
   {
    "titulo": "Grok Bot se connecte à Gusto, Zoho, Shopify, Google et plus pour contrer ChatGPT et Claude",
