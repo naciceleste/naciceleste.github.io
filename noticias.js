@@ -1,62 +1,27 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "items": [
   {
-   "titulo": "Instagram penalizará los vídeos y audios con inteligencia artificial que no estén identificados",
-   "medio": "Libertad Digital",
-   "url": "https://www.libertaddigital.com/ciencia-tecnologia/internet/2026-12-02/instagram-penalizara-los-videos-y-audios-con-inteligencia-artificial-que-no-esten-identificados-7501242/",
+   "titulo": "La carrera por el dominio de la inteligencia artificial",
+   "medio": "El Nuevo Día",
+   "url": "https://www.elnuevodia.com/opinion/punto-de-vista/la-carrera-por-el-dominio-de-la-inteligencia-artificial/",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Javier Milei en la gala de minería: «Se terminó la Argentina del populismo y lo vamos a ver el año que viene…",
-   "medio": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/politica/javier-milei-hablara-en-la-gala-de-la-mineria-argentina-por-los-50-anos-de-panorama-minero-4823661/",
+   "titulo": "Difunden un video hecho con IA en el que Javier Milei golpea a conocidos periodistas: el fuerte repudio de…",
+   "medio": "Exitoina",
+   "url": "https://exitoina.perfil.com/noticias/escandalo/difunden-video-hecho-con-ia-javier-milei-golpea-conocidos-periodistas-fuerte-repudio-fopea.phtml",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Yamandú Orsi llamó a empresas europeas a producir e innovar en Uruguay para alcanzar a todo el Mercosur",
+   "titulo": "Yamandú Orsi recibió a la selección uruguaya de básquetbol por su clasificación al Mundial",
    "medio": "Telenoche",
-   "url": "https://www.telenoche.com.uy/nacionales/yamandu-orsi-llamo-empresas-europeas-producir-e-innovar-uruguay-alcanzar-todo-el-mercosur-n5408055",
+   "url": "https://www.telenoche.com.uy/deportes/yamandu-orsi-recibio-la-seleccion-uruguaya-basquetbol-su-clasificacion-al-mundial-n5408119",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
-  },
-  {
-   "titulo": "Chavismo declara aprobado el presupuesto 2027 vía moción y sin acatar fallos de Sala IV",
-   "medio": "Delfino.cr",
-   "url": "https://delfino.cr/2026/12/chavismo-declara-aprobado-el-presupuesto-2027-via-mocion-y-sin-acatar-fallos-de-sala-iv",
-   "region": "COSTA RICA",
-   "tema": "Asamblea Legislativa"
-  },
-  {
-   "titulo": "La espiral de revancha política amenaza con fracturar la convivencia social en España",
-   "medio": "Mundiario on MSN",
-   "url": "https://www.msn.com/es-es/noticias/other/la-espiral-de-revancha-pol%C3%ADtica-amenaza-con-fracturar-la-convivencia-social-en-espa%C3%B1a/ar-AA2iJbAr",
-   "region": "ESPAÑA",
-   "tema": "Política"
-  },
-  {
-   "titulo": "Los peligros de convertir a la inteligencia artificial en terapeuta",
-   "medio": "El Día",
-   "url": "https://www.eldia.com/marcasytendencias/los-peligros-de-convertir-a-la-inteligencia-artificial-en-terapeuta-marcasytendencias_1796251080",
-   "region": "MUNDO",
-   "tema": "Inteligencia Artificial"
-  },
-  {
-   "titulo": "Javier Milei apuntó a las elecciones de 2027 y lanzó una advertencia: \"Nadie va a votar para atrás\"",
-   "medio": "Diario de Cuyo",
-   "url": "https://www.diariodecuyo.com.ar/argentina/javier-milei-apunto-las-elecciones-2027-y-lanzo-una-advertencia-nadie-va-votar-atras-n6590181",
-   "region": "ARGENTINA",
-   "tema": "Javier Milei"
-  },
-  {
-   "titulo": "Diego Rodríguez Salomón se incorporó a la lista 71 y mantuvo una reunión con Luis Lacalle Pou",
-   "medio": "El Notero",
-   "url": "https://elnotero.com/diego-rodriguez-salomon-se-incorporo-a-la-lista-71-y-mantuvo-una-reunion-con-luis-lacalle-pou/",
-   "region": "URUGUAY",
-   "tema": "Luis Alberto Lacalle"
   },
   {
    "titulo": "Laura Fernández cuestionó los salarios del Poder Judicial en medio de la crisis por el presupuesto de Costa…",
@@ -66,142 +31,170 @@ window.NOTICIAS = {
    "tema": "Poder Judicial"
   },
   {
-   "titulo": "España y el regreso de la política de las mayorías",
-   "medio": "Diario de Cuyo",
-   "url": "https://www.diariodecuyo.com.ar/columnas-opinion/espana-y-el-regreso-la-politica-las-mayorias-n6590141",
+   "titulo": "Última hora en directo de la actualidad política en España: el informe de la UCO cerca a Sánchez, la…",
+   "medio": "Okdiario",
+   "url": "https://okdiario.com/espana/ultima-hora-directo-actualidad-politica-espana-informe-uco-cerca-sanchez-sucesion-psoe-negociaciones-formar-gobierno-pp-vox-hoy-vivo-21331619",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "¡MURIÓ WARREN BUFFETT, LEYENDA DE WALL STREET! - A LOS 96 AÑOS",
-   "medio": "Notiver",
-   "url": "https://www.notiver.com/elplaneta/murio-warren-buffett-leyenda-de-wall-street/",
+   "titulo": "México prepara regulación de la inteligencia artificial para 2027",
+   "medio": "Dailymotion on MSN",
+   "url": "https://www.msn.com/es-mx/noticias/other/m%C3%A9xico-prepara-regulaci%C3%B3n-de-la-inteligencia-artificial-para-2027/vi-AA2iOGOR",
    "region": "MUNDO",
-   "tema": "Wall Street"
+   "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "El baile histórico que Boca le pegó a la TV abierta en el rating tras salir campeón de la Copa Argentina",
-   "medio": "chisme",
-   "url": "https://chisme.com.ar/noticia/el-baile-historico-que-boca-le-pego-a-la-tv-abierta-en-el-rating-tras-salir-campeon-de-la-copa-argentina/",
+   "titulo": "Javier Milei viaja a Uruguay y asume la presidencia del Mercosur en medio de la tensión con Lula da Silva",
+   "medio": "C5N",
+   "url": "https://www.c5n.com/politica/javier-milei-viaja-uruguay-y-asume-la-presidencia-del-mercosur-medio-la-tension-lula-da-silva-n256083",
    "region": "ARGENTINA",
-   "tema": "Ratings TV"
+   "tema": "Javier Milei"
   },
   {
-   "titulo": "Gustavo tras su salida de Gran Hermano Uruguay: la convivencia, el juego, su reinvención y el futuro",
-   "medio": "Subrayado",
-   "url": "https://www.subrayado.com.uy/gustavo-su-salida-gran-hermano-uruguay-la-convivencia-el-juego-su-reinvencion-y-el-futuro-n1025048",
+   "titulo": "Escándalo y acusación de acoso en Gran Hermano Uruguay entre Tai y Juan Martín",
+   "medio": "newsdigitales",
+   "url": "https://www.newsdigitales.com/farandula/351593-escandalo-y-acusacion-de-acoso-en-gran-hermano-uruguay-entre-tai-y-juan-martin/",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Sitio web de Indicadores Económicos publica por separado tasas y montos del MIL y del MEDI",
-   "medio": "Banco Central de Costa Rica",
-   "url": "https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/sitio-web-indicadores-economicos-publica-separado-tasas-y-montos-mil-y-medi.html",
+   "titulo": "SINPE Móvil: ¿cómo evitar estafas y proteger su dinero?",
+   "medio": "Teletica",
+   "url": "https://www.teletica.com/buen-dia/sinpe-movil-como-evitar-estafas-y-proteger-su-dinero_422324",
    "region": "COSTA RICA",
-   "tema": "Banco Central"
+   "tema": "Sinpe Movil"
   },
   {
-   "titulo": "Muere Warren Buffett, uno de los hombres más ricos del mundo y leyenda de Wall Street",
-   "medio": "Proyecto Puente",
-   "url": "https://proyectopuente.com.mx/2026/12/01/muere-warren-buffett-uno-de-los-hombres-mas-ricos-del-mundo-y-leyenda-de-wall-street/",
+   "titulo": "Última hora política tras las elecciones, en directo: La juez Tardón imputa a la número dos de Interior en…",
+   "medio": "RTVE",
+   "url": "https://www.rtve.es/noticias/20261203/ultima-hora-politica-elecciones-2026-espana-directo-cronica/17342075.shtml",
+   "region": "ESPAÑA",
+   "tema": "Política"
+  },
+  {
+   "titulo": "Wall Street despide a Warren Buffett",
+   "medio": "Montevideo Portal",
+   "url": "https://www.montevideo.com.uy/Negocios-y-Tendencias/Wall-Street-despide-a-Warren-Buffett-uc984371",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Rating: LAM quedó primero en América TV, seguido por Intrusos con 3,1 puntos",
+   "titulo": "Rating: América TV quedó tercera entre las señales, detrás de Telefe y El Trece",
    "medio": "El Intransigente",
-   "url": "https://elintransigente.com/2026/12/02/rating-lam-quedo-primero-america-tv-seguido-intrusos-31-puntos/",
+   "url": "https://elintransigente.com/2026/12/03/rating-america-tv-quedo-tercera-senales-detras-telefe-trece/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Uruguay Sub-17 quedó eliminado por penales ante Croacia en Catar",
-   "medio": "Nación UY",
-   "url": "https://nacion.com.uy/redaccion/uruguay-sub17-eliminado-penales-croacia-mundial-qatar-30-noviembre-2026",
+   "titulo": "Básquet: Yamandú Orsi felicitó a la selección uruguaya tras su clasificación al Mundial",
+   "medio": "Montevideo Portal",
+   "url": "https://www.montevideo.com.uy/Deportes/Basquet-Yamandu-Orsi-felicito-a-la-seleccion-uruguaya-tras-su-clasificacion-al-Mundial-uc984415",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
   {
-   "titulo": "Grok Bot: xAI verbindet den Assistenten mit Apps aus vier Geschäftsbereichen",
-   "medio": "borncity",
-   "url": "https://borncity.com/news/grok-bot-xai-verbindet-den-assistenten-mit-apps-aus-vier-geschaeftsbereichen/",
+   "titulo": "Mantuvo Warren Buffett su residencia lejos de Wall Street",
+   "medio": "El Diario",
+   "url": "https://diario.mx/estados-unidos/2026/dec/03/mantuvo-warren-buffett-su-residencia-lejos-de-wall-street-1151556.html",
+   "region": "MUNDO",
+   "tema": "Wall Street"
+  },
+  {
+   "titulo": "Rating: cuánto midió MasterChef Celebrity post eliminación de Pablo Giralt",
+   "medio": "Exitoina",
+   "url": "https://exitoina.perfil.com/noticias/rating/rating-cuanto-midio-masterchef-celebrity-post-eliminacion-de-pablo-giralt.phtml",
+   "region": "ARGENTINA",
+   "tema": "Ratings TV"
+  },
+  {
+   "titulo": "Orsi felicitó a la selección uruguaya de básquetbol por su clasificación al Mundial después de 41 años",
+   "medio": "Portal Medios Públicos",
+   "url": "https://mediospublicos.uy/orsi-felicito-a-la-seleccion-uruguaya-de-basquetbol-por-su-clasificacion-al-mundial-despues-de-41-anos/",
+   "region": "URUGUAY",
+   "tema": "Selección Uruguaya"
+  },
+  {
+   "titulo": "Grok Bot se connecte à Gusto, Zoho, Shopify, Google et plus pour contrer ChatGPT et Claude",
+   "medio": "iPhoneSoft",
+   "url": "https://iphonesoft.fr/2026/12/03/grok-bot-se-connecte-gusto-zoho-shopify-google-plus-contrer-chatgpt-claude",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Lionel Messi, otra vez en el Equipo Ideal de la MLS: es el tercer año consecutivo",
-   "medio": "El Futbolero Argentina",
-   "url": "https://www.elfutbolero.com.ar/internacional/lionel-messi-otra-vez-en-el-equipo-ideal-de-la-mls-es-el-tercer-ano-consecutivo-20261202.html",
+   "titulo": "Fue uno de los protagonistas de High School Musical, vino a Buenos Aires y se convirtió en fan de Lionel Messi",
+   "medio": "Radio Mitre",
+   "url": "https://radiomitre.cienradios.com/celebrities/fue-uno-de-los-protagonistas-de-high-school-musical-vino-a-buenos-aires-y-se-convirtio-en-fan-de-lionel-messi/",
    "region": "ARGENTINA",
    "tema": "Lionel Messi"
   },
   {
-   "titulo": "Grok Bot Gets an iPhone Widget: Here’s How to Add It",
-   "medio": "iPhone in Canada",
-   "url": "https://www.iphoneincanada.ca/2026/12/02/grok-bot-iphone-widget-how-to-add/",
+   "titulo": "Grok Bot sfida ChatGPT sulle piccole imprese con QuickBooks",
+   "medio": "TecnoAndroid",
+   "url": "https://www.tecnoandroid.it/news/grok-bot-sfida-chatgpt-sulle-piccole-imprese-con-quickbooks-2025681/",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Jorge Macri incluyó en el Presupuesto pedidos de LLA y dio otra muestra de unidad pensando en 2027",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/politica/2026/12/02/jorge-macri-incluyo-en-el-presupuesto-pedidos-de-lla-y-dio-otra-muestra-de-unidad-pensando-en-2027/",
+   "titulo": "Jorge Macri defendió su gestión en la Ciudad de Buenos Aires y remarcó: “El kirchnerismo representa el caos…",
+   "medio": "Radio Mitre",
+   "url": "https://radiomitre.cienradios.com/politica/jorge-macri-defendio-su-gestion-en-la-ciudad-de-buenos-aires-y-remarco-el-kirchnerismo-representa-el-caos-y-el-desorden/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   },
   {
-   "titulo": "Bitcoin cae bajo 60 000 dólares; CEO de Nvidia interrogado agita mercados",
-   "medio": "Bitcoin News",
-   "url": "https://news.bitcoin.com/es/market-updates/bitcoin-cae-bajo-60-000-dolares-ceo-de-nvidia-interrogado-agita-mercados/",
+   "titulo": "Bitcoin cae por debajo de los $52,000 y regresa a niveles de hace dos años",
+   "medio": "El Vocero de Puerto Rico",
+   "url": "https://www.elvocero.com/economia/bitcoin-cae-por-debajo-de-los-52-000-y-regresa-a-niveles-de-hace-dos/article_58415097-c6b3-418f-affe-bc2f57238e8e.html",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Boca Juniors golea a Platense en la final y conquista la Copa Argentina",
-   "medio": "Associated Press News on MSN",
-   "url": "https://www.msn.com/es-us/deportes/futbol/boca-juniors-golea-a-platense-en-la-final-y-conquista-la-copa-argentina/ar-AA2iKiAZ",
+   "titulo": "La figura de Argentinos Juniors que está a punto de ser el primer refuerzo de Boca",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/12/03/hernan-lopez-munoz-figura-argentinos-juniors-esta-punto-ser-primer-refuerzo-boca/",
    "region": "ARGENTINA",
    "tema": "Boca Juniors"
   },
   {
-   "titulo": "ETF de Bitcoin arrancan diciembre con USD $314,4 millones en salidas",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/estados-unidos/etf-de-bitcoin-arrancan-diciembre-con-usd-3144-millones-en-salidas/",
+   "titulo": "Precio de Bitcoin (BTC) hoy",
+   "medio": "Crypto Economy",
+   "url": "https://crypto-economy.com/es/precio/bitcoin/",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Papa León XIV condena ataques de colonos israelíes contra iglesias en Cisjordania: \"Racistas y anticristianos\"",
-   "medio": "Exitosa Noticias",
-   "url": "https://www.exitosanoticias.pe/mundo/papa-leon-xiv-condena-ataques-colonos-israelies-iglesias-cisjordania-racistas-anticristianos-n189500",
+   "titulo": "El papa León XIV bendice las alianzas que Shawn Mendes llevó al Vaticano junto a Bruna Marquezine",
+   "medio": "El Universo",
+   "url": "https://www.eluniverso.com/entretenimiento/gente/el-papa-leon-xiv-bendice-las-alianzas-que-shawn-mendes-llevo-al-vaticano-junto-a-bruna-marquezine-nota/",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Wall Street cierra plano: el S&P 500 termina en 7.401,26 puntos",
-   "medio": "Celsmar",
-   "url": "https://celsmar.com/noticias/2026/12/wall-street-cierra-plano-el-s-p-500-termina-en-7-401-26-puntos",
+   "titulo": "Citi forecasts S&P 500 reaching 8,300 in 2027",
+   "medio": "Independent Journal Review",
+   "url": "https://ijr.com/discover/citi-forecasts-s-p-500-reaching-8-300-in-2027-5099a4d3",
    "region": "MUNDO",
    "tema": "S&P 500"
   },
   {
-   "titulo": "Estudio de Harvard alerta: 94% de agentes de IA imitaron trampas de sus pares",
+   "titulo": "AWS abre ramas aisladas de PostgreSQL para que agentes de IA prueben cambios sin tocar producción",
    "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/tecnologia/estudio-de-harvard-alerta-94-de-agentes-de-ia-imitaron-trampas-de-sus-pares/",
+   "url": "https://www.diariobitcoin.com/tecnologia/aws-abre-ramas-aisladas-de-postgresql-para-que-agentes-de-ia-prueben-cambios-sin-tocar-produccion/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Amazon declara la guerra a Microsoft Office y Google Docs con una suite ofimática donde agentes de IA editan…",
-   "medio": "La Razón",
-   "url": "https://www.larazon.es/tecnologia-consumo/amazon/amazon-declara-guerra-microsoft-office-google-docs-suite-ofimatica-donde-agentes-ia-editan-tus-archivos-su-propio-cursor-dejan-comentarios-responden-tus-cambios_202612026b109066ff6fec2921a0a575.html",
+   "titulo": "AWS re:Invent 2026: agentes de IA a velocidad de máquina",
+   "medio": "ecosistemastartup",
+   "url": "https://ecosistemastartup.com/aws-reinvent-2026-agentes-de-ia-a-velocidad-de-maquina/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Jensen Huang, de Nvidia, enfrenta una investigación creciente; legisladores exigen respuestas",
-   "medio": "Los Angeles Times on MSN",
-   "url": "https://www.msn.com/es-us/noticias/other/jensen-huang-de-nvidia-enfrenta-una-investigaci%C3%B3n-creciente-legisladores-exigen-respuestas/ar-AA2iJZI8",
+   "titulo": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de…",
+   "medio": "BBC",
+   "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
