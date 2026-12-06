@@ -1,81 +1,109 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "items": [
   {
-   "titulo": "Bill Gates propone siete medidas al Congreso de Estados Unidos para regular la inteligencia artificial…",
-   "medio": "El Tiempo",
-   "url": "https://www.eltiempo.com/tecnosfera/inteligencia-artificial/bill-gates-propone-siete-medidas-al-congreso-de-estados-unidos-para-regular-la-inteligencia-artificial-busca-aprovechar-beneficios-y-reducir-riesgos-3607110",
+   "titulo": "Bill Gates propone medidas regular la inteligencia artificial",
+   "medio": "AlMomento.net",
+   "url": "https://almomento.net/bill-gates-propone-medidas-regular-la-inteligencia-artificial/",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Javier Milei asumió la presidencia pro tempore del Mercosur",
-   "medio": "Todo Jujuy",
-   "url": "https://www.todojujuy.com/mundo/javier-milei-asumio-la-presidencia-pro-tempore-del-mercosur-n299779",
+   "titulo": "Javier Milei contra Lula da Silva tras la Cumbre del Mercosur",
+   "medio": "Cuestión Entrerriana",
+   "url": "https://cuestionentrerriana.com.ar/javier-milei-insiste-en-dinamitar-los-lazos-con-brasil/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "El presidente Javier Milei fue recibido por Yamandú Orsi en la Cumbre del Mercosur",
-   "medio": "Radionacional.com.ar",
-   "url": "https://www.radionacional.com.ar/el-presidente-javier-milei-fue-recibido-por-yamandu-orsi-en-la-cumbre-del-mercosur/",
+   "titulo": "Montevideo: Kicillof se reunió con Lula da Silva y el presidente de Uruguay Yamandú Orsi",
+   "medio": "Informe Norte",
+   "url": "https://informenorte.com.ar/kicillof-se-reunio-con-lula-y-orsi/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
    "titulo": "Fiscalía abre causa por trámite de presupuesto 2027: investiga posible delito de prevaricato",
-   "medio": "AmeliaRueda.com - Noticias de Costa Rica",
+   "medio": "AmeliaRueda.com",
    "url": "https://ameliarueda.com/noticia/fiscalia-abre-causa-por-tramite-presupuesto-2027-investiga-posible-delito-de-prevaricato-noticias-costa-rica",
    "region": "COSTA RICA",
    "tema": "Asamblea Legislativa"
   },
   {
-   "titulo": "PP y Vox inician negociaciones reservadas para formar Gobierno en España",
-   "medio": "teleSUR",
-   "url": "https://www.telesurtv.net/pp-vox-negociacion-formacion-gobierno-espana/",
+   "titulo": "Feijóo perfila su política exterior con EEUU, Iberoamérica y Ucrania como prioridades",
+   "medio": "La Razón",
+   "url": "https://www.larazon.es/espana/feijoo-perfila-politica-exterior-eeuu-iberoamerica-ucrania-como-prioridades_202612056b13e53a7de908406e525f16.html?outputType=amp",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Bill Gates propone siete medidas al Congreso de EE. UU. para regular la inteligencia artificial y reducir…",
-   "medio": "El Universo",
-   "url": "https://www.eluniverso.com/internacional/estados-unidos/bill-gates-propone-siete-medidas-al-congreso-de-ee-uu-para-regular-la-inteligencia-artificial-y-reducir-riesgos-nota/",
+   "titulo": "Bill Gates plantea siete medidas para regular la inteligencia artificial en Estados Unidos",
+   "medio": "Aldia.co",
+   "url": "https://www.aldia.co/tecnofreak/bill-gates-plantea-siete-medidas-para-regular-la-inteligencia-artificial-en-estados",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Qué dice la carta que el papa León XIV le mandó a Javier Milei tras su visita a la Argentina",
-   "medio": "LU22 Radio Tandil",
-   "url": "https://www.lu22.com.ar/2026/12/04/que-dice-la-carta-que-el-papa-leon-xiv-le-mando-a-javier-milei-tras-su-visita-a-la-argentina",
+   "titulo": "Javier Milei asumió la Presidencia Pro Tempore del Mercosur",
+   "medio": "Semanario de Junín",
+   "url": "https://semanariodejunin.com.ar/nota/77270/javier-milei-asumio-la-presidencia-pro-tempore-del-mercosur/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Argentina apostará por un Mercosur \"más abierto, flexible y competitivo\" en su presidencia",
-   "medio": "Medios Públicos",
-   "url": "https://mediospublicos.uy/argentina-apostara-por-un-mercosur-mas-abierto-flexible-y-competitivo-en-su-presidencia/",
+   "titulo": "El extenso descargo de Yisela \"Yipio\" Pintos defendiendo a su pareja: \"Ya que todos hablan, ahora me toca a…",
+   "medio": "Exitoina",
+   "url": "https://exitoina.perfil.com/noticias/corazon/el-extenso-descargo-de-yisela-yipio-pintos-defendiendo-a-su-pareja-ya-que-todos-hablan-ahora-me-toca-a-mi.phtml",
    "region": "URUGUAY",
-   "tema": "Luis Alberto Lacalle"
+   "tema": "Gran Hermano"
   },
   {
-   "titulo": "Presidenta de la Corte califica de “grave y alarmante” desobediencia de Pueblo Soberano a Sala IV con…",
-   "medio": "Periódico La República (Costa Rica)",
-   "url": "https://www.larepublica.net/presidenta-de-la-corte-califica-de-grave-y-alarmante-desobediencia-de-pueblo-soberano-a-sala-iv-con-presupuesto-2027/",
+   "titulo": "Laura Fernández y Rodrigo Chaves firman y publican Presupuesto 2027",
+   "medio": "El Mundo CR",
+   "url": "https://elmundo.cr/costa-rica/laura-fernandez-y-rodrigo-chaves-firman-y-publican-presupuesto-2027/",
    "region": "COSTA RICA",
    "tema": "Poder Judicial"
   },
   {
-   "titulo": "Vox quiere un pacto de Gobierno y presupuestos con el PP para cuatro años",
-   "medio": "ORAIN",
-   "url": "https://orain.eus/es/politica/2026/12/04/vox-quiere-un-pacto-gobierno-presupuestos-el-pp-cuatro-anos/",
+   "titulo": "Feijóo define su política exterior con contactos clave en EEUU, Iberoamérica y Ucrania",
+   "medio": "Córdoba Buenas Noticias",
+   "url": "https://www.cordobabn.com/no-son-buenas-noticias/feijoo-marca-rumbo-politica-exterior-primeros-contactos-eeuu-iberoamerica-ucrania/20261205110434276486.html",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Wall Street abre mixto tras caída del empleo y desplome de Nvidia",
-   "medio": "El Horizonte",
-   "url": "https://www.elhorizonte.mx/finanzas/wall-street-abre-mixto-tras-caida-del-empleo-y-desplome-de-nvidia/2960817481",
+   "titulo": "Wall Street abre mixto tras la caída del empleo en EE.UU. y de las acciones de Nvidia",
+   "medio": "El Nacional — La voz de todos",
+   "url": "https://elnacional.com.do/economia/wall-street-abre-mixto-caida-empleo-ee-uu-acciones-nvidia_587962.html",
+   "region": "MUNDO",
+   "tema": "Wall Street"
+  },
+  {
+   "titulo": "Ratings del viernes: eltrece reduce la brecha con Telefe en el prime time",
+   "medio": "Inicio - Television",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-eltrece-reduce-la-brecha-con-telefe-en-el-prime-time-2026-12-04/",
+   "region": "ARGENTINA",
+   "tema": "Ratings TV"
+  },
+  {
+   "titulo": "La Selección argentina femenina cerró el año con un triunfo ante Uruguay y espera por el sorteo del Mundial…",
+   "medio": "Radiofonica 100.7",
+   "url": "https://radiofonica.com/la-seleccion-argentina-femenina-cerro-el-ano-con-un-triunfo-ante-uruguay-y-espera-por-el-sorteo-del-mundial-2027/",
+   "region": "URUGUAY",
+   "tema": "Selección Uruguaya"
+  },
+  {
+   "titulo": "Christine Lagarde es elegida presidenta del Foro Económico Mundial",
+   "medio": "La Nación",
+   "url": "https://www.lanacion.com.py/mundo/2026/12/04/christine-lagarde-es-elegida-presidenta-del-foro-economico-mundial/",
+   "region": "COSTA RICA",
+   "tema": "Banco Central"
+  },
+  {
+   "titulo": "Wall Street abre mixto tras caída del empleo en Estados Unidos y de las acciones de Nvidia",
+   "medio": "El Comercio Perú",
+   "url": "https://elcomercio.pe/economia/mercados/wall-street-abre-mixto-tras-caida-del-empleo-en-estados-unidos-y-de-las-acciones-de-nvidia-l-mercados-l-wall-street-l-ultimas-noticia/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
@@ -87,149 +115,107 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Canal 10 de Uruguay celebra 70 años de historia",
-   "medio": "TodoTV News",
-   "url": "https://www.todotvnews.com/canal-10-de-uruguay-celebra-70-anos-de-historia/",
-   "region": "URUGUAY",
-   "tema": "Gran Hermano"
-  },
-  {
-   "titulo": "María Isabel Barrios se corona Miss Venezuela 2026: representará a Venezuela en Costa Rica +VIDEO",
-   "medio": "Venezuela Informa Hoy",
-   "url": "https://venezuelainformahoy.com/maria-isabel-barrios-se-corona-miss-venezuela-2026/amp/",
-   "region": "COSTA RICA",
-   "tema": "Banco Central"
-  },
-  {
-   "titulo": "Wall Street abre mixto tras la caída del empleo en EE.UU. y de las acciones de Nvidia",
-   "medio": "El Nacional — La voz de todos",
-   "url": "https://elnacional.com.do/economia/wall-street-abre-mixto-caida-empleo-ee-uu-acciones-nvidia_587962.html",
-   "region": "MUNDO",
-   "tema": "Wall Street"
-  },
-  {
-   "titulo": "Ratings del jueves: Telefe ganó el día",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-jueves-telefe-gano-el-dia-2026-12-03/",
-   "region": "ARGENTINA",
-   "tema": "Ratings TV"
-  },
-  {
-   "titulo": "Federico Valverde renovó con el Real Madrid hasta 2031",
-   "medio": "Telenoche",
-   "url": "https://www.telenoche.com.uy/deportes/federico-valverde-renovo-el-real-madrid-2031-n5408134/amp",
+   "titulo": "La Selección Argentina femenina cerró el año con otro triunfo: venció a Uruguay y llega en alza al Mundial…",
+   "medio": "Los Andes",
+   "url": "https://www.losandes.com.ar/deportes/la-seleccion-argentina-femenina-cerro-el-ano-otro-triunfo-vencio-uruguay-y-llega-alza-al-mundial-2027-n6016804",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
   {
-   "titulo": "Sinpe móvil: ¿Cómo evitar estafas y proteger su dinero?",
-   "medio": "Teletica",
-   "url": "https://www.teletica.com/multimedia/sinpe-movil-como-evitar-estafas-y-proteger-su-dinero_1271111",
-   "region": "COSTA RICA",
-   "tema": "Sinpe Movil"
-  },
-  {
-   "titulo": "OpenAI recula: mantiene GPT-6 en Grok Build (Cursor)",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/openai-recula-mantiene-gpt-6-en-grok-build-cursor/",
+   "titulo": "Musk habría buscado cómputo GB300 online para Grok",
+   "medio": "NeoTeo",
+   "url": "https://www.neoteo.com/es/musk-habria-pedido-computo-nvidia-gb300-ya-operativo-para-grok",
    "region": "MUNDO",
    "tema": "Grok Bot"
   },
   {
-   "titulo": "Roberto Ayala habló sobre la Selección Argentina y Messi",
-   "medio": "Cuestión Entrerriana",
-   "url": "https://cuestionentrerriana.com.ar/roberto-ayala-proyecto-el-futuro-albiceleste-tras-el-adios-de-messi/",
+   "titulo": "De la Fórmula 1 a la Bombonera: la chicana de Max Verstappen a Franco Colapinto que involucró a Lionel Messi…",
+   "medio": "C5N",
+   "url": "https://www.c5n.com/deportes/de-la-formula-1-la-bombonera-la-chicana-max-verstappen-franco-colapinto-que-involucro-lionel-messi-y-carlos-tevez-n256241",
    "region": "ARGENTINA",
    "tema": "Lionel Messi"
   },
   {
-   "titulo": "Básquet: Yamandú Orsi felicitó a la selección uruguaya tras su clasificación al Mundial",
+   "titulo": "Selección sub-20: Uruguay, de Forlán, venció 2-0 a Plaza en amistoso realizado en Colonia",
    "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Deportes/Basquet-Yamandu-Orsi-felicito-a-la-seleccion-uruguaya-tras-su-clasificacion-al-Mundial-uc984415",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
-  },
-  {
-   "titulo": "Grok Bot anuncia un conector para Apple Health",
-   "medio": "NeoTeo",
-   "url": "https://www.neoteo.com/es/grok-bot-anuncia-un-conector-para-apple-health",
-   "region": "MUNDO",
-   "tema": "Grok Bot"
-  },
-  {
-   "titulo": "Jorge Macri hizo un balance de su gestión y cuestionó al kirchnerismo: “Representa el caos y el desorden”",
-   "medio": "Radio Mitre",
-   "url": "https://radiomitre.cienradios.com/politica/jorge-macri-hizo-un-balance-de-su-gestion-y-cuestiono-al-kirchnerismo-representa-el-caos-y-el-desorden/",
-   "region": "ARGENTINA",
-   "tema": "Jorge Macri"
-  },
-  {
-   "titulo": "La selección uruguaya sub 20 le ganó 2-0 un amistoso a Plaza Colonia",
-   "medio": "Vive Click",
-   "url": "https://vive.click/la-seleccion-uruguaya-sub-20-le-gano-2-0-un-amistoso-a-plaza-colonia/",
+   "url": "https://www.montevideo.com.uy/Deportes/Seleccion-sub-20-Uruguay-de-Forlan-vencio-2-0-a-Plaza-en-amistoso-realizado-en-Colonia-uc984552",
    "region": "URUGUAY",
    "tema": "Diego Forlán"
   },
   {
-   "titulo": "Vercel Drives: snapshots con nombre para agentes de IA",
+   "titulo": "D20 Bench: Grok 4.7 lidera como Game Master de IA",
    "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/vercel-drives-snapshots-con-nombre-para-agentes-de-ia/",
+   "url": "https://ecosistemastartup.com/d20-bench-grok-4-7-lidera-como-game-master-de-ia/",
+   "region": "MUNDO",
+   "tema": "Grok Bot"
+  },
+  {
+   "titulo": "Jorge Macri elimina un ministerio y dos secretarías y reordena el gabinete porteño",
+   "medio": "Nueva Ciudad",
+   "url": "https://www.nueva-ciudad.com.ar/notas/202612/58651-jorge-macri-elimina-un-ministerio-y-dos-secretarias-y-reordena-el-gabinete-porteno.html",
+   "region": "ARGENTINA",
+   "tema": "Jorge Macri"
+  },
+  {
+   "titulo": "Cenco Malls inaugura en La Florida el parque urbano público-privado más grande de Chile",
+   "medio": "tecnautas",
+   "url": "https://tecnautas.cl/2026/12/04/cenco-malls-inaugura-en-la-florida-el-parque-urbano-publico-privado-mas-grande-de-chile/",
    "region": "MUNDO",
    "tema": "Hermes Agent"
   },
   {
-   "titulo": "Boca goleó a Platense y es campeón de la Copa Argentina",
-   "medio": "Canal 22 Web",
-   "url": "https://canal22web.com/noticias/boca-goleo-a-platense-y-es-campeon-de-la-copa-argentina/",
+   "titulo": "La formación de Boca vs. Rosario Central, por el Torneo Clausura",
+   "medio": "TyC Sports",
+   "url": "https://www.tycsports.com/boca-juniors/la-formacion-de-boca-vs-rosario-central-por-el-torneo-clausura-id774160.html",
    "region": "ARGENTINA",
    "tema": "Boca Juniors"
   },
   {
-   "titulo": "Última hora: Bitcoin cae por debajo de los 50.000 dólares por primera vez desde agosto de 2024",
-   "medio": "www.tmgm.com",
-   "url": "https://www.tmgm.com/es/analysis/market-news/article/breaking-bitcoin-breaks-below-50-000-for-the-first-time-since-august-2024-202612041832",
+   "titulo": "Bitcoin se desplomó un 20% en 24 horas y perdió un 30% en la semana ante las alertas sobre la criptografía",
+   "medio": "Ambito",
+   "url": "https://www.ambito.com/finanzas/bitcoin-se-desplomo-un-20-24-horas-y-acumula-una-caida-semanal-del-30-medio-las-alertas-el-cifrado-n6352938",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Bitcoin pierde los 50,000 dólares por primera vez desde 2024 • Activos Digitales",
-   "medio": "Forbes México",
-   "url": "https://forbes.com.mx/bitcoin-pierde-los-50000-dolares-por-primera-vez-desde-2024/",
+   "titulo": "Bitcoin se desplomó 20% en 24 horas y 30% semanal por alertas de seguridad digital",
+   "medio": "Rosario Finanzas",
+   "url": "https://rosariofinanzas.ar/noticias/bitcoin-se-desplomo-20-en-24-horas-y-30-semanal-por-alertas-de-seguridad-digital",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
   {
-   "titulo": "El Papa León XIV le envió una carta a Milei tras su visita a la Argentina",
-   "medio": "Telefe Córdoba",
-   "url": "https://cordoba.mitelefe.com/actualidad/el-papa-leon-xiv-le-envio-una-carta-a-milei-tras-su-visita-a-la-argentina-pid2573881",
+   "titulo": "Qué dice la carta que envió el Papa León XIV a Argentina tras su visita",
+   "medio": "Info del Estero",
+   "url": "https://infodelestero.com/2026/12/04/que-dice-la-carta-que-envio-el-papa-leon-xiv-a-argentina-tras-su-visita",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "BofA apunta a los 7.800 puntos para el S&P 500 en 2027, con un potencial del 8%",
-   "medio": "Bolsamania",
-   "url": "https://www.bolsamania.com/capitalbolsa/noticias_amp/bolsa/bofa-apunta-a-los-7800-puntos-para-el-sp-500-en-2027-con-un-potencial-del-8--24377722.html",
+   "titulo": "Nasdaq pierde 2.37% ante dudas sobre el negocio de OpenAI; S&P 500 baja 1.47% y el Dow Jones -0.7%",
+   "medio": "Alto Nivel",
+   "url": "https://www.altonivel.com.mx/nasdaq-pierde-2-37-ante-dudas-sobre-el-negocio-de-openai-sp-500-baja-1-47-y-el-dow-jones-0-7/",
    "region": "MUNDO",
    "tema": "S&P 500"
   },
   {
-   "titulo": "Supabase: agentes de IA crean el 60% de sus bases de datos",
+   "titulo": "El 57% de las empresas detectó errores de sus agentes de IA por falta de contexto de negocio",
+   "medio": "Economis",
+   "url": "https://economis.com.ar/el-57-de-las-empresas-detecto-errores-de-sus-agentes-de-ia-por-falta-de-contexto-de-negocio/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "57% de empresas: agentes de IA fallan por falta de contexto",
    "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/supabase-agentes-de-ia-crean-el-60-de-sus-bases-de-datos/",
+   "url": "https://ecosistemastartup.com/57-de-empresas-agentes-de-ia-fallan-por-falta-de-contexto/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Organizaciones con controles de agentes de IA tienen más probabilidades de reportar mayores ahorros (1)",
-   "medio": "Europa Press",
-   "url": "https://www.europapress.es/comunicados/internacional-00907/noticia-comunicado-organizaciones-controles-agentes-ia-tienen-mas-probabilidades-reportar-mayores-ahorros-20261204093648.html",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
-  },
-  {
-   "titulo": "Las acciones de Nvidia se desploman tras un informe de que retrasarán la presentación del 10-Q",
-   "medio": "investingLive",
-   "url": "https://investinglive.com/es/acciones/las-acciones-de-nvidia-se-desploman-tras-un-informe-de-que-retrasaran-la-presentacion-del-10-q/",
+   "titulo": "Nvidia retrasa la presentación de su informe trimestral; el CEO Jensen Huang se enfrenta al riesgo de perder…",
+   "medio": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/es/nvidia-hoan-nop-bao-cao-quy-ceo-jensen-huang-doi-mat-nguy-co-roi-ghe",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
