@@ -59,13 +59,6 @@ window.NOTICIAS = {
    "tema": "Luis Alberto Lacalle"
   },
   {
-   "titulo": "Manzana, de Gran Hermano, sorprendió con su cambio físico tras bajar más de 20 kilos",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Pantallazo/Manzana-de-Gran-Hermano-sorprendio-con-su-cambio-fisico-tras-bajar-mas-de-20-kilos-uc985242",
-   "region": "URUGUAY",
-   "tema": "Gran Hermano"
-  },
-  {
    "titulo": "Costa Rica traslada 40 toneladas de cocaína a Estados Unidos para su destrucción",
    "medio": "Radio Monumental",
    "url": "https://www.monumental.co.cr/2026/12/11/costa-rica-traslada-40-toneladas-de-cocaina-a-estados-unidos-para-su-destruccion/",
@@ -94,11 +87,11 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Sebastián Coates (fútbol uruguayo): anunció el final de su carrera profesional",
-   "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/deporte/sebastian-coates-futbol-uruguayo-anuncio-el-final-de-su-carrera-profesional-27240",
+   "titulo": "Manzana, de Gran Hermano, sorprendió con su cambio físico tras bajar más de 20 kilos",
+   "medio": "Montevideo Portal",
+   "url": "https://www.montevideo.com.uy/Pantallazo/Manzana-de-Gran-Hermano-sorprendio-con-su-cambio-fisico-tras-bajar-mas-de-20-kilos-uc985242",
    "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
+   "tema": "Gran Hermano"
   },
   {
    "titulo": "Zonas francas aceleran por tercer mes: actividad económica creció 2,4% en octubre",
@@ -122,9 +115,9 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
-   "titulo": "“La diferencia es abismal entre ser campeón y no”: Peirano recordó a Nacional y su sueño",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Deportes/-La-diferencia-es-abismal-entre-ser-campeon-y-no--Peirano-recordo-a-Nacional-y-su-sueno-uc985303",
+   "titulo": "Sebastián Coates (fútbol uruguayo): anunció el final de su carrera profesional",
+   "medio": "Cadena del Mar",
+   "url": "https://cadenadelmar.uy/deporte/sebastian-coates-futbol-uruguayo-anuncio-el-final-de-su-carrera-profesional-27240",
    "region": "URUGUAY",
    "tema": "Selección Uruguaya"
   },
@@ -150,11 +143,11 @@ window.NOTICIAS = {
    "tema": "Lionel Messi"
   },
   {
-   "titulo": "El inesperado cambio de nombre que impulsó el Senado de Uruguay tras homenajear al Maestro Tabárez",
-   "medio": "FM Alpina",
-   "url": "https://www.fmalpina.com.ar/articulo/el-inesperado-cambio-de-nombre-que-impulso-el-senado-de-uruguay-tras-homenajear-al-maestro-tabarez.php",
+   "titulo": "“La diferencia es abismal entre ser campeón y no”: Peirano recordó a Nacional y su sueño",
+   "medio": "Montevideo Portal",
+   "url": "https://www.montevideo.com.uy/Deportes/-La-diferencia-es-abismal-entre-ser-campeon-y-no--Peirano-recordo-a-Nacional-y-su-sueno-uc985303",
    "region": "URUGUAY",
-   "tema": "Diego Forlán"
+   "tema": "Selección Uruguaya"
   },
   {
    "titulo": "Grok Bot en el Apple Watch | Cómo funciona",
@@ -169,6 +162,13 @@ window.NOTICIAS = {
    "url": "https://www.cronica.com.ar/politica/rimicaba-jorge-macri-celebro-35-proyectos-por-mas-de-us-220-millones-en-solo-tres-semanas/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
+  },
+  {
+   "titulo": "El inesperado cambio de nombre que impulsó el Senado de Uruguay tras homenajear al Maestro Tabárez",
+   "medio": "FM Alpina",
+   "url": "https://www.fmalpina.com.ar/articulo/el-inesperado-cambio-de-nombre-que-impulso-el-senado-de-uruguay-tras-homenajear-al-maestro-tabarez.php",
+   "region": "URUGUAY",
+   "tema": "Diego Forlán"
   },
   {
    "titulo": "n8n compara 13 agentes de IA personales: cuál elegir",
