@@ -52,6 +52,13 @@ window.NOTICIAS = {
    "tema": "Javier Milei"
   },
   {
+   "titulo": "Topolansky sobre Lacalle Pou: \"No es un líder, porque un líder no se esconde, él es un dirigente\"",
+   "medio": "Radio Monte Carlo",
+   "url": "https://www.radiomontecarlo.com.uy/2026/12/11/nacionales/topolansky-sobre-lacalle-pou-no-es-un-lider-porque-un-lider-no-se-esconde-el-es-un-dirigente/",
+   "region": "URUGUAY",
+   "tema": "Luis Alberto Lacalle"
+  },
+  {
    "titulo": "Manzana, de Gran Hermano, sorprendió con su cambio físico tras bajar más de 20 kilos",
    "medio": "Montevideo Portal",
    "url": "https://www.montevideo.com.uy/Pantallazo/Manzana-de-Gran-Hermano-sorprendio-con-su-cambio-fisico-tras-bajar-mas-de-20-kilos-uc985242",
