@@ -1,25 +1,25 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "items": [
   {
-   "titulo": "Patrulla fronteriza refuerza vigilancia marítima con radares e inteligencia artificial",
-   "medio": "UnoTV",
-   "url": "https://www.unotv.com/estados-unidos/patrulla-fronteriza-refuerza-vigilancia-maritima-con-radares-e-inteligencia-artificial/",
+   "titulo": "Provincia sumará drones con inteligencia artificial para controlar las rutas",
+   "medio": "El Argentino Diario",
+   "url": "https://elargentinodiario.com.ar/zona-destacada/12/12/2026/provincia-sumara-drones-con-inteligencia-artificial-para-controlar-las-rutas/",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Javier Milei inauguró un Centro de Formación Capital Humano en Mar del Plata",
-   "medio": "Radio Nacional Rock",
-   "url": "https://www.radionacional.com.ar/javier-milei-inauguro-un-centro-de-formacion-capital-humano-en-mar-del-plata/",
+   "titulo": "Javier Milei viaja a Estados Unidos para la cumbre del G20 y se reencontrará con Donald Trump",
+   "medio": "La 100",
+   "url": "https://la100.cienradios.com/politica/javier-milei-viaja-a-estados-unidos-para-la-cumbre-del-g20-y-se-reencontrara-con-donald-trump/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Presidente Orsi destacó el potencial de la avicultura para generar empleo y ampliar las exportaciones",
-   "medio": "GUB.UY",
-   "url": "https://www.gub.uy/presidencia/comunicacion/noticias/presidente-orsi-destaco-potencial-avicultura-para-generar-empleo-ampliar",
+   "titulo": "Presidentes de Bolivia, Uruguay y Paraguay impulsan una nueva ruta comercial hacia el Atlántico",
+   "medio": "EL DÍA - Noticias de Bolivia para el mundo",
+   "url": "https://eldia.com.bo/2026-12-12/economia/presidentes-de-bolivia-uruguay-y-paraguay-impulsan-una-nueva-ruta-comercial-hacia-el-atlantico.html",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
@@ -31,30 +31,30 @@ window.NOTICIAS = {
    "tema": "Asamblea Legislativa"
   },
   {
-   "titulo": "Ampliación | Venezuela pide al próximo Gobierno español defender sus intereses y rechaza presiones externas",
-   "medio": "Demócrata",
-   "url": "https://www.democrata.es/politica/ampliacion-venezuela-pide-al-proximo-gobierno-espanol-defender-sus-intereses-y-rechaza-presiones-externas/",
+   "titulo": "Feijóo: España tendrá un gobierno de centroderecha, reformista, europeísta y fiable",
+   "medio": "EFE - Agencia de noticias",
+   "url": "https://efe.com/espana/2026-12-12/feijoo-meloni-gobierno-centroderecha-reformista-europeista/",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Presentan Iniciativa de Ley General de Inteligencia Artificial Tras Más de dos Años de Trabajo en el Senado",
-   "medio": "Diario CAMBIO22",
-   "url": "https://diariocambio22.mx/presentan-iniciativa-de-ley-general-de-inteligencia-artificial-tras-mas-de-dos-anos-de-trabajo-en-el-senado/",
+   "titulo": "La Provincia incorporará drones con inteligencia artificial para controlar las rutas durante el verano",
+   "medio": "InfoBAN",
+   "url": "https://www.infoban.com.ar/12/12/2026/la-provincia-incorporara-drones-con-inteligencia-artificial-para-controlar-las-rutas-durante-el-verano/",
    "region": "MUNDO",
    "tema": "Inteligencia Artificial"
   },
   {
-   "titulo": "Javier Milei inaugurará un nuevo Centro de Formación Capital Humano en Mar del Plata",
-   "medio": "Tendencia de Noticias",
-   "url": "https://tendenciadenoticias.com.ar/politica/javier-milei-inaugurara-un-nuevo-centro-de-formacion-capital-humano-en-mar-del-plata",
+   "titulo": "Javier Milei aseguró que será reelecto en 2027 y habló de su fórmula presidencial",
+   "medio": "MejorInformado.com",
+   "url": "https://www.mejorinformado.com/nacionales/javier-milei-aseguro-sera-reelecto-2027-hablo-formula-presidencial_1797122733",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Topolansky sobre Lacalle Pou: \"No es un líder, porque un líder no se esconde, él es un dirigente\"",
-   "medio": "Radio Monte Carlo",
-   "url": "https://www.radiomontecarlo.com.uy/2026/12/11/nacionales/topolansky-sobre-lacalle-pou-no-es-un-lider-porque-un-lider-no-se-esconde-el-es-un-dirigente/",
+   "titulo": "How to block a bloc",
+   "medio": "Buenos Aires Times",
+   "url": "https://www.batimes.com.ar/news/op-ed/how-to-block-a-bloc.phtml",
    "region": "URUGUAY",
    "tema": "Luis Alberto Lacalle"
   },
@@ -66,170 +66,163 @@ window.NOTICIAS = {
    "tema": "Poder Judicial"
   },
   {
-   "titulo": "De la Espriella y Abascal hablan de una nueva \"sintonía política\" entre Colombia y España",
-   "medio": "CDN",
-   "url": "https://cdn.com.do/internacionales/de-la-espriella-y-abascal-impulsan-lazos-entre-colombia-y-espana/",
+   "titulo": "Feijóo delinea su futuro gobierno en España y promete una gestión “de centroderecha, reformista y europeísta”",
+   "medio": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/feijoo-delinea-su-futuro-gobierno-en-espana-y-promete-una-gestion-de-centroderecha-reformista-y-europeista/",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Wall Street cierra mixto: el Nasdaq sube y el Dow Jones baja",
-   "medio": "Acento",
-   "url": "https://acento.com.do/economia/wall-street-cierra-mixto-el-nasdaq-sube-y-el-dow-jones-baja-9806767.html",
+   "titulo": "Wall Street termina en terreno mixto una semana marcada por el sector de la IA",
+   "medio": "El Informador",
+   "url": "https://www.informador.mx/economia/wall-street-termina-en-terreno-mixto-una-semana-marcada-por-el-sector-de-la-ia-20261211-0174.html",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Rating del jueves 10 de diciembre en Chile: cómo le fue a CHV, Mega, Canal 13 y TVN",
-   "medio": "La Tercera",
-   "url": "https://www.latercera.com/servicios/noticia/rating-del-jueves-10-de-diciembre-en-chile-como-le-fue-a-chv-mega-canal-13-y-tvn/",
+   "titulo": "Rating: Telefe Noticias lideró la jornada y Bendita fue lo más visto de El Nueve",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/12/12/rating-telefe-noticias-lidero-jornada-bendita-fue-mas-visto-nueve/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Manzana, de Gran Hermano, sorprendió con su cambio físico tras bajar más de 20 kilos",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Pantallazo/Manzana-de-Gran-Hermano-sorprendio-con-su-cambio-fisico-tras-bajar-mas-de-20-kilos-uc985242",
+   "titulo": "Gran Hermano Uruguay: abrieron las inscripciones para la edición 2027",
+   "medio": "Cadena del Mar",
+   "url": "https://cadenadelmar.uy/nacional/gran-hermano-uruguay-abrieron-las-inscripciones-para-la-edicion-2027-27357",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Zonas francas aceleran por tercer mes: actividad económica creció 2,4% en octubre",
-   "medio": "El Observador CR",
-   "url": "https://observador.cr/zonas-francas-aceleran-por-tercer-mes-actividad-economica-crecio-24-en-octubre/",
+   "titulo": "La actividad económica de Costa Rica creció 2.4% en octubre, pero perdió ritmo frente a 2025",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/costa-rica/2026/12/12/la-actividad-economica-de-costa-rica-crecio-24-en-octubre-pero-perdio-ritmo-frente-a-2025/",
    "region": "COSTA RICA",
    "tema": "Banco Central"
-  },
-  {
-   "titulo": "Alerta en Wall Street: las acciones de los grandes bancos entraron en terreno bajista",
-   "medio": "Ambito",
-   "url": "https://www.ambito.com/finanzas/alerta-wall-street-las-acciones-los-grandes-bancos-entraron-terreno-bajista-n6354907",
-   "region": "MUNDO",
-   "tema": "Wall Street"
-  },
-  {
-   "titulo": "Ratings del jueves: eltrece reduce la brecha con Telefe",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-jueves-eltrece-reduce-la-brecha-con-telefe-2026-12-10/",
-   "region": "ARGENTINA",
-   "tema": "Ratings TV"
-  },
-  {
-   "titulo": "Sebastián Coates (fútbol uruguayo): anunció el final de su carrera profesional",
-   "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/deporte/sebastian-coates-futbol-uruguayo-anuncio-el-final-de-su-carrera-profesional-27240",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
-  },
-  {
-   "titulo": "Bingo solidario sortea 35 premios a favor de cuidados paliativos",
-   "medio": "Periódico La República (Costa Rica)",
-   "url": "https://www.larepublica.net/bingo-solidario-sortea-35-premios-a-favor-de-cuidados-paliativos/",
-   "region": "COSTA RICA",
-   "tema": "Sinpe Movil"
-  },
-  {
-   "titulo": "The New York Times demanda a SpaceX por derechos de autor",
-   "medio": "Infosertec",
-   "url": "https://infosertecla.com/2026/12/11/the-new-york-times-demanda-a-spacex-por-derechos-de-autor/",
-   "region": "MUNDO",
-   "tema": "Grok Bot"
-  },
-  {
-   "titulo": "Lionel Messi entra al universo Barbie con su propio muñeco Ken",
-   "medio": "PrimerTiempo.CO",
-   "url": "https://primertiempo.co/futbol/lionel-messi-entra-al-universo-barbie-con-su-propio-muneco-ken/",
-   "region": "ARGENTINA",
-   "tema": "Lionel Messi"
-  },
-  {
-   "titulo": "“La diferencia es abismal entre ser campeón y no”: Peirano recordó a Nacional y su sueño",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Deportes/-La-diferencia-es-abismal-entre-ser-campeon-y-no--Peirano-recordo-a-Nacional-y-su-sueno-uc985303",
-   "region": "URUGUAY",
-   "tema": "Selección Uruguaya"
-  },
-  {
-   "titulo": "Grok Bot en el Apple Watch | Cómo funciona",
-   "medio": "iSenaCode",
-   "url": "https://isenacode.com/grok-bot-llega-al-apple-watch-un-agente-de-ia-en-la-muneca/",
-   "region": "MUNDO",
-   "tema": "Grok Bot"
-  },
-  {
-   "titulo": "RIMICABA: Jorge Macri celebró 35 proyectos por más de US$ 220 millones en solo tres semanas",
-   "medio": "Crónica",
-   "url": "https://www.cronica.com.ar/politica/rimicaba-jorge-macri-celebro-35-proyectos-por-mas-de-us-220-millones-en-solo-tres-semanas/",
-   "region": "ARGENTINA",
-   "tema": "Jorge Macri"
-  },
-  {
-   "titulo": "El inesperado cambio de nombre que impulsó el Senado de Uruguay tras homenajear al Maestro Tabárez",
-   "medio": "FM Alpina",
-   "url": "https://www.fmalpina.com.ar/articulo/el-inesperado-cambio-de-nombre-que-impulso-el-senado-de-uruguay-tras-homenajear-al-maestro-tabarez.php",
-   "region": "URUGUAY",
-   "tema": "Diego Forlán"
-  },
-  {
-   "titulo": "n8n compara 13 agentes de IA personales: cuál elegir",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/n8n-compara-13-agentes-de-ia-personales-cual-elegir/",
-   "region": "MUNDO",
-   "tema": "Hermes Agent"
-  },
-  {
-   "titulo": "AFA postergó la Recopa de Campeones entre Boca, Estudiantes y Rosario Central",
-   "medio": "Perfil",
-   "url": "https://442.perfil.com/noticias/futbol/afa-postergo-sin-fecha-la-recopa-de-campeones-el-titulo-que-boca-estudiantes-y-rosario-central-iban-a-jugar-en-enero.phtml",
-   "region": "ARGENTINA",
-   "tema": "Boca Juniors"
-  },
-  {
-   "titulo": "¿Inverse Cramer vuelve a acertar? Traders de Bitcoin temen lo peor tras su recomendación de compra",
-   "medio": "Yahoo",
-   "url": "https://es.finance.yahoo.com/noticias/inverse-cramer-vuelve-acertar-traders-200000396.html",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Goldman Sachs retira el ETF de ingresos de Bitcoin mientras las adquisiciones cambian la estrategia",
-   "medio": "TradingView",
-   "url": "https://www.tradingview.com/news/cointelegraph:33aceb14e09cd:0/",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Se reúnen George y Amal Clooney con el Papa León XIV",
-   "medio": "El Diario de Chihuahua",
-   "url": "https://www.eldiariodechihuahua.mx/espectaculos/2026/dec/11/se-reunen-george-y-amal-clooney-con-el-papa-leon-xiv-865160.html",
-   "region": "MUNDO",
-   "tema": "Papa León XIV"
   },
   {
    "titulo": "Wall Street abre en verde, casi plano, tras las pérdidas del jueves",
    "medio": "Noticias SIN",
    "url": "https://noticiassin.com/economia/mundial/2026/12/11/wall-street-abre-casi-plana-tras-las-perdidas-del-jueves-2187108/",
    "region": "MUNDO",
+   "tema": "Wall Street"
+  },
+  {
+   "titulo": "Ratings del viernes: eltrece muy cerca de Telefe en el prime time",
+   "medio": "Inicio - Television",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-eltrece-muy-cerca-de-telefe-en-el-prime-time-2026-12-11/",
+   "region": "ARGENTINA",
+   "tema": "Ratings TV"
+  },
+  {
+   "titulo": "¡Una nueva prueba, Rafa! México enfrentará a Uruguay en partido amistoso en La Corregidora",
+   "medio": "Récord",
+   "url": "https://www.record.com.mx/historia/mexico-enfrentara-a-uruguay-en-amistoso-en-la-corregidora-2026121301210475812",
+   "region": "URUGUAY",
+   "tema": "Selección Uruguaya"
+  },
+  {
+   "titulo": "Agentes de IA y corridas bancarias: la alerta de Banxico",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/agentes-de-ia-y-corridas-bancarias-la-alerta-de-banxico/",
+   "region": "MUNDO",
+   "tema": "Grok Bot"
+  },
+  {
+   "titulo": "Lionel Messi y Rodrigo De Paul risas en publicidad",
+   "medio": "Cuestión Entrerriana",
+   "url": "https://cuestionentrerriana.com.ar/complicidad-total-el-detras-de-escena-de-messi-y-de-paul-en-una-publicidad/",
+   "region": "ARGENTINA",
+   "tema": "Lionel Messi"
+  },
+  {
+   "titulo": "Pablo Peirano, el técnico de las buenas campañas; hizo parte de la escuela uruguaya de Óscar Tabárez",
+   "medio": "Noticias Caracol",
+   "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/pablo-peirano-el-tecnico-de-las-buenas-campanas-hizo-parte-de-la-escuela-uruguaya-de-oscar-tabarez-ex40",
+   "region": "URUGUAY",
+   "tema": "Selección Uruguaya"
+  },
+  {
+   "titulo": "SpaceX declara datos anonimizados de Cursor en el entrenamiento de Grok 1.6T",
+   "medio": "NeoTeo",
+   "url": "https://www.neoteo.com/es/spacex-declara-datos-anonimizados-de-cursor-en-el-entrenamiento-de-grok-16t",
+   "region": "MUNDO",
+   "tema": "Grok Bot"
+  },
+  {
+   "titulo": "Jorge Faurie habló de su salida de la embajada argentina en Chile",
+   "medio": "Página|12",
+   "url": "https://www.pagina12.com.ar/2026/12/12/jorge-faurie-hablo-de-su-salida-de-la-embajada-argentina-en-chile/",
+   "region": "ARGENTINA",
+   "tema": "Jorge Macri"
+  },
+  {
+   "titulo": "México perfila amistoso ante Uruguay en Querétaro rumbo al Final Four 2027",
+   "medio": "Plaza de Armas | Querétaro",
+   "url": "https://plazadearmas.com.mx/mexico-perfila-amistoso-ante-uruguay-en-queretaro-rumbo-al-final-four-2027/",
+   "region": "URUGUAY",
+   "tema": "Diego Forlán"
+  },
+  {
+   "titulo": "Un cliente de Ciudad Ho Chi Minh gastó casi mil millones de VND en la compra de 3 teléfonos Vertu en un mes.",
+   "medio": "Vietnam.vn",
+   "url": "https://www.vietnam.vn/es/vi-khach-o-tphcm-bo-gan-1-ty-dong-mua-3-chiec-vertu-trong-1-thang",
+   "region": "MUNDO",
+   "tema": "Hermes Agent"
+  },
+  {
+   "titulo": "Noticias Argentina",
+   "medio": "DIARIO DIGITAL COPAL",
+   "url": "https://diariodigitalcopal.com.ar/arg/1251/River-campe-n-del-Torneo-Clausura-c-mo-qued-el-ranking-de-t-tulos-en-el-f-tbol-argentino",
+   "region": "ARGENTINA",
+   "tema": "Boca Juniors"
+  },
+  {
+   "titulo": "La dificultad de minería del bitcoin cae un 7,18 % mientras los mineros luchan por sobrevivir",
+   "medio": "Bitcoin News",
+   "url": "https://news.bitcoin.com/es/mining/la-dificultad-de-mineria-del-bitcoin-cae-un-7-18-mientras-los-mineros-luchan-por-sobrevivir/",
+   "region": "MUNDO",
+   "tema": "Bitcoin"
+  },
+  {
+   "titulo": "Dificultad de minería de Bitcoin cae 7,18% por presión en hashprice",
+   "medio": "FinanceFeeds",
+   "url": "https://financefeeds.com/es/dificultad-mineria-bitcoin-cae-718-hashprice-minimos/",
+   "region": "MUNDO",
+   "tema": "Bitcoin"
+  },
+  {
+   "titulo": "Reitera Sheinbaum invitación al papa León XIV para visitar México",
+   "medio": "HOY Tamaulipas",
+   "url": "https://www.hoytamaulipas.net/notas/635907/Reitera-Sheinbaum-invitacion-al-papa-Leon-XIV-para-visitar-Mexico.html",
+   "region": "MUNDO",
+   "tema": "Papa León XIV"
+  },
+  {
+   "titulo": "Wall Street abre con ligeras ganancias tras las pérdidas del jueves",
+   "medio": "Diario de Yucatán",
+   "url": "https://www.yucatan.com.mx/economia-2/2026/12/11/wall-street-abre-con-ligeras-ganancias-tras-las-perdidas-del-jueves.html",
+   "region": "MUNDO",
    "tema": "S&P 500"
   },
   {
-   "titulo": "El riesgo de los agentes de IA no está solo en sus errores, sino en automatizar los de las empresas",
-   "medio": "Ap digitales",
-   "url": "https://www.apdigitales.com/es/el-riesgo-de-los-agentes-de-ia-no-esta-solo-en-sus-errores_-sino-en-automatizar/blog/12928",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
-  },
-  {
-   "titulo": "Canva lanza Cora, su agente de IA para marketing",
+   "titulo": "Meta, investigada por bloquear agentes de IA en WhatsApp",
    "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/canva-lanza-cora-su-agente-de-ia-para-marketing/",
+   "url": "https://ecosistemastartup.com/meta-investigada-por-bloquear-agentes-de-ia-en-whatsapp/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "StoneX mantiene a NVIDIA en «compra» y recorta su precio objetivo de $270 a $200",
-   "medio": "TradingView",
-   "url": "https://es.tradingview.com/news/tradingview:a5de0f66ce57c:0/",
+   "titulo": "Apple estudia una App Store de agentes de IA",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/apple-estudia-una-app-store-de-agentes-de-ia/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "“Es sumamente inusual”: Bill Gates cuestiona presión de Trump para el regreso de Jensen Huang a Nvidia",
+   "medio": "Infobae",
+   "url": "https://www.infobae.com/tecno/2026/12/13/es-sumamente-inusual-bill-gates-cuestiona-presion-de-trump-para-el-regreso-de-jensen-huang-a-nvidia/",
    "region": "MUNDO",
    "tema": "Nvidia"
   }
