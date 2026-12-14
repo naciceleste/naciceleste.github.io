@@ -3,58 +3,58 @@ window.NOTICIAS = {
  "actualizado": "2026-12-13",
  "items": [
   {
-   "titulo": "La Fed que se viene en 2027: tasas más altas y un escenario de mayor incertidumbre para Wall Street",
-   "medio": "Ámbito Financiero",
-   "url": "https://www.ambito.com/opiniones/la-fed-que-se-viene-2027-tasas-mas-altas-y-un-escenario-mayor-incertidumbre-wall-street-n6355100",
+   "titulo": "Wall Street anticipa un dólar más fuerte en 2027 por el auge de la IA y las alzas de tasas de la Fed",
+   "medio": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/mercados/wall-street-anticipa-un-dolar-mas-fuerte-en-2027-por-el-auge-de-la-ia-y-las-alzas-de-tasas-de-la-fed/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Javier Milei viaja a Miami para la Cumbre del G20 y una cena con Donald Trump",
-   "medio": "Agencia DIB",
-   "url": "https://dib.com.ar/politica/javier-milei-viaja-miami-la-cumbre-del-g20-y-una-cena-donald-trump-n57947",
+   "titulo": "Javier Milei viaja a Miami para participar de la cumbre del G20 y reunirse con Donald Trump",
+   "medio": "lt9.com.ar",
+   "url": "https://www.lt9.com.ar/milei-cumbre-g20-miami-encuentro-trump/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Casa Real recibirá a Yamandú Orsi y Antonio Barrios con la hospitalidad tarijeña",
-   "medio": "EL DEBER",
-   "url": "https://eldeber.com.bo/pais/casa-real-recibira-yamandu-orsi-antonio-barrios-hospitalidad-tarijena_1797195419",
+   "titulo": "Presidente Rodrigo Paz llega a Tarija para reunirse con su par de Uruguay y el vicepresidente de Paraguay",
+   "medio": "eju.tv",
+   "url": "https://eju.tv/2026/12/presidente-rodrigo-paz-llega-a-tarija-para-reunirse-con-su-par-de-uruguay-y-el-vicepresidente-de-paraguay/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "La política del boicot termina hoy: Israel devolverá embajadora a España y reabrirá sede en Irlanda",
-   "medio": "Cooperativa.cl on MSN",
-   "url": "https://www.msn.com/es-cl/noticias/other/la-pol%C3%ADtica-del-boicot-termina-hoy-israel-devolver%C3%A1-embajadora-a-espa%C3%B1a-y-reabrir%C3%A1-sede-en-irlanda/ar-AA2jswvq",
+   "titulo": "Israel anuncia el regreso de su embajadora a España",
+   "medio": "Europa Press",
+   "url": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Halving Bitcoin 2028: fecha del próximo halving y cuenta atrás",
-   "medio": "cryptoticker.io",
-   "url": "https://cryptoticker.io/es/charts/halving/",
+   "titulo": "Bitcoin podría alcanzar la franja de los 30.000 dólares — Anthony Scaramucci",
+   "medio": "CoinMarketCap",
+   "url": "https://coinmarketcap.com/academy/es/article/bitcoin-30000-range-anthony-scaramucci",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Javier Milei viaja a Estados Unidos para la cumbre del G20 y se reencontrará con Donald Trump",
-   "medio": "La 100",
-   "url": "https://la100.cienradios.com/politica/javier-milei-viaja-a-estados-unidos-para-la-cumbre-del-g20-y-se-reencontrara-con-donald-trump/",
+   "titulo": "Javier Milei viaja a Miami para participar de la cumbre del G20 y reencontrarse con Trump",
+   "medio": "Lv16.com.ar",
+   "url": "https://www.lv16.com.ar/sg/nota-222488/javier-milei-viaja-a-miami-para-participar-de-la-cumbre-del-g20-y-reencontrarse-con-trump",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Este domingo se apagan las luces de la Casa de Gran Hermano Uruguay y este lunes se conocerá al ganador",
-   "medio": "Subrayado",
-   "url": "https://www.subrayado.com.uy/este-domingo-se-apagan-las-luces-la-casa-gran-hermano-uruguay-y-este-lunes-se-conocera-al-ganador-n1025938",
+   "titulo": "Alex Caniggia y Melody Luz: anunciaron que esperan su segundo hijo",
+   "medio": "Cadena del Mar",
+   "url": "https://cadenadelmar.uy/espectaculo/alex-caniggia-y-melody-luz-anunciaron-que-esperan-su-segundo-hijo-27356",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Si guardas Bitcoin en una cartera Ledger, revisa esto cuanto antes: tus fondos podrían estar en peligro",
-   "medio": "Computer Hoy on MSN",
-   "url": "https://www.msn.com/es-es/tecnolog%C3%ADa/software/si-guardas-bitcoin-en-una-cartera-ledger-revisa-esto-cuanto-antes-tus-fondos-podr%C3%ADan-estar-en-peligro/ar-AA2jrEWj",
+   "titulo": "Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta una postura firme como Michael Saylor",
+   "medio": "Yahoo",
+   "url": "https://es.finance.yahoo.com/noticias/vitalik-perder-90-apocalipsis-ia-213225824.html",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
@@ -66,37 +66,37 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
-   "titulo": "El papa León XIV eligió a los primeros cardenales desde el inicio de su pontificado: quiénes son",
-   "medio": "La 100",
-   "url": "https://la100.cienradios.com/internacionales/el-papa-leon-xiv-eligio-a-los-primeros-cardenales-desde-el-inicio-de-su-pontificado-quienes-son/",
+   "titulo": "El papa León XIV nombra a los primeros siete cardenales de su pontificado",
+   "medio": "The Objective",
+   "url": "https://theobjective.com/sociedad/2026-12-13/papa-leon-xiv-siete-cardenales-pontificado/?amp=",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Andy Kusnetzoff fue lo más visto del sábado: PH promedió 5,1 puntos de rating",
-   "medio": "El Intransigente",
-   "url": "https://elintransigente.com/2026/12/13/andy-kusnetzoff-fue-mas-visto-sabado-ph-promedio-51-puntos-rating/",
+   "titulo": "Ratings del sábado: Telefe ganó el día gracias al prime time",
+   "medio": "Inicio - Television",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-sabado-telefe-gano-el-dia-gracias-al-prime-time-2026-12-12/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Estudio vinculado a Microsoft revela que agentes de IA ignoran casi la mitad de las reglas de proceso",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/tecnologia/estudio-vinculado-a-microsoft-revela-que-agentes-de-ia-ignoran-casi-la-mitad-de-las-reglas-de-proceso/",
+   "titulo": "Los videojuegos que frenan a los agentes de IA",
+   "medio": "VirasoroVirtual",
+   "url": "https://virasorovirtual.com/2026-12-13-los-videojuegos-que-frenan-a-los-agentes-de-ia",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Los cinco grandes ejes de la gestión de Jorge Macri que dañaron la vida de los porteños",
-   "medio": "Tiempo Argentino",
-   "url": "https://www.tiempoar.com.ar/ta_article/cinco-grandes-ejes-de-la-gestion-de-jorge-macri-que-danaron-la-vida-de-los-portenos/",
+   "titulo": "Jorge Faurie habló de su salida de la embajada argentina en Chile",
+   "medio": "Página|12",
+   "url": "https://www.pagina12.com.ar/2026/12/12/jorge-faurie-hablo-de-su-salida-de-la-embajada-argentina-en-chile/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   },
   {
-   "titulo": "Tetris, Pong y NetHack: así usaron videojuegos como trampa para ralentizar a agentes de IA",
-   "medio": "Infobae",
-   "url": "https://www.infobae.com/tecno/2026/12/13/tetris-pong-y-nethack-asi-usaron-videojuegos-como-trampa-para-ralentizar-a-agentes-de-ia/",
+   "titulo": "WhatsApp bloqueará agentes de IA el 14 de diciembre: alternativas",
+   "medio": "ENTER.CO",
+   "url": "https://www.enter.co/chips-bits/apps-software/whatsapp-bloqueara-agentes-ia-14-diciembre-alternativas/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   }
