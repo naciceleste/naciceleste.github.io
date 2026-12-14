@@ -38,9 +38,9 @@ window.NOTICIAS = {
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Javier Milei viajó a Miami para participar de la cumbre del G20 y reencontrarse con Donald Trump",
-   "medio": "HOY ROJAS",
-   "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52556",
+   "titulo": "Javier Milei viaja a Miami para participar de la cumbre del G20 y reencontrarse con Trump",
+   "medio": "Lv16.com.ar",
+   "url": "https://www.lv16.com.ar/sg/nota-222488/javier-milei-viaja-a-miami-para-participar-de-la-cumbre-del-g20-y-reencontrarse-con-trump",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
@@ -66,9 +66,9 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
-   "titulo": "El papa León XIV anuncia siete nuevos cardenales, los primeros de su pontificado",
-   "medio": "Diario de Yucatán",
-   "url": "https://www.yucatan.com.mx/mundo/2026/12/13/el-papa-leon-xiv-anuncia-siete-nuevos-cardenales-los-primeros-de-su-pontificado.html",
+   "titulo": "El Papa León XIV anuncia a los primeros siete cardenales de su pontificado",
+   "medio": "Córdoba Buenas Noticias",
+   "url": "https://www.cordobabn.com/solidaridad/papa-leon-xiv-crea-primeros-siete-cardenales-pontificado/20261213144551277159.html",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
@@ -87,9 +87,9 @@ window.NOTICIAS = {
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Jorge Faurie habló de su salida de la embajada argentina en Chile",
-   "medio": "Página|12",
-   "url": "https://www.pagina12.com.ar/2026/12/12/jorge-faurie-hablo-de-su-salida-de-la-embajada-argentina-en-chile/",
+   "titulo": "Jorge Faurie desplazado de la embajada Argentina en Chile",
+   "medio": "Urgente24",
+   "url": "https://urgente24.com/actualidad/jorge-faurie-desplazado-la-embajada-argentina-chile-n638472/amp",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   },
