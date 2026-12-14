@@ -38,9 +38,9 @@ window.NOTICIAS = {
    "tema": "Bitcoin"
   },
   {
-   "titulo": "Javier Milei viaja a Miami para participar de la cumbre del G20 y reencontrarse con Trump",
-   "medio": "Lv16.com.ar",
-   "url": "https://www.lv16.com.ar/sg/nota-222488/javier-milei-viaja-a-miami-para-participar-de-la-cumbre-del-g20-y-reencontrarse-con-trump",
+   "titulo": "Javier Milei viajó a Miami para participar de la cumbre del G20 y reencontrarse con Donald Trump",
+   "medio": "HOY ROJAS",
+   "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52556",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
@@ -52,9 +52,9 @@ window.NOTICIAS = {
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Vitalik podría perder 90% en un “apocalipsis” de IA, pero adopta una postura firme como Michael Saylor",
-   "medio": "Yahoo",
-   "url": "https://es.finance.yahoo.com/noticias/vitalik-perder-90-apocalipsis-ia-213225824.html",
+   "titulo": "Scaramucci advierte que Bitcoin podría caer a los 30.000 dólares bajos",
+   "medio": "FinanceFeeds",
+   "url": "https://financefeeds.com/es/scaramucci-advierte-bitcoin-podria-caer-30000-dolares/",
    "region": "MUNDO",
    "tema": "Bitcoin"
   },
@@ -66,9 +66,9 @@ window.NOTICIAS = {
    "tema": "Ratings TV"
   },
   {
-   "titulo": "El papa León XIV nombra a los primeros siete cardenales de su pontificado",
-   "medio": "The Objective",
-   "url": "https://theobjective.com/sociedad/2026-12-13/papa-leon-xiv-siete-cardenales-pontificado/?amp=",
+   "titulo": "El papa León XIV anuncia siete nuevos cardenales, los primeros de su pontificado",
+   "medio": "Diario de Yucatán",
+   "url": "https://www.yucatan.com.mx/mundo/2026/12/13/el-papa-leon-xiv-anuncia-siete-nuevos-cardenales-los-primeros-de-su-pontificado.html",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
