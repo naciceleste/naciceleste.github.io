@@ -1,104 +1,90 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "items": [
   {
-   "titulo": "Wall Street anticipa un dólar más fuerte en 2027 por el auge de la IA y las alzas de tasas de la Fed",
-   "medio": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/mercados/wall-street-anticipa-un-dolar-mas-fuerte-en-2027-por-el-auge-de-la-ia-y-las-alzas-de-tasas-de-la-fed/",
+   "titulo": "BMV concreta su tercera caída al hilo afectada por Peñoles; las acciones de bancos presionan a Wall Street",
+   "medio": "EL CEO",
+   "url": "https://elceo.com/mercados/bmv-ipc-wall-street-hoy-14-de-diciembre-de-2026-cierre/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Javier Milei viaja a Miami para participar de la cumbre del G20 y reunirse con Donald Trump",
-   "medio": "lt9.com.ar",
-   "url": "https://www.lt9.com.ar/milei-cumbre-g20-miami-encuentro-trump/",
+   "titulo": "Javier Milei habló en el G20: \"Tengamos la grandeza de correr al Estado del medio\"",
+   "medio": "El Tribuno",
+   "url": "https://www.eltribuno.com/nacionales/2026-12-14-17-15-0-javier-milei-hablo-en-el-g20-tengamos-la-grandeza-de-correr-al-estado-del-medio",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Presidente Rodrigo Paz llega a Tarija para reunirse con su par de Uruguay y el vicepresidente de Paraguay",
+   "titulo": "El presidente uruguayo Yamandú Orsi llega a Tarija para participar de la reunión del Urupabol",
    "medio": "eju.tv",
-   "url": "https://eju.tv/2026/12/presidente-rodrigo-paz-llega-a-tarija-para-reunirse-con-su-par-de-uruguay-y-el-vicepresidente-de-paraguay/",
+   "url": "https://eju.tv/2026/12/el-presidente-uruguayo-yamandu-orsi-llega-a-tarija-para-participar-de-la-reunion-del-urupabol/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Israel anuncia el regreso de su embajadora a España",
-   "medio": "Europa Press",
-   "url": "https://www.europapress.es/internacional/noticia-nuevo-gobierno-israeli-anuncia-regreso-representacion-diplomatica-espana-20261213132507.html",
+   "titulo": "La política y sociedad catalana despide y recuerda el legado de Pasqual Maragall",
+   "medio": "Amazon S3 on MSN",
+   "url": "https://www.msn.com/es-xl/noticias/other/la-pol%C3%ADtica-y-sociedad-catalana-despide-y-recuerda-el-legado-de-pasqual-maragall/vi-AA2jwY9n",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Bitcoin podría alcanzar la franja de los 30.000 dólares — Anthony Scaramucci",
-   "medio": "CoinMarketCap",
-   "url": "https://coinmarketcap.com/academy/es/article/bitcoin-30000-range-anthony-scaramucci",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Javier Milei viaja a Miami para participar de la cumbre del G20 y reencontrarse con Trump",
-   "medio": "Lv16.com.ar",
-   "url": "https://www.lv16.com.ar/sg/nota-222488/javier-milei-viaja-a-miami-para-participar-de-la-cumbre-del-g20-y-reencontrarse-con-trump",
-   "region": "ARGENTINA",
-   "tema": "Javier Milei"
-  },
-  {
-   "titulo": "Alex Caniggia y Melody Luz: anunciaron que esperan su segundo hijo",
-   "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/espectaculo/alex-caniggia-y-melody-luz-anunciaron-que-esperan-su-segundo-hijo-27356",
-   "region": "URUGUAY",
-   "tema": "Gran Hermano"
-  },
-  {
-   "titulo": "Scaramucci advierte que Bitcoin podría caer a los 30.000 dólares bajos",
-   "medio": "FinanceFeeds",
-   "url": "https://financefeeds.com/es/scaramucci-advierte-bitcoin-podria-caer-30000-dolares/",
-   "region": "MUNDO",
-   "tema": "Bitcoin"
-  },
-  {
-   "titulo": "Rating del sábado: Andy Kusnetzoff lideró ante Juana Viale",
-   "medio": "Impacto Castex Diario Digital",
-   "url": "https://impactocastex.com.ar/espectaculos/22111/rating-del-sabado-andy-kusnetzoff-lidero-ante-juana-viale",
-   "region": "ARGENTINA",
-   "tema": "Ratings TV"
-  },
-  {
-   "titulo": "El Papa León XIV anuncia a los primeros siete cardenales de su pontificado",
-   "medio": "Córdoba Buenas Noticias",
-   "url": "https://www.cordobabn.com/solidaridad/papa-leon-xiv-crea-primeros-siete-cardenales-pontificado/20261213144551277159.html",
+   "titulo": "Papa León XIV acepta invitación para visitar México, afirma el Gobierno",
+   "medio": "Radio HRN",
+   "url": "https://www.radiohrn.hn/papa-leon-xiv-acepta-invitacion-visitar-pais-america-latina-mexico-2026-12-14",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Ratings del sábado: Telefe ganó el día gracias al prime time",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-sabado-telefe-gano-el-dia-gracias-al-prime-time-2026-12-12/",
+   "titulo": "Javier Milei en el G20: «Hay que tener la grandeza de correr al Estado del medio»",
+   "medio": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/politica/javier-milei-en-el-g20-hay-que-tener-la-grandeza-de-correr-al-estado-del-medio-4836691/",
+   "region": "ARGENTINA",
+   "tema": "Javier Milei"
+  },
+  {
+   "titulo": "Gran Hermano Uruguay: comenzó la gala donde conoceremos al ganador de la primera edición",
+   "medio": "Subrayado",
+   "url": "https://www.subrayado.com.uy/gran-hermano-uruguay-asi-se-vivio-la-gala-donde-se-conocio-al-ganador-la-primera-edicion-n1026039",
+   "region": "URUGUAY",
+   "tema": "Gran Hermano"
+  },
+  {
+   "titulo": "Google explica AI Catalog y ARD para agentes de IA",
+   "medio": "ecosistemastartup",
+   "url": "https://ecosistemastartup.com/google-explica-ai-catalog-y-ard-para-agentes-de-ia/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "Rating de El Nueve: así quedó el podio de los programas más vistos del domingo",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/12/14/rating-nueve-asi-quedo-podio-programas-mas-vistos-domingo/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Los videojuegos que frenan a los agentes de IA",
-   "medio": "VirasoroVirtual",
-   "url": "https://virasorovirtual.com/2026-12-13-los-videojuegos-que-frenan-a-los-agentes-de-ia",
+   "titulo": "Agentes de IA aumentan su presencia en el comercio digital y complican la detección de riesgos",
+   "medio": "eSemanal",
+   "url": "https://esemanal.mx/2026/12/agentes-de-ia-aumentan-su-presencia-en-el-comercio-digital-y-complican-la-deteccion-de-riesgos/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Jorge Faurie desplazado de la embajada Argentina en Chile",
-   "medio": "Urgente24",
-   "url": "https://urgente24.com/actualidad/jorge-faurie-desplazado-la-embajada-argentina-chile-n638472/amp",
+   "titulo": "América TV: GPS lideró el rating del domingo con 1,5 puntos y superó a Infama",
+   "medio": "El Intransigente",
+   "url": "https://elintransigente.com/2026/12/14/america-tv-gps-lidero-rating-domingo-15-puntos-supero-infama/",
+   "region": "ARGENTINA",
+   "tema": "Ratings TV"
+  },
+  {
+   "titulo": "El Trambús de Jorge Macri duró menos que un paseo turístico",
+   "medio": "palermotour",
+   "url": "https://palermotour.com.ar/tourdenoticias/el-trambus-de-jorge-macri-duro-menos-que-un-paseo-turistico/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
-  },
-  {
-   "titulo": "WhatsApp bloqueará agentes de IA el 14 de diciembre: alternativas",
-   "medio": "ENTER.CO",
-   "url": "https://www.enter.co/chips-bits/apps-software/whatsapp-bloqueara-agentes-ia-14-diciembre-alternativas/",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
   }
  ]
 };
