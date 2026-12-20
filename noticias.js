@@ -1,88 +1,88 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "items": [
   {
-   "titulo": "Anthropic supera por primera vez los 2 billones de dólares en Wall Street",
-   "medio": "El Economista",
-   "url": "https://www.eleconomista.com.mx/mercados/anthropic-supera-primera-vez-2-billones-dolares-wall-street-20261218-849824.html",
+   "titulo": "Anthropic supera los 2 billones de dólares en Wall Street",
+   "medio": "Tribunanoticias",
+   "url": "https://tribunanoticias.mx/anthropic-supera-2-billones-dolares-wall-street/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Qué dirá Javier Milei en la cadena nacional del martes próximo",
-   "medio": "Minutouno",
-   "url": "https://www.minutouno.com/politica/que-dira-javier-milei-la-cadena-nacional-del-martes-proximo-n6357613",
+   "titulo": "Mano a mano: qué preguntas le haría Pedro Rosemblat a Javier Milei",
+   "medio": "Agencia Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/interes-general/mano-a-mano--que-preguntas-le-haria-pedro-rosemblat-a-javier-milei_a6b268aacab6eb2cabdf0484c",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Presidente Orsi en inauguración del Paseo Costero, en Ciudad de la Costa",
-   "medio": "GUB.UY",
-   "url": "https://www.gub.uy/presidencia/comunicacion/publicaciones/presidente-orsi-inauguracion-del-paseo-costero-ciudad-costa",
+   "titulo": "Orsi recibió a la Cámara de Turismo por la temporada 2026-2027",
+   "medio": "Revista CERO",
+   "url": "https://www.revistacero.com.uy/orsi-recibio-camara-turismo-temporada-2026-2027/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Los equipos del Gobierno, PP y Vox para el traspaso de poderes ya están reunidos en La Moncloa",
-   "medio": "OkDiario",
-   "url": "https://okdiario.com/espana/equipos-del-gobierno-pp-vox-traspaso-poderes-ya-estan-reunidos-moncloa-21422764",
+   "titulo": "El Gobierno entrega 2.200 páginas al PP y Vox para el traspaso de poderes, pero excluye los informes del CNI",
+   "medio": "Hoy Aragón",
+   "url": "https://www.hoyaragon.es/espana/gobierno-espana-traspaso-poderes-pp-vox-informes-cni/20261219114823156155.html",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "Trujillo: óvalo La Marina ahora llevará nombre de Papa León XIV",
-   "medio": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-trujillo-ovalo-marina-ahora-llevara-nombre-papa-leon-xiv-1104335.aspx",
+   "titulo": "El papa León XIV recibe en audiencia privada al rey Juan Carlos I en el Vaticano",
+   "medio": "El Universo",
+   "url": "https://www.eluniverso.com/internacional/europa/el-papa-leon-xiv-recibe-en-audiencia-privada-al-rey-juan-carlos-i-en-el-vaticano-nota/",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Javier Milei definió su agenda: cuándo hablará en cadena nacional y la entrevista con Pedro Rosemblat",
-   "medio": "Diario Río Negro",
-   "url": "https://www.rionegro.com.ar/politica/javier-milei-definio-su-agenda-cuando-hablara-en-cadena-nacional-y-la-entrevista-con-pedro-rosemblat-4841848/",
+   "titulo": "Javier Milei dixit: \"Gobernar no es para cobardes\"",
+   "medio": "Mendoza Today",
+   "url": "https://mendozatoday.com.ar/nacionales/javier-milei-dixit-gobernar-no-es-para-cobardes/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "“Lo tomé como un trabajo”: Fabricio Bianchessi quedó en el tercer puesto de Gran Hermano",
-   "medio": "Montevideo Portal",
-   "url": "https://www.montevideo.com.uy/Noticias/-Lo-tome-como-un-trabajo--Fabricio-Bianchessi-quedo-en-el-tercer-puesto-de-Gran-Hermano-uc986051",
+   "titulo": "Maxi López (Montevideo): fotografía junto a Natalia Camilo continúa generando repercusiones.",
+   "medio": "Cadena del Mar",
+   "url": "https://cadenadelmar.uy/espectaculo/maxi-lopez-montevideo-fotografia-junto-a-natalia-camilo-continua-generando-repercusiones-27624",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "CMA ordena a Meta abrir WhatsApp a agentes de IA rivales",
+   "titulo": "Databricks abre Unity Ontology a agentes de IA externos",
    "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/cma-ordena-a-meta-abrir-whatsapp-a-agentes-de-ia-rivales-3/",
+   "url": "https://ecosistemastartup.com/databricks-abre-unity-ontology-a-agentes-de-ia-externos/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Ratings del jueves: Telefe ganó el día",
+   "titulo": "Ratings del viernes: eltrece reduce la brecha con Telefe",
    "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-jueves-telefe-gano-el-dia-2026-12-17/",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-eltrece-reduce-la-brecha-con-telefe-2026-12-18/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Reino Unido ordena a Meta abrir WhatsApp a agentes de IA",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/reino-unido-ordena-a-meta-abrir-whatsapp-a-agentes-de-ia/",
+   "titulo": "Unity Ontology abre el conocimiento gobernado a agentes de IA",
+   "medio": "Foro3D",
+   "url": "https://foro3d.com/2026/diciembre/unity-ontology-abre-el-conocimiento-gobernado-a-agentes-de-ia.html",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Rating: cuánto midió Masterchef Celebrity con el caótico \"Gallito ciego\" y la visita de Belu Lucius",
-   "medio": "Exitoina",
-   "url": "https://exitoina.perfil.com/noticias/rating/rating-cuanto-midio-masterchef-celebrity-caotico-gallito-ciego-y-la-visita-de-belu-lucius.phtml",
+   "titulo": "Ratings del viernes 18 de diciembre: estos fueron los programas más vistos de cada canal de la TV Abierta",
+   "medio": "television",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-18-de-diciembre-estos-fueron-los-programas-mas-vistos-de-cada-canal-de-la-tv-abierta-2026-12-18/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "El PRO porteño se ve venir la noche: encuestas desastrosas, crisis de liderazgo y una derecha que busca…",
-   "medio": "Agencia NOVA",
-   "url": "https://www.agencianova.com/politica/2026/12/18/176828/el-pro-porteno-se-ve-venir-la-noche-encuestas-desastrosas-crisis-de-liderazgo-y-una-derecha-que-busca-quien-la-salve/",
+   "titulo": "Jorge Macri defendió su política de seguridad y rechazó las críticas por “mano dura”",
+   "medio": "Catamarca es Noticia",
+   "url": "https://airevision.com.ar/jorge-macri-defendio-su-politica-de-seguridad-y-rechazo-las-criticas-por-mano-dura/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
