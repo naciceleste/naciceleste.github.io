@@ -1,18 +1,18 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "items": [
   {
-   "titulo": "Anthropic supera los 2 billones de dólares en Wall Street",
-   "medio": "Tribunanoticias",
-   "url": "https://tribunanoticias.mx/anthropic-supera-2-billones-dolares-wall-street/",
+   "titulo": "La inflación PCE y el PIB llegan el miércoles en una semana corta de Navidad para Wall Street",
+   "medio": "Comercio TV",
+   "url": "https://www.comercio.tv/p/wall-street-semana-21-diciembre-pce-pib-navidad",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Mano a mano: qué preguntas le haría Pedro Rosemblat a Javier Milei",
-   "medio": "Agencia Noticias Argentinas",
-   "url": "https://noticiasargentinas.com/interes-general/mano-a-mano--que-preguntas-le-haria-pedro-rosemblat-a-javier-milei_a6b268aacab6eb2cabdf0484c",
+   "titulo": "Milei y una semana movida: cadena nacional, entrevistas y sesiones clave en el Congreso",
+   "medio": "Mendoza Post",
+   "url": "https://www.mendozapost.com/politica/milei-y-una-semana-movida-cadena-nacional-entrevistas-y-sesiones-clave-en-el-congreso/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
@@ -24,65 +24,65 @@ window.NOTICIAS = {
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "El Gobierno entrega 2.200 páginas al PP y Vox para el traspaso de poderes, pero excluye los informes del CNI",
-   "medio": "Hoy Aragón",
-   "url": "https://www.hoyaragon.es/espana/gobierno-espana-traspaso-poderes-pp-vox-informes-cni/20261219114823156155.html",
+   "titulo": "Frenan en el AICM envío de presunta metanfetamina a España, Italia y Catar",
+   "medio": "El Economista",
+   "url": "https://www.eleconomista.com.mx/politica/frenan-aicm-envio-presunta-metanfetamina-espana-italia-catar-20261220-849938.html",
    "region": "ESPAÑA",
    "tema": "Política"
   },
   {
-   "titulo": "El papa León XIV recibe en audiencia privada al rey Juan Carlos I en el Vaticano",
-   "medio": "El Universo",
-   "url": "https://www.eluniverso.com/internacional/europa/el-papa-leon-xiv-recibe-en-audiencia-privada-al-rey-juan-carlos-i-en-el-vaticano-nota/",
+   "titulo": "El papa León XIV celebra indulto de presos en Cuba",
+   "medio": "Pulso Diario San Luis",
+   "url": "https://pulsoslp.com.mx/mundo/el-papa-leon-xiv-se-pronuncia-sobre-indulto-en-cuba/2120618",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Javier Milei dixit: \"Gobernar no es para cobardes\"",
-   "medio": "Mendoza Today",
-   "url": "https://mendozatoday.com.ar/nacionales/javier-milei-dixit-gobernar-no-es-para-cobardes/",
+   "titulo": "¡Semana de fuego para Milei! Cadena nacional, entrevistas y Congreso",
+   "medio": "» Cholila Online",
+   "url": "https://cholilaonline.ar/2026/12/semana-de-fuego-para-milei-cadena-nacional-entrevistas-y-congreso.html",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Maxi López (Montevideo): fotografía junto a Natalia Camilo continúa generando repercusiones.",
+   "titulo": "Gran Hermano (Uruguay): la final será hoy.",
    "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/espectaculo/maxi-lopez-montevideo-fotografia-junto-a-natalia-camilo-continua-generando-repercusiones-27624",
+   "url": "https://cadenadelmar.uy/nacional/gran-hermano-uruguay-la-final-sera-hoy-27426",
    "region": "URUGUAY",
    "tema": "Gran Hermano"
   },
   {
-   "titulo": "Databricks abre Unity Ontology a agentes de IA externos",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/databricks-abre-unity-ontology-a-agentes-de-ia-externos/",
+   "titulo": "OpenAI cierra modelo de IA experimental después de que los agentes persiguen sus propios objetivos",
+   "medio": "Quartz",
+   "url": "https://es.qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Ratings del viernes: eltrece reduce la brecha con Telefe",
+   "titulo": "Rating del sábado: Mirtha faltó con aviso en un día de números derretidos",
+   "medio": "vive",
+   "url": "https://vive.click/rating-del-sabado-mirtha-falto-con-aviso-en-un-dia-de-numeros-derretidos/",
+   "region": "ARGENTINA",
+   "tema": "Ratings TV"
+  },
+  {
+   "titulo": "OpenAI suspende una IA experimental después de que sus agentes persiguieran sus propios objetivos",
+   "medio": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com/tecnologia/openai-suspende-una-ia-experimental-despues-de-que-sus-agentes-persiguieran-sus-propios-objetivos/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "Ratings del sábado: Telefe ganó el día",
    "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-eltrece-reduce-la-brecha-con-telefe-2026-12-18/",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-sabado-telefe-gano-el-dia-2026-12-19/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Unity Ontology abre el conocimiento gobernado a agentes de IA",
-   "medio": "Foro3D",
-   "url": "https://foro3d.com/2026/diciembre/unity-ontology-abre-el-conocimiento-gobernado-a-agentes-de-ia.html",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
-  },
-  {
-   "titulo": "Ratings del viernes 18 de diciembre: estos fueron los programas más vistos de cada canal de la TV Abierta",
-   "medio": "television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-viernes-18-de-diciembre-estos-fueron-los-programas-mas-vistos-de-cada-canal-de-la-tv-abierta-2026-12-18/",
-   "region": "ARGENTINA",
-   "tema": "Ratings TV"
-  },
-  {
-   "titulo": "Jorge Macri defendió su política de seguridad y rechazó las críticas por “mano dura”",
-   "medio": "Catamarca es Noticia",
-   "url": "https://airevision.com.ar/jorge-macri-defendio-su-politica-de-seguridad-y-rechazo-las-criticas-por-mano-dura/",
+   "titulo": "Jorge Macri activó el operativo reelección y se prepara el acuerdo con Karina Milei",
+   "medio": "Flipr.news",
+   "url": "https://flipr.com.ar/nacionales/politica/perfil/jorge-macri-activo-el-operativo-reeleccion-y-se-prepara-el-acuerdo-con-karina-milei/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
