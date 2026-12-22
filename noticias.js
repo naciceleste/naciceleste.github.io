@@ -1,88 +1,74 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "items": [
   {
-   "titulo": "La inflación PCE y el PIB llegan el miércoles en una semana corta de Navidad para Wall Street",
-   "medio": "Comercio TV",
-   "url": "https://www.comercio.tv/p/wall-street-semana-21-diciembre-pce-pib-navidad",
+   "titulo": "Anthropic, creadora de Claude, baja casi un 10 % en Wall Street tras ingresar al Nasdaq-100: ¿qué paso?",
+   "medio": "Portafolio on MSN",
+   "url": "https://www.msn.com/es-co/noticias/otras/anthropic-creadora-de-claude-baja-casi-un-10-en-wall-street-tras-ingresar-al-nasdaq-100-qu%C3%A9-paso/ar-AA2k54mt",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Milei y una semana movida: cadena nacional, entrevistas y sesiones clave en el Congreso",
-   "medio": "Mendoza Post",
-   "url": "https://www.mendozapost.com/politica/milei-y-una-semana-movida-cadena-nacional-entrevistas-y-sesiones-clave-en-el-congreso/",
+   "titulo": "Lula invitó a Victoria Villarruel a Brasil y excluyó a Javier Milei de la ceremonia",
+   "medio": "ADNSUR",
+   "url": "https://www.adnsur.com.ar/politica/lula-invito-a-victoria-villarruel-a-brasil-y-excluyo-a-javier-milei-de-la-ceremonia_a6b29bc6105fbb3b6cefdd156",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Orsi recibió a la Cámara de Turismo por la temporada 2026-2027",
-   "medio": "Revista CERO",
-   "url": "https://www.revistacero.com.uy/orsi-recibio-camara-turismo-temporada-2026-2027/",
+   "titulo": "Yamandú Orsi: \"No estoy conforme\" con el abordaje de las personas en situación de calle",
+   "medio": "Telenoche",
+   "url": "https://www.telenoche.com.uy/nacionales/yamandu-orsi-no-estoy-conforme-el-abordaje-las-personas-situacion-calle-n5408899",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Frenan en el AICM envío de presunta metanfetamina a España, Italia y Catar",
-   "medio": "El Economista",
-   "url": "https://www.eleconomista.com.mx/politica/frenan-aicm-envio-presunta-metanfetamina-espana-italia-catar-20261220-849938.html",
-   "region": "ESPAÑA",
-   "tema": "Política"
-  },
-  {
-   "titulo": "El papa León XIV celebra indulto de presos en Cuba",
-   "medio": "Pulso Diario San Luis",
-   "url": "https://pulsoslp.com.mx/mundo/el-papa-leon-xiv-se-pronuncia-sobre-indulto-en-cuba/2120618",
+   "titulo": "El Papa León XIV visitará México en 2027, confirma SRE",
+   "medio": "Contramuro",
+   "url": "https://www.contramuro.com/papa-leon-xiv-visita-mexico-2027/",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "¡Semana de fuego para Milei! Cadena nacional, entrevistas y Congreso",
-   "medio": "» Cholila Online",
-   "url": "https://cholilaonline.ar/2026/12/semana-de-fuego-para-milei-cadena-nacional-entrevistas-y-congreso.html",
+   "titulo": "Lula invitó a Victoria Villarruel a su asunción en medio de la crisis diplomática con Javier Milei",
+   "medio": "Ámbito Financiero",
+   "url": "https://www.ambito.com/politica/lula-invito-victoria-villarruel-su-asuncion-medio-la-crisis-diplomatica-javier-milei-n6358350",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Gran Hermano (Uruguay): la final será hoy.",
-   "medio": "Cadena del Mar",
-   "url": "https://cadenadelmar.uy/nacional/gran-hermano-uruguay-la-final-sera-hoy-27426",
-   "region": "URUGUAY",
-   "tema": "Gran Hermano"
-  },
-  {
-   "titulo": "OpenAI cierra modelo de IA experimental después de que los agentes persiguen sus propios objetivos",
-   "medio": "Quartz",
-   "url": "https://es.qz.com/openai-shuts-down-experimental-ai-model-agents-goals-122026",
+   "titulo": "Meta presenta Muse Network para coordinar planes entre agentes de IA",
+   "medio": "DiarioBitcoin",
+   "url": "https://www.diariobitcoin.com/tecnologia/meta-presenta-muse-network-para-coordinar-planes-entre-agentes-de-ia/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Rating del sábado: Mirtha faltó con aviso en un día de números derretidos",
-   "medio": "vive",
-   "url": "https://vive.click/rating-del-sabado-mirtha-falto-con-aviso-en-un-dia-de-numeros-derretidos/",
+   "titulo": "Dominbord, el experimento fallido de Tomás Rebord en América TV: bajo rating y dudas sobre 2027",
+   "medio": "chisme",
+   "url": "https://chisme.com.ar/noticia/dominbord-el-experimento-fallido-de-tomas-rebord-en-america-tv-bajo-rating-y-dudas-sobre-2027/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "OpenAI suspende una IA experimental después de que sus agentes persiguieran sus propios objetivos",
-   "medio": "Bloomberg Línea",
-   "url": "https://www.bloomberglinea.com/tecnologia/openai-suspende-una-ia-experimental-despues-de-que-sus-agentes-persiguieran-sus-propios-objetivos/",
+   "titulo": "Meta lanza Muse Network para coordinar planes entre agentes de IA",
+   "medio": "Unite.AI",
+   "url": "https://www.unite.ai/es/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Ratings del sábado: Telefe ganó el día",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-sabado-telefe-gano-el-dia-2026-12-19/",
+   "titulo": "Rating: los mejores momentos de Masterchef Celebrity lideró, Dominbord bajó y Eltrece ganó con Adrián Suar",
+   "medio": "Exitoina",
+   "url": "https://exitoina.perfil.com/noticias/rating/rating-mejores-momentos-masterchef-celebrity-lidero-dominbord-bajo-eltrece-gano-adrian-suar.phtml",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Jorge Macri activó el operativo reelección y se prepara el acuerdo con Karina Milei",
-   "medio": "Flipr.news",
-   "url": "https://flipr.com.ar/nacionales/politica/perfil/jorge-macri-activo-el-operativo-reeleccion-y-se-prepara-el-acuerdo-con-karina-milei/",
+   "titulo": "UDA cruzó a Jorge Macri y advirtió que las clases podrían arrancar con conflicto en 2027",
+   "medio": "Mundo Gremial",
+   "url": "https://mundogremial.com/inicio-de-clases-2027-uda-sergio-romero-jorge-macri/",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
