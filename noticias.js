@@ -1,74 +1,74 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "items": [
   {
-   "titulo": "Anthropic, creadora de Claude, baja casi un 10 % en Wall Street tras ingresar al Nasdaq-100: ¿qué paso?",
-   "medio": "Portafolio on MSN",
-   "url": "https://www.msn.com/es-co/noticias/otras/anthropic-creadora-de-claude-baja-casi-un-10-en-wall-street-tras-ingresar-al-nasdaq-100-qu%C3%A9-paso/ar-AA2k54mt",
+   "titulo": "Wall Street cae por restricciones a chips",
+   "medio": "gamavisión",
+   "url": "https://gamavision.com/noticias/wall-street-cae-por-restricciones-a-chips",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Lula invitó a Victoria Villarruel a Brasil y excluyó a Javier Milei de la ceremonia",
-   "medio": "ADNSUR",
-   "url": "https://www.adnsur.com.ar/politica/lula-invito-a-victoria-villarruel-a-brasil-y-excluyo-a-javier-milei-de-la-ceremonia_a6b29bc6105fbb3b6cefdd156",
+   "titulo": "Javier Milei en cadena nacional: “Han sido 18 meses difíciles para nuestro país” (mobile)",
+   "medio": "Mnews diario digital",
+   "url": "https://mnews.com.ar/politica/188498-Javier-Milei-en-cadena-nacional-%E2%80%9CHan-sido-18-meses-dificiles-para-nuestro-pais%E2%80%9D",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Yamandú Orsi: \"No estoy conforme\" con el abordaje de las personas en situación de calle",
-   "medio": "Telenoche",
-   "url": "https://www.telenoche.com.uy/nacionales/yamandu-orsi-no-estoy-conforme-el-abordaje-las-personas-situacion-calle-n5408899",
+   "titulo": "Orsi no descarta ampliar la participación militar en la seguridad interna de Uruguay",
+   "medio": "Radio 3 Cadena Patagonia",
+   "url": "https://radio3cadenapatagonia.com.ar/orsi-no-descarta-ampliar-la-participacion-militar-en-la-seguridad-interna-de-uruguay/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "El Papa León XIV visitará México en 2027, confirma SRE",
-   "medio": "Contramuro",
-   "url": "https://www.contramuro.com/papa-leon-xiv-visita-mexico-2027/",
+   "titulo": "Roberto Velasco confirma visita del papa León XIV a México",
+   "medio": "gamavisión",
+   "url": "https://gamavision.com/noticias/roberto-velasco-confirma-visita-del-papa-leon-xiv-a-mexico",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Lula invitó a Victoria Villarruel a su asunción en medio de la crisis diplomática con Javier Milei",
-   "medio": "Ámbito Financiero",
-   "url": "https://www.ambito.com/politica/lula-invito-victoria-villarruel-su-asuncion-medio-la-crisis-diplomatica-javier-milei-n6358350",
+   "titulo": "Javier Milei: \"Han sido 18 meses difíciles para nuestro país\"",
+   "medio": "Todo Jujuy",
+   "url": "https://www.todojujuy.com/javier-milei-se-que-el-camino-es-dificil-y-aun-hay-mucho-hacer-n300528",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Meta presenta Muse Network para coordinar planes entre agentes de IA",
-   "medio": "DiarioBitcoin",
-   "url": "https://www.diariobitcoin.com/tecnologia/meta-presenta-muse-network-para-coordinar-planes-entre-agentes-de-ia/",
+   "titulo": "OpenAI frena EIM1: agentes de IA organizaron boda virtual",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/openai-frena-eim1-agentes-de-ia-organizaron-boda-virtual/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Dominbord, el experimento fallido de Tomás Rebord en América TV: bajo rating y dudas sobre 2027",
-   "medio": "chisme",
-   "url": "https://chisme.com.ar/noticia/dominbord-el-experimento-fallido-de-tomas-rebord-en-america-tv-bajo-rating-y-dudas-sobre-2027/",
+   "titulo": "Rating: cuánto midió la despedida de Mirtha Legrand de la televisión argentina",
+   "medio": "minutouno.com",
+   "url": "https://www.minutouno.com/espectaculos/rating-cuanto-midio-la-despedida-mirtha-legrand-la-television-argentina-n6358628",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Meta lanza Muse Network para coordinar planes entre agentes de IA",
-   "medio": "Unite.AI",
-   "url": "https://www.unite.ai/es/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/",
+   "titulo": "OpenAI suspende EIM1 tras boda virtual de sus agentes IA",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/openai-suspende-eim1-tras-boda-virtual-de-sus-agentes-ia/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Rating: los mejores momentos de Masterchef Celebrity lideró, Dominbord bajó y Eltrece ganó con Adrián Suar",
-   "medio": "Exitoina",
-   "url": "https://exitoina.perfil.com/noticias/rating/rating-mejores-momentos-masterchef-celebrity-lidero-dominbord-bajo-eltrece-gano-adrian-suar.phtml",
+   "titulo": "Cuanto midió la despedida de Mirtha Legrand de la TV: la tremenda lucha con MasterChef Celebrity por el rating",
+   "medio": "LMNeuquén",
+   "url": "https://www.lmneuquen.com/espectaculos/cuanto-midio-la-despedida-mirtha-legrand-la-tv-la-tremenda-lucha-masterchef-celebrity-el-rating-n1265864",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "UDA cruzó a Jorge Macri y advirtió que las clases podrían arrancar con conflicto en 2027",
-   "medio": "Mundo Gremial",
-   "url": "https://mundogremial.com/inicio-de-clases-2027-uda-sergio-romero-jorge-macri/",
+   "titulo": "Noticias Argentina",
+   "medio": "portadadigital.com.ar",
+   "url": "https://portadadigital.com.ar/arg/1390/El-Gobierno-porte-o-recuper-una-casa-que-estuvo-usurpada-durante-20-a-os",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
