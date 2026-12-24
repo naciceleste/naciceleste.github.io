@@ -1,74 +1,74 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "items": [
   {
-   "titulo": "Wall Street cae por restricciones a chips",
-   "medio": "gamavisión",
-   "url": "https://gamavision.com/noticias/wall-street-cae-por-restricciones-a-chips",
+   "titulo": "Wall Street abre con dudas tras los datos de inflación en EEUU",
+   "medio": "Gato Encerrado",
+   "url": "https://www.gatoencerrado.net/wall-street-abre-con-dudas-tras-los-datos-de-inflacion-en-eeuu/",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Javier Milei en cadena nacional: “Han sido 18 meses difíciles para nuestro país” (mobile)",
-   "medio": "Mnews diario digital",
-   "url": "https://mnews.com.ar/politica/188498-Javier-Milei-en-cadena-nacional-%E2%80%9CHan-sido-18-meses-dificiles-para-nuestro-pais%E2%80%9D",
+   "titulo": "El impactante rating de la entrevista de Pedro Rosemblat a Javier Milei",
+   "medio": "Agencia Noticias Argentinas",
+   "url": "https://noticiasargentinas.com/espectaculos/el-impactante-rating-de-la-entrevista-de-pedro-rosemblat-a-javier-milei_a6b2c2dacedb09bb18396beec",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Orsi no descarta ampliar la participación militar en la seguridad interna de Uruguay",
-   "medio": "Radio 3 Cadena Patagonia",
-   "url": "https://radio3cadenapatagonia.com.ar/orsi-no-descarta-ampliar-la-participacion-militar-en-la-seguridad-interna-de-uruguay/",
+   "titulo": "Uruguay prohibirá la exportación de cobre por los reiterados hurtos del material",
+   "medio": "Telenoche",
+   "url": "https://www.telenoche.com.uy/nacionales/uruguay-prohibira-la-exportacion-cobre-los-reiterados-hurtos-del-material-n5408991",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Roberto Velasco confirma visita del papa León XIV a México",
-   "medio": "gamavisión",
-   "url": "https://gamavision.com/noticias/roberto-velasco-confirma-visita-del-papa-leon-xiv-a-mexico",
+   "titulo": "Papa León XIV traslada a Zelenski su deseo de que la tregua pueda favorecer un alto el fuego",
+   "medio": "AlbertoNews",
+   "url": "https://albertonews.com/internacionales/papa-leon-xiv-traslada-a-zelenski-su-deseo-de-que-la-tregua-pueda-favorecer-un-alto-el-fuego/",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Javier Milei: \"Han sido 18 meses difíciles para nuestro país\"",
-   "medio": "Todo Jujuy",
-   "url": "https://www.todojujuy.com/javier-milei-se-que-el-camino-es-dificil-y-aun-hay-mucho-hacer-n300528",
+   "titulo": "El mensaje de Lali Espósito tras la entrevista de Pedro Rosemblat a Javier Milei",
+   "medio": "Cadena 3 Argentina",
+   "url": "https://www.cadena3.com/noticia/sociedad/el-mensaje-de-lali-esposito-tras-la-entrevista-de-pedro-rosemblat-a-javier-milei_624476",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "OpenAI frena EIM1: agentes de IA organizaron boda virtual",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/openai-frena-eim1-agentes-de-ia-organizaron-boda-virtual/",
+   "titulo": "Agentes de Anthropic podrían actuar por cuenta propia sin ser detectados",
+   "medio": "Imagen Poblana",
+   "url": "https://imagenpoblana.com/26/12/23/agentes-de-anthropic-podrian-actuar-por-cuenta-propia-sin-ser-detectados",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Rating: cuánto midió la despedida de Mirtha Legrand de la televisión argentina",
-   "medio": "minutouno.com",
-   "url": "https://www.minutouno.com/espectaculos/rating-cuanto-midio-la-despedida-mirtha-legrand-la-television-argentina-n6358628",
+   "titulo": "Telefe festeja sus 15 años consecutivos de liderazgo",
+   "medio": "Inicio - Television",
+   "url": "https://television.com.ar/noticias/ratings/telefe-festeja-sus-15-anos-consecutivos-de-liderazgo/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "OpenAI suspende EIM1 tras boda virtual de sus agentes IA",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/openai-suspende-eim1-tras-boda-virtual-de-sus-agentes-ia/",
+   "titulo": "OpenAI lleva la IA más lejos: agentes organizan boda, crean una hija y hacen videojuegos",
+   "medio": "Publimetro México",
+   "url": "https://www.publimetro.com.mx/noticias/2026/12/23/openai-lleva-la-ia-mas-lejos-agentes-organizan-boda-crean-una-hija-y-hacen-videojuegos/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Cuanto midió la despedida de Mirtha Legrand de la TV: la tremenda lucha con MasterChef Celebrity por el rating",
-   "medio": "LMNeuquén",
-   "url": "https://www.lmneuquen.com/espectaculos/cuanto-midio-la-despedida-mirtha-legrand-la-tv-la-tremenda-lucha-masterchef-celebrity-el-rating-n1265864",
+   "titulo": "Ratings del martes: Elnueve por arriba de América en el prime time",
+   "medio": "Inicio - Television",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-martes-elnueve-por-arriba-de-america-en-el-prime-time-2026-12-22/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Noticias Argentina",
-   "medio": "portadadigital.com.ar",
-   "url": "https://portadadigital.com.ar/arg/1390/El-Gobierno-porte-o-recuper-una-casa-que-estuvo-usurpada-durante-20-a-os",
+   "titulo": "Jorge Macri anunció que desarticularon un grupo anarcoterrorista vinculado a los paquetes explosivos",
+   "medio": "HOY ROJAS",
+   "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52745",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
