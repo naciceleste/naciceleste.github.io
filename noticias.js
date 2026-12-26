@@ -1,55 +1,41 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "items": [
   {
-   "titulo": "Wall Street cierra en verde en víspera de Navidad",
-   "medio": "El Horizonte",
-   "url": "https://www.elhorizonte.mx/finanzas/wall-street-cierra-en-verde-en-vispera-de-navidad/5331697388",
+   "titulo": "Wall Street abre en verde antes de la fiestas de Navidad",
+   "medio": "Tvn Panamá",
+   "url": "https://www.tvn-2.com/mundo/wall-street-abre-verde-fiestas-navidad_1_2276823.html",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Javier Milei pasará la Navidad en Olivos y sin agenda oficial",
-   "medio": "www.actualidadparana.com.ar",
-   "url": "https://www.actualidadparana.com.ar/posts/50187",
+   "titulo": "Javier Milei aseguró que 2027 será el año más importante de la historia",
+   "medio": "Ecos Diarios Necochea",
+   "url": "https://elecos.com.ar/javier-milei-aseguro-que-2027-sera-el-ano-mas-importante-de-la-historia",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Ciberataque a Midinero: hackers se atribuyen el golpe y filtran supuestos datos de Orsi",
-   "medio": "Uruguay Al Día",
-   "url": "https://uruguayaldia.com.uy/ciberataque-a-midinero-hackers-se-atribuyen-el-golpe-y-filtran-supuestos-datos-de-orsi/",
+   "titulo": "Yamandú Orsi reivindicó los avances de su gestión este año, pero reconoció que aún queda mucho por hacer en…",
+   "medio": "Ambito",
+   "url": "https://www.ambito.com/uruguay/politica/yamandu-orsi-reivindico-los-avances-su-gestion-este-ano-pero-reconocio-que-aun-queda-mucho-hacer-seguridad-n6359730",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Misa de Nochebuena: el Papa León XIV llama a que la paz de la Navidad llegue a todo el mundo",
-   "medio": "EWTN News",
-   "url": "https://www.ewtnnews.com/es/vaticano/papa-leon-xiv-misa-de-nochebuena-2026",
+   "titulo": "Papa León XIV dedica mensaje de Navidad a niños en Gaza, Sudán y Ucrania",
+   "medio": "Periódico Síntesis",
+   "url": "https://sintesis.mx/2026/12/25/papa-leon-xiv-dedica-mensaje-navidad/",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Javier Milei pasará Nochebuena y Navidad en Olivos, sin actos públicos ni agenda oficial (mobile)",
-   "medio": "Mnews diario digital",
-   "url": "https://mnews.com.ar/politica/188656-Javier-Milei-pasara-Nochebuena-y-Navidad-en-Olivos-sin-actos-publicos-ni-agenda-oficial",
+   "titulo": "Javier Milei aseguró que la inflación se acerca a su \"inevitable final\" en su saludo por Navidad",
+   "medio": "0221",
+   "url": "https://www.0221.com.ar/nacional/javier-milei-aseguro-que-la-inflacion-se-acerca-su-inevitable-final-su-saludo-navidad-n139511",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
-  },
-  {
-   "titulo": "Agentes IA de OpenAI celebran boda y crean una “hija”",
-   "medio": "El Imparcial",
-   "url": "https://www.elimparcial.com/videos/2026/12/23/agentes-ia-de-openai-celebran-boda-y-crean-una-hija/",
-   "region": "MUNDO",
-   "tema": "Agentes IA"
-  },
-  {
-   "titulo": "Ratings del miércoles: Telefe con mayor ventaja en el prime time",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-miercoles-telefe-con-mayor-ventaja-en-el-prime-time-2026-12-23/",
-   "region": "ARGENTINA",
-   "tema": "Ratings TV"
   },
   {
    "titulo": "Anthropic supera los US$2 billones por sus agentes de IA",
@@ -59,16 +45,23 @@ window.NOTICIAS = {
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Telefe festeja sus 15 años consecutivos de liderazgo",
-   "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/telefe-festeja-sus-15-anos-consecutivos-de-liderazgo/",
+   "titulo": "Otra navidad con bajo rating en TV: estaciones se resignan y emiten programación alternativa",
+   "medio": "Urgente24",
+   "url": "https://urgente24.com/medios/otra-navidad-rating-tv-estaciones-se-resignan-y-emiten-programacion-alternativa-n639245",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Jorge Macri anunció que desarticularon un grupo anarcoterrorista vinculado a los paquetes explosivos",
-   "medio": "HOY ROJAS",
-   "url": "https://hoyrojas.com.ar/index1.php?que=noticias&id=52745",
+   "titulo": "Los agentes de IA más avanzados fallan en casi un tercio de tareas cotidianas",
+   "medio": "Columna Digital",
+   "url": "https://columnadigital.com/agentes-ia-avanzados-fallan-casi-tercio-tareas-cotidianas/",
+   "region": "MUNDO",
+   "tema": "Agentes IA"
+  },
+  {
+   "titulo": "Jorge Macri reconoció a médicos porteños por las primeras cirugías de precisión con realidad aumentada",
+   "medio": "www.examedia.com.ar",
+   "url": "https://www.examedia.com.ar/portada/post/88492711",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
