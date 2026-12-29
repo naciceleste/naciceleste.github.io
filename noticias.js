@@ -1,67 +1,67 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "items": [
   {
-   "titulo": "Morgan Stanley anticipa otro año alcista para Wall Street: cuánto podría subir el S&P 500 en 2027",
-   "medio": "Ambito",
-   "url": "https://www.ambito.com/finanzas/morgan-stanley-anticipa-otro-ano-alcista-wall-street-cuanto-podria-subir-el-sp-500-2027-n6360002",
+   "titulo": "Wall Street abre en rojo tras ataque de EUA a Cuba",
+   "medio": "El Horizonte",
+   "url": "https://www.elhorizonte.mx/finanzas/wall-street-abre-en-rojo-tras-ataque-de-eua-a-cuba/1955000754",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Milei sobre Cuba: \"El pueblo cubano merece vivir en libertad\"",
-   "medio": "La Voz del Pueblo",
-   "url": "https://www.lavozdelpueblo.com.ar/milei-sobre-cuba-el-pueblo-cubano-merece-vivir-en-libertad",
+   "titulo": "Javier Milei viaja a Estados Unidos tras los ataques a Cuba",
+   "medio": "9 Digital",
+   "url": "https://9digital.com.ar/javier-milei-viaja-a-estados-unidos-tras-los-ataques-a-cuba/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "\"Uruguay tiene que tener la mejor relación con Brasil\" más allá del balotaje",
-   "medio": "laprensa.com.uy",
-   "url": "https://www.laprensa.com.uy/informaci%C3%B3n/nacionales/presidente-yamandu-orsi-uruguay-tiene-que-tener-la-mejor-relacion-con-brasil-mas-alla-del-balotaje",
+   "titulo": "Orsi rechazó el ataque de EE.UU. a Cuba y llamó a desescalar el conflicto",
+   "medio": "Medios Públicos",
+   "url": "https://mediospublicos.uy/orsi-rechazo-el-ataque-de-ee-uu-a-cuba-y-llamo-a-desescalar-el-conflicto/",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Papa León XIV pide a las familias ofrecer modelos de vida sólidos y confiables a los jóvenes",
-   "medio": "Radio Onda Azul",
-   "url": "https://radioondaazul.com/papa-leon-xiv-pide-a-las-familias-ofrecer-modelos-de-vida-solidos-y-confiables-a-los-jovenes/",
+   "titulo": "Un chow chow en el Vaticano: el Papa León XIV tiene un perro que se llama Max",
+   "medio": "La Capital",
+   "url": "https://www.lacapital.com.ar/un-chow-chow-el-vaticano-el-papa-leon-xiv-tiene-un-perro-que-se-llama-max-n10299997.html",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Milei sobre Cuba: «El pueblo cubano merece vivir en libertad» y Argentina está «dispuesta a ayudarlo»",
-   "medio": "Cubanos por el Mundo",
-   "url": "https://cubanosporelmundo.com/milei-sobre-cuba-pueblo-cubano-libertad/",
+   "titulo": "Javier Milei respaldó el ataque a Cuba y hoy viaja a Estados Unidos",
+   "medio": "La Capital",
+   "url": "https://www.lacapital.com.ar/javier-milei-respaldo-el-ataque-cuba-y-hoy-viaja-estados-unidos-n10299862.html",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Afflelou avisa: el coste de los agentes de IA ya supera el de contratar personal",
-   "medio": "MONCLOA.COM",
-   "url": "https://www.moncloa.com/2026/12/27/agentes-ia-coste-contratar-personal-3494490/",
+   "titulo": "OpenAI: agentes de IA generan ya el 76% de tokens",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/openai-agentes-de-ia-generan-ya-el-76-de-tokens/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Ratings del sábado: Telefe ganó el día",
+   "titulo": "Ratings del domingo: Elnueve por arriba de América en la primera tarde",
    "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-sabado-telefe-gano-el-dia-2026-12-26/",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-domingo-elnueve-por-arriba-de-america-en-la-primera-tarde-2026-12-27/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "Microsoft integra agentes de IA en OneDrive y SharePoint",
-   "medio": "KarloBag.eu",
-   "url": "https://karlobag.eu/es/tecnologia/microsoft-incorpora-agentes-de-ia-al-desarrollo-de-onedrive-y-sharepoint-con-sup-fhhib/",
+   "titulo": "OpenAI y Mistral: fallos de seguridad en agentes de IA",
+   "medio": "El Ecosistema Startup",
+   "url": "https://ecosistemastartup.com/openai-y-mistral-fallos-de-seguridad-en-agentes-de-ia/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Recalde propuso subte gratis y Jorge Macri salió al cruce",
-   "medio": "» Cholila Online",
-   "url": "https://cholilaonline.ar/2026/12/recalde-propuso-subte-gratis-y-jorge-macri-salio-al-cruce.html",
+   "titulo": "El senador Recalde propuso un subte gratis y Jorge Macri respondió",
+   "medio": "Diario Huarpe",
+   "url": "https://www.diariohuarpe.com/nota/mariano-recalde-propuso-que-el-subte-porteno-sea-gratis-y-jorge-macri-lo-cruzo-20261228101400",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
