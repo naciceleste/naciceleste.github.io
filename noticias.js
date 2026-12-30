@@ -1,67 +1,67 @@
 /* Generado por la revisión diaria (8 p. m.). No editar a mano. */
 window.NOTICIAS = {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "items": [
   {
-   "titulo": "Wall Street abre en rojo tras ataque de EUA a Cuba",
+   "titulo": "Wall Street cierra en rojo tras alza en bonos del Tesoro",
    "medio": "El Horizonte",
-   "url": "https://www.elhorizonte.mx/finanzas/wall-street-abre-en-rojo-tras-ataque-de-eua-a-cuba/1955000754",
+   "url": "https://www.elhorizonte.mx/finanzas/wall-street-cierra-en-rojo-tras-alza-en-bonos-del-tesoro/3806268447",
    "region": "MUNDO",
    "tema": "Wall Street"
   },
   {
-   "titulo": "Javier Milei viaja a Estados Unidos tras los ataques a Cuba",
-   "medio": "9 Digital",
-   "url": "https://9digital.com.ar/javier-milei-viaja-a-estados-unidos-tras-los-ataques-a-cuba/",
+   "titulo": "Javier Milei llegó a los Estados Unidos para respaldar a Donald Trump tras el ataque a Cuba",
+   "medio": "Noticias de Bariloche",
+   "url": "https://www.noticiasdebariloche.com.ar/javier-milei-llego-a-los-estados-unidos-para-respaldar-a-donald-trump-tras-el-ataque-a-cuba/",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "Orsi rechazó el ataque de EE.UU. a Cuba y llamó a desescalar el conflicto",
-   "medio": "Medios Públicos",
-   "url": "https://mediospublicos.uy/orsi-rechazo-el-ataque-de-ee-uu-a-cuba-y-llamo-a-desescalar-el-conflicto/",
+   "titulo": "Yamandú Orsi llama a desescalar las tensiones tras el ataque de EE.UU. contra Cuba",
+   "medio": "LaRepublica.co",
+   "url": "https://www.larepublica.co/globoeconomia/yamandu-orsi-llama-a-desescalar-las-tensiones-tras-el-ataque-de-ee-uu-contra-cuba-4555306",
    "region": "URUGUAY",
    "tema": "Yamandú Orsi"
   },
   {
-   "titulo": "Un chow chow en el Vaticano: el Papa León XIV tiene un perro que se llama Max",
-   "medio": "La Capital",
-   "url": "https://www.lacapital.com.ar/un-chow-chow-el-vaticano-el-papa-leon-xiv-tiene-un-perro-que-se-llama-max-n10299997.html",
+   "titulo": "El papa León XIV recibe en el Vaticano a Max, un cachorro chow chow",
+   "medio": "Chic Magazine",
+   "url": "https://www.chicmagazine.com.mx/personajes/papa-leon-xiv-recibe-en-el-vaticano-a-max-un-cachorro-chow-chow",
    "region": "MUNDO",
    "tema": "Papa León XIV"
   },
   {
-   "titulo": "Javier Milei respaldó el ataque a Cuba y hoy viaja a Estados Unidos",
-   "medio": "La Capital",
-   "url": "https://www.lacapital.com.ar/javier-milei-respaldo-el-ataque-cuba-y-hoy-viaja-estados-unidos-n10299862.html",
+   "titulo": "Javier Milei llegó a Estados Unidos para respaldar a Donald Trump en medio de la escalada con Cuba",
+   "medio": "Chaco Ahora",
+   "url": "https://www.chacoahora.com/nota.asp?id=161693&t=Javier-Milei-llego-a-Estados-Unidos-para-respaldar-a-Donald-Trump-en-medio-de-la-escalada-con-Cuba",
    "region": "ARGENTINA",
    "tema": "Javier Milei"
   },
   {
-   "titulo": "OpenAI: agentes de IA generan ya el 76% de tokens",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/openai-agentes-de-ia-generan-ya-el-76-de-tokens/",
+   "titulo": "Humanos y agentes de IA: más brillantes colaborando que por separado",
+   "medio": "Diario El Mundo",
+   "url": "https://diario.elmundo.sv/inteligencia-artificial/humanos-y-agentes-de-ia-mas-brillantes-colaborando-que-por-separado",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "Ratings del domingo: Elnueve por arriba de América en la primera tarde",
+   "titulo": "Ratings del lunes: Elnueve superó a América en el prime time",
    "medio": "Inicio - Television",
-   "url": "https://television.com.ar/noticias/ratings/ratings-del-domingo-elnueve-por-arriba-de-america-en-la-primera-tarde-2026-12-27/",
+   "url": "https://television.com.ar/noticias/ratings/ratings-del-lunes-elnueve-supero-a-america-en-el-prime-time-2026-12-28/",
    "region": "ARGENTINA",
    "tema": "Ratings TV"
   },
   {
-   "titulo": "OpenAI y Mistral: fallos de seguridad en agentes de IA",
-   "medio": "El Ecosistema Startup",
-   "url": "https://ecosistemastartup.com/openai-y-mistral-fallos-de-seguridad-en-agentes-de-ia/",
+   "titulo": "Satya Nadella reclama mecanismos de apagado de emergencia para los agentes de IA",
+   "medio": "Fanáticos del Hardware",
+   "url": "https://fanaticosdelhardware.com/satya-nadella-reclama-mecanismos-de-apagado-de-emergencia-para-los-agentes-de-ia/",
    "region": "MUNDO",
    "tema": "Agentes IA"
   },
   {
-   "titulo": "El senador Recalde propuso un subte gratis y Jorge Macri respondió",
-   "medio": "Diario Huarpe",
-   "url": "https://www.diariohuarpe.com/nota/mariano-recalde-propuso-que-el-subte-porteno-sea-gratis-y-jorge-macri-lo-cruzo-20261228101400",
+   "titulo": "Jorge Macri cruzó a Recalde por su propuesta de implementar el subte gratuito en Buenos Aires - Pura Ciudad",
+   "medio": "www.examedia.com.ar",
+   "url": "https://www.examedia.com.ar/portada/post/88510350",
    "region": "ARGENTINA",
    "tema": "Jorge Macri"
   }
